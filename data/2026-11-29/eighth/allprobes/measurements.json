@@ -1,0 +1,140 @@
+[
+ {
+  "target": "1.1.1.1",
+  "msm_ids": [
+   245932183
+  ]
+ },
+ {
+  "target": "8.8.8.8",
+  "msm_ids": [
+   245932191
+  ]
+ },
+ {
+  "target": "198.41.0.4",
+  "msm_ids": [
+   245932197
+  ]
+ },
+ {
+  "target": "s3.us-east-1.amazonaws.com",
+  "msm_ids": [
+   245932200
+  ]
+ },
+ {
+  "target": "www.google.com",
+  "msm_ids": [
+   245932206
+  ]
+ },
+ {
+  "target": "www.facebook.com",
+  "msm_ids": [
+   245932212
+  ]
+ },
+ {
+  "target": "www.netflix.com",
+  "msm_ids": [
+   245932218
+  ]
+ },
+ {
+  "target": "www.microsoft.com",
+  "msm_ids": [
+   245932221
+  ]
+ },
+ {
+  "target": "www.amazon.com",
+  "msm_ids": [
+   245932226
+  ]
+ },
+ {
+  "target": "www.apple.com",
+  "msm_ids": [
+   245932230
+  ]
+ },
+ {
+  "target": "github.com",
+  "msm_ids": [
+   245932234
+  ]
+ },
+ {
+  "target": "www.cloudflare.com",
+  "msm_ids": [
+   245932240
+  ]
+ },
+ {
+  "target": "x.com",
+  "msm_ids": [
+   245932244
+  ]
+ },
+ {
+  "target": "www.state.gov",
+  "msm_ids": [
+   245932246
+  ]
+ },
+ {
+  "target": "www.voanews.com",
+  "msm_ids": [
+   245932267
+  ]
+ },
+ {
+  "target": "www.rferl.org",
+  "msm_ids": [
+   245932271
+  ]
+ },
+ {
+  "target": "www.lumen.com",
+  "msm_ids": [
+   245932277
+  ]
+ },
+ {
+  "target": "www.cogentco.com",
+  "msm_ids": [
+   245932285
+  ]
+ },
+ {
+  "target": "he.net",
+  "msm_ids": [
+   245932287
+  ]
+ },
+ {
+  "target": "www.att.com",
+  "msm_ids": [
+   245932293
+  ]
+ },
+ {
+  "target": "151.101.0.1",
+  "msm_ids": [
+   245932297
+  ]
+ },
+ {
+  "target": "34.112.0.1",
+  "msm_ids": [
+   245932308
+  ]
+ },
+ {
+  "target": "23.10.128.1",
+  "msm_ids": [
+   245932314
+  ]
+ }
+]

@@ -1,0 +1,177 @@
+{
+ "UA": {
+  "networks": 15,
+  "covered": 0.5448455404191447,
+  "before": {
+   "allied": 0.7163520957933139,
+   "adversary": 0.008613632031952357,
+   "RETN": 0.18536113071075297,
+   "other": 0.08951705367152114,
+   "domestic": 0.0001560877924596305
+  },
+  "after": {
+   "allied": 0.8793492709454362,
+   "adversary": 0.01057355885739597,
+   "other": 0.10988556653284004
+  },
+  "heavy": []
+ },
+ "KZ": {
+  "networks": 8,
+  "covered": 0.9062005506200551,
+  "before": {
+   "allied": 0.08135982269605409,
+   "adversary": 0.8181447381095457,
+   "RETN": 0.09096021400081106,
+   "other": 0.0029683876733170647,
+   "domestic": 0.006566837520272107
+  },
+  "after": {
+   "allied": 0.08950083808116917,
+   "adversary": 0.9000098243337786,
+   "other": 0.003265410072293264
+  },
+  "heavy": [
+   "AS9198 20% of users (97% adversary)",
+   "AS206026 18% of users (73% adversary)",
+   "AS29355 15% of users (87% adversary)",
+   "AS48503 13% of users (78% adversary)",
+   "AS21299 11% of users (72% adversary)",
+   "AS29555 9% of users (78% adversary)",
+   "AS39824 3% of users (69% adversary)",
+   "AS200590 2% of users (78% adversary)"
+  ]
+ },
+ "UZ": {
+  "networks": 5,
+  "covered": 0.9076439003060331,
+  "before": {
+   "allied": 0.4839500080087619,
+   "adversary": 0.32927267453689874,
+   "RETN": 0.1317939194015507,
+   "other": 0.054983398052788575,
+   "domestic": 0.0
+  },
+  "after": {
+   "allied": 0.5574137509785443,
+   "adversary": 0.3792563561751756,
+   "other": 0.06332989284628004
+  },
+  "heavy": [
+   "AS8193 33% of users (33% adversary)",
+   "AS49273 20% of users (33% adversary)",
+   "AS201767 16% of users (33% adversary)",
+   "AS41202 11% of users (33% adversary)",
+   "AS64466 10% of users (33% adversary)"
+  ]
+ },
+ "AM": {
+  "networks": 13,
+  "covered": 0.908179761452596,
+  "before": {
+   "allied": 0.7717156003532419,
+   "adversary": 0.047625674312804234,
+   "RETN": 0.1371102803803796,
+   "other": 0.04268620053901141,
+   "domestic": 0.0008622444145629202
+  },
+  "after": {
+   "allied": 0.894338619184651,
+   "adversary": 0.055193234117795045,
+   "other": 0.049468894539418516
+  },
+  "heavy": [
+   "AS49800 10% of users (29% adversary)"
+  ]
+ },
+ "GE": {
+  "networks": 6,
+  "covered": 0.9027626257326145,
+  "before": {
+   "allied": 0.884455553799947,
+   "adversary": 0.0005828759159812786,
+   "RETN": 0.0,
+   "other": 0.022506169557066157,
+   "domestic": 0.09245540072700531
+  },
+  "after": {
+   "allied": 0.884455553799947,
+   "adversary": 0.0005828759159812786,
+   "other": 0.022506169557066157
+  },
+  "heavy": []
+ },
+ "MD": {
+  "networks": 6,
+  "covered": 0.908729462965132,
+  "before": {
+   "allied": 0.7394888819647764,
+   "adversary": 0.0029901129255497593,
+   "RETN": 0.18661793065632654,
+   "other": 0.06931062657084865,
+   "domestic": 0.0015924478824987653
+  },
+  "after": {
+   "allied": 0.9091531640984877,
+   "adversary": 0.003676148071425416,
+   "other": 0.08521287742029537
+  },
+  "heavy": []
+ },
+ "AZ": {
+  "networks": 14,
+  "covered": 0.9042087080660004,
+  "before": {
+   "allied": 0.8845982683997885,
+   "adversary": 0.012795637698120475,
+   "RETN": 0.07072855126516392,
+   "other": 0.029326540667859266,
+   "domestic": 0.002551001969067923
+  },
+  "after": {
+   "allied": 0.9519266621223883,
+   "adversary": 0.013769537109464837,
+   "other": 0.03155863736886151
+  },
+  "heavy": []
+ },
+ "KG": {
+  "networks": 8,
+  "covered": 0.9043194610178358,
+  "before": {
+   "allied": 0.0688646077373796,
+   "adversary": 0.10291086761336433,
+   "RETN": 0.0954966419100126,
+   "other": 0.7327278827392434,
+   "domestic": 0.0
+  },
+  "after": {
+   "allied": 0.07613527039059194,
+   "adversary": 0.11377610341953635,
+   "other": 0.8100886261898717
+  },
+  "heavy": []
+ },
+ "TJ": {
+  "networks": 7,
+  "covered": 0.9365017741979622,
+  "before": {
+   "allied": 0.2785691183671757,
+   "adversary": 0.49862272652393547,
+   "RETN": 0.0,
+   "other": 0.20587522166661,
+   "domestic": 0.016932933442278995
+  },
+  "after": {
+   "allied": 0.2785691183671757,
+   "adversary": 0.49862272652393547,
+   "other": 0.20587522166661
+  },
+  "heavy": [
+   "AS43197 40% of users (79% adversary)",
+   "AS204106 14% of users (36% adversary)",
+   "AS47139 12% of users (43% adversary)",
+   "AS51346 4% of users (42% adversary)"
+  ]
+ }
+}

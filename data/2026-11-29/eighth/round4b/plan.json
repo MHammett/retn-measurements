@@ -1,0 +1,83 @@
+{
+ "probes": {
+  "UA": [
+   126,
+   4229,
+   11060,
+   12601,
+   21332,
+   35016
+  ],
+  "KZ": [
+   645,
+   14445,
+   60023,
+   64164,
+   1001739
+  ],
+  "UZ": [
+   53609,
+   61237
+  ],
+  "AM": [
+   593,
+   10729,
+   64528
+  ],
+  "GE": [
+   18984,
+   19967,
+   23488,
+   26671
+  ],
+  "MD": [
+   29995,
+   35802,
+   65546
+  ],
+  "AZ": [
+   53569,
+   1005948
+  ]
+ },
+ "targets": {
+  "www.youtube.com": "content",
+  "www.facebook.com": "content",
+  "www.instagram.com": "content",
+  "www.netflix.com": "content",
+  "www.amazon.com": "content",
+  "www.microsoft.com": "content",
+  "outlook.office.com": "content",
+  "www.apple.com": "content",
+  "www.cloudflare.com": "content",
+  "zoom.us": "content",
+  "www.dropbox.com": "content",
+  "github.com": "content",
+  "en.wikipedia.org": "content",
+  "x.com": "content",
+  "www.reddit.com": "content",
+  "www.linkedin.com": "content",
+  "discord.com": "content",
+  "chatgpt.com": "content",
+  "claude.ai": "content",
+  "www.nytimes.com": "content",
+  "www.voanews.com": "government and media",
+  "www.rferl.org": "government and media",
+  "www.state.gov": "government and media",
+  "www.nasa.gov": "government and media",
+  "www.mit.edu": "government and media",
+  "www.lumen.com": "carriers",
+  "www.cogentco.com": "carriers",
+  "www.gtt.net": "carriers",
+  "he.net": "carriers",
+  "www.zayo.com": "carriers",
+  "www.att.com": "carriers",
+  "www.verizon.com": "carriers",
+  "www.comcast.com": "carriers",
+  "9.9.9.9": "infrastructure",
+  "208.67.222.222": "infrastructure",
+  "198.41.0.4": "infrastructure"
+ },
+ "n_probes": 25,
+ "credits": 54000
+}

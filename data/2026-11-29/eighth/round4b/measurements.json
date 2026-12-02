@@ -1,0 +1,218 @@
+[
+ {
+  "target": "www.youtube.com",
+  "msm_ids": [
+   245925821
+  ]
+ },
+ {
+  "target": "www.facebook.com",
+  "msm_ids": [
+   245925824
+  ]
+ },
+ {
+  "target": "www.instagram.com",
+  "msm_ids": [
+   245925828
+  ]
+ },
+ {
+  "target": "www.netflix.com",
+  "msm_ids": [
+   245925831
+  ]
+ },
+ {
+  "target": "www.amazon.com",
+  "msm_ids": [
+   245925837
+  ]
+ },
+ {
+  "target": "www.microsoft.com",
+  "msm_ids": [
+   245925839
+  ]
+ },
+ {
+  "target": "outlook.office.com",
+  "msm_ids": [
+   245925840
+  ]
+ },
+ {
+  "target": "www.apple.com",
+  "msm_ids": [
+   245925841
+  ]
+ },
+ {
+  "target": "www.cloudflare.com",
+  "msm_ids": [
+   245925843
+  ]
+ },
+ {
+  "target": "zoom.us",
+  "msm_ids": [
+   245925846
+  ]
+ },
+ {
+  "target": "www.dropbox.com",
+  "msm_ids": [
+   245925847
+  ]
+ },
+ {
+  "target": "github.com",
+  "msm_ids": [
+   245925848
+  ]
+ },
+ {
+  "target": "en.wikipedia.org",
+  "msm_ids": [
+   245925850
+  ]
+ },
+ {
+  "target": "x.com",
+  "msm_ids": [
+   245925851
+  ]
+ },
+ {
+  "target": "www.reddit.com",
+  "msm_ids": [
+   245925852
+  ]
+ },
+ {
+  "target": "www.linkedin.com",
+  "msm_ids": [
+   245925854
+  ]
+ },
+ {
+  "target": "discord.com",
+  "msm_ids": [
+   245925855
+  ]
+ },
+ {
+  "target": "chatgpt.com",
+  "msm_ids": [
+   245925856
+  ]
+ },
+ {
+  "target": "claude.ai",
+  "msm_ids": [
+   245925857
+  ]
+ },
+ {
+  "target": "www.nytimes.com",
+  "msm_ids": [
+   245925860
+  ]
+ },
+ {
+  "target": "www.voanews.com",
+  "msm_ids": [
+   245925866
+  ]
+ },
+ {
+  "target": "www.rferl.org",
+  "msm_ids": [
+   245925871
+  ]
+ },
+ {
+  "target": "www.state.gov",
+  "msm_ids": [
+   245925874
+  ]
+ },
+ {
+  "target": "www.nasa.gov",
+  "msm_ids": [
+   245925875
+  ]
+ },
+ {
+  "target": "www.mit.edu",
+  "msm_ids": [
+   245925876
+  ]
+ },
+ {
+  "target": "www.lumen.com",
+  "msm_ids": [
+   245925878
+  ]
+ },
+ {
+  "target": "www.cogentco.com",
+  "msm_ids": [
+   245925879
+  ]
+ },
+ {
+  "target": "www.gtt.net",
+  "msm_ids": [
+   245925881
+  ]
+ },
+ {
+  "target": "he.net",
+  "msm_ids": [
+   245925885
+  ]
+ },
+ {
+  "target": "www.zayo.com",
+  "msm_ids": [
+   245925886
+  ]
+ },
+ {
+  "target": "www.att.com",
+  "msm_ids": [
+   245925888
+  ]
+ },
+ {
+  "target": "www.verizon.com",
+  "msm_ids": [
+   245925889
+  ]
+ },
+ {
+  "target": "www.comcast.com",
+  "msm_ids": [
+   245925892
+  ]
+ },
+ {
+  "target": "9.9.9.9",
+  "msm_ids": [
+   245925895
+  ]
+ },
+ {
+  "target": "208.67.222.222",
+  "msm_ids": [
+   245925896
+  ]
+ },
+ {
+  "target": "198.41.0.4",
+  "msm_ids": [
+   245925898
+  ]
+ }
+]

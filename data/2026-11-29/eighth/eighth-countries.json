@@ -1,0 +1,3814 @@
+{
+ "result": {
+  "AE": {
+   "behind": 6,
+   "sole": 0,
+   "links": {
+    "US": 9,
+    "Chinese": 2,
+    "RETN": 7,
+    "other": 12,
+    "Russian": 1
+   },
+   "nat": [
+    [
+     8966,
+     "EMIRATES TELECOMMUNICATIONS GROUP COMPANY (ETISALAT GROUP) PJSC",
+     [
+      128,
+      73553,
+      {
+       "other": 56785,
+       "Russian": 643,
+       "Chinese": 5379,
+       "US": 8678,
+       "RETN": 2068
+      }
+     ],
+     "AS35280 F5 Networks SARL 22%, AS7473 Singapore Telecommunications 8%, AS8452 TE-AS 6%"
+    ],
+    [
+     8529,
+     "Zain Omantel International FZ-LLC",
+     [
+      130,
+      259608,
+      {
+       "US": 141675,
+       "other": 99959,
+       "Russian": 5982,
+       "Chinese": 6192,
+       "RETN": 5800
+      }
+     ],
+     "AS6939 Hurricane Electric LLC 26%, AS137409 GSL Networks Pty LTD 13%, AS6453 TATA COMMUNICATIONS (AMERICA 12%"
+    ],
+    [
+     15802,
+     "Emirates Integrated Telecommunications Company PJSC",
+     [
+      101,
+      16016,
+      {
+       "US": 4171,
+       "other": 11204,
+       "Russian": 104,
+       "Chinese": 105,
+       "RETN": 432
+      }
+     ],
+     "AS15412 Flag Telecom UK Limited 20%, AS8966 EMIRATES TELECOMMUNICATIONS  17%, AS3356 Level 3 Parent, LLC 12%"
+    ],
+    [
+     59692,
+     "IQWeb FZ-LLC",
+     [
+      57,
+      19949,
+      {
+       "US": 5341,
+       "other": 14053,
+       "Russian": 18,
+       "Chinese": 280,
+       "RETN": 257
+      }
+     ],
+     "AS1299 Arelion Sweden AB 40%, AS2914 NTT America, Inc. 20%, AS6939 Hurricane Electric LLC 6%"
+    ],
+    [
+     60051,
+     "Earthlink Telecommunications Equipment Trading & Services DMCC",
+     [
+      78,
+      23673,
+      {
+       "other": 15109,
+       "Russian": 105,
+       "US": 8459
+      }
+     ],
+     "AS1299 Arelion Sweden AB 31%, AS6453 TATA COMMUNICATIONS (AMERICA 19%, AS3356 Level 3 Parent, LLC 13%"
+    ]
+   ]
+  },
+  "AM": {
+   "behind": 8,
+   "sole": 1,
+   "links": {
+    "RETN": 10,
+    "other": 9,
+    "US": 3
+   },
+   "nat": [
+    [
+     12297,
+     "Telecom Armenia OJSC",
+     [
+      80,
+      15968,
+      {
+       "other": 10736,
+       "Russian": 148,
+       "US": 5084
+      }
+     ],
+     "AS1299 Arelion Sweden AB 23%, AS6453 TATA COMMUNICATIONS (AMERICA 20%, AS6939 Hurricane Electric LLC 12%"
+    ],
+    [
+     8932,
+     "Ucom CJSC",
+     [
+      58,
+      11342,
+      {
+       "US": 5855,
+       "other": 2410,
+       "Russian": 118,
+       "RETN": 2959
+      }
+     ],
+     "AS9002 RETN Limited 26%, AS174 Cogent Communications, LLC 24%, AS3356 Level 3 Parent, LLC 23%"
+    ],
+    [
+     49800,
+     "GNC-Alfa CJSC",
+     [
+      71,
+      13817,
+      {
+       "US": 2419,
+       "other": 7406,
+       "Russian": 3990,
+       "RETN": 2
+      }
+     ],
+     "AS1299 Arelion Sweden AB 35%, AS12389 PJSC Rostelecom 25%, AS6939 Hurricane Electric LLC 13%"
+    ],
+    [
+     43733,
+     "Viva Armenia CJSC",
+     [
+      39,
+      6789,
+      {
+       "US": 243,
+       "other": 6546
+      }
+     ],
+     "AS57463 NetIX Communications JSC 31%, AS1299 Arelion Sweden AB 20%, AS8932 Ucom CJSC 20%"
+    ],
+    [
+     201986,
+     "Arpinet LLC",
+     [
+      3,
+      4668,
+      {
+       "other": 2593,
+       "RETN": 2075
+      }
+     ],
+     "AS9002 RETN Limited 44%, AS12297 Telecom Armenia OJSC 31%, AS8932 Ucom CJSC 25%"
+    ]
+   ]
+  },
+  "AT": {
+   "behind": 10,
+   "sole": 0,
+   "links": {
+    "other": 62,
+    "RETN": 10,
+    "US": 15,
+    "Chinese": 1
+   },
+   "nat": [
+    [
+     1764,
+     "Next Layer Telekommunikationsdienstleistungs- und Beratungs GmbH",
+     [
+      89,
+      124264,
+      {
+       "US": 25760,
+       "other": 97059,
+       "Russian": 480,
+       "RETN": 965
+      }
+     ],
+     "AS48362 Stadtwerke Feldkirch 65%, AS6939 Hurricane Electric LLC 9%, AS1299 Arelion Sweden AB 5%"
+    ],
+    [
+     8447,
+     "A1 Telekom Austria AG",
+     [
+      89,
+      32134,
+      {
+       "US": 11351,
+       "Russian": 281,
+       "other": 19559,
+       "Chinese": 12,
+       "RETN": 931
+      }
+     ],
+     "AS3356 Level 3 Parent, LLC 18%, AS1299 Arelion Sweden AB 16%, AS6939 Hurricane Electric LLC 15%"
+    ],
+    [
+     1853,
+     "ACONET",
+     [
+      33,
+      12167,
+      {
+       "other": 5335,
+       "US": 6363,
+       "RETN": 469
+      }
+     ],
+     "AS6939 Hurricane Electric LLC 52%, AS1764 Next Layer Telekommunikation 19%, AS21320 GEANT Vereniging 13%"
+    ],
+    [
+     47147,
+     "Anexia Cloud Solutions GmbH",
+     [
+      84,
+      274694,
+      {
+       "US": 15670,
+       "other": 200364,
+       "Russian": 2906,
+       "Chinese": 4327,
+       "RETN": 51427
+      }
+     ],
+     "AS1299 Arelion Sweden AB 35%, AS3320 Deutsche Telekom AG 30%, AS9002 RETN Limited 19%"
+    ],
+    [
+     8412,
+     "T-Mobile Austria GmbH",
+     [
+      23,
+      9596,
+      {
+       "other": 8057,
+       "Russian": 2,
+       "US": 1537
+      }
+     ],
+     "AS3320 Deutsche Telekom AG 62%, AS6939 Hurricane Electric LLC 16%, AS33891 Core-Backbone GmbH 6%"
+    ]
+   ]
+  },
+  "BE": {
+   "behind": 3,
+   "sole": 0,
+   "links": {
+    "other": 6,
+    "RETN": 3,
+    "US": 2
+   },
+   "nat": [
+    [
+     6774,
+     "Belgacom International Carrier Services SA",
+     [
+      93,
+      20109,
+      {
+       "Russian": 147,
+       "other": 15773,
+       "US": 3442,
+       "Chinese": 151,
+       "RETN": 596
+      }
+     ],
+     "AS5405 Inter.link GmbH 19%, AS7473 Singapore Telecommunications 14%, AS1299 Arelion Sweden AB 12%"
+    ],
+    [
+     34872,
+     "Sarah Rossius trading as Servperso Systems",
+     [
+      77,
+      202978,
+      {
+       "US": 41514,
+       "other": 161417,
+       "Russian": 41,
+       "Chinese": 6
+      }
+     ],
+     "AS24961 WIIT AG 60%, AS6939 Hurricane Electric LLC 20%, AS60144 3W Infra B.V. 7%"
+    ],
+    [
+     6696,
+     "VERIXI SA",
+     [
+      29,
+      11458,
+      {
+       "other": 9390,
+       "US": 2068
+      }
+     ],
+     "AS34019 Hivane Association 43%, AS1299 Arelion Sweden AB 23%, AS2914 NTT America, Inc. 11%"
+    ],
+    [
+     31713,
+     "Gateway Communications",
+     [
+      2,
+      1624,
+      {
+       "other": 1624
+      }
+     ],
+     "AS3741 Dimension Data 100%, AS5713 Telkom SA Ltd. 0%"
+    ],
+    [
+     5432,
+     "Proximus NV",
+     [
+      10,
+      8743,
+      {
+       "other": 5552,
+       "US": 3165,
+       "RETN": 26
+      }
+     ],
+     "AS6774 Belgacom International Carri 60%, AS3356 Level 3 Parent, LLC 28%, AS6939 Hurricane Electric LLC 8%"
+    ]
+   ]
+  },
+  "BG": {
+   "behind": 36,
+   "sole": 0,
+   "links": {
+    "other": 112,
+    "US": 71,
+    "Chinese": 6,
+    "RETN": 36
+   },
+   "nat": [
+    [
+     44901,
+     "Belcloud LTD",
+     [
+      91,
+      136070,
+      {
+       "US": 66314,
+       "other": 64473,
+       "Russian": 1246,
+       "RETN": 4037
+      }
+     ],
+     "AS3257 GTT Communications Inc. 27%, AS6453 TATA COMMUNICATIONS (AMERICA 21%, AS5511 Orange S.A. 12%"
+    ],
+    [
+     59900,
+     "Balkan Internet Exchange Ltd",
+     [
+      45,
+      1282,
+      {
+       "US": 38,
+       "other": 1229,
+       "Russian": 15
+      }
+     ],
+     "AS50629 LWLcom GmbH 23%, AS34927 iFog GmbH 11%, AS49434 FBW NETWORKS SAS 8%"
+    ],
+    [
+     57344,
+     "Telehouse AD",
+     [
+      116,
+      35761,
+      {
+       "US": 9825,
+       "other": 22357,
+       "Russian": 414,
+       "Chinese": 908,
+       "RETN": 2257
+      }
+     ],
+     "AS174 Cogent Communications, LLC 7%, AS1299 Arelion Sweden AB 7%, AS5405 Inter.link GmbH 6%"
+    ],
+    [
+     8717,
+     "A1 Bulgaria EAD",
+     [
+      64,
+      33661,
+      {
+       "other": 16868,
+       "Russian": 351,
+       "US": 12383,
+       "RETN": 4059
+      }
+     ],
+     "AS5405 Inter.link GmbH 16%, AS1299 Arelion Sweden AB 14%, AS3356 Level 3 Parent, LLC 13%"
+    ],
+    [
+     8866,
+     "Vivacom Bulgaria EAD",
+     [
+      81,
+      25638,
+      {
+       "US": 3371,
+       "other": 20377,
+       "Russian": 217,
+       "RETN": 1673
+      }
+     ],
+     "AS57463 NetIX Communications JSC 18%, AS21215 UNITED GROUP NETWORK INFRAST 17%, AS1299 Arelion Sweden AB 10%"
+    ]
+   ]
+  },
+  "CH": {
+   "behind": 19,
+   "sole": 0,
+   "links": {
+    "RETN": 22,
+    "other": 60,
+    "Chinese": 4,
+    "US": 18,
+    "Russian": 13
+   },
+   "nat": [
+    [
+     3303,
+     "Swisscom (Schweiz) AG",
+     [
+      111,
+      268678,
+      {
+       "US": 11912,
+       "Russian": 1118,
+       "other": 253368,
+       "Chinese": 1616,
+       "RETN": 664
+      }
+     ],
+     "AS34019 Hivane Association 32%, AS8758 Iway AG 23%, AS51395 Datasource AG 18%"
+    ],
+    [
+     6730,
+     "Sunrise GmbH",
+     [
+      16,
+      184045,
+      {
+       "other": 147234,
+       "US": 36811
+      }
+     ],
+     "AS6830 Liberty Global Europe Holdin 75%, AS6939 Hurricane Electric LLC 20%, AS5405 Inter.link GmbH 1%"
+    ],
+    [
+     13030,
+     "Init7 (Switzerland) Ltd.",
+     [
+      83,
+      190962,
+      {
+       "Russian": 6447,
+       "other": 116913,
+       "US": 53992,
+       "Chinese": 13610
+      }
+     ],
+     "AS1299 Arelion Sweden AB 27%, AS6939 Hurricane Electric LLC 15%, AS205112 PHILUNET GmbH 8%"
+    ],
+    [
+     34927,
+     "iFog GmbH",
+     [
+      134,
+      462943,
+      {
+       "Chinese": 458,
+       "US": 140739,
+       "other": 298685,
+       "Russian": 3238,
+       "RETN": 19823
+      }
+     ],
+     "AS1299 Arelion Sweden AB 27%, AS6939 Hurricane Electric LLC 25%, AS56655 Gigahost AS 19%"
+    ],
+    [
+     25091,
+     "IP-Max SA",
+     [
+      99,
+      350240,
+      {
+       "US": 88866,
+       "other": 255748,
+       "Russian": 1530,
+       "RETN": 4096
+      }
+     ],
+     "AS8298 IPng Networks GmbH 23%, AS34019 Hivane Association 20%, AS57118 CommunityRack.org Verein 13%"
+    ]
+   ]
+  },
+  "CN": {
+   "behind": 3,
+   "sole": 0,
+   "links": {
+    "US": 9,
+    "other": 23,
+    "Chinese": 9,
+    "RETN": 3
+   },
+   "nat": [
+    [
+     4134,
+     "No.31,Jin-rong Street",
+     [
+      75,
+      151692,
+      {
+       "Chinese": 12481,
+       "Russian": 967,
+       "other": 62161,
+       "US": 74260,
+       "RETN": 1823
+      }
+     ],
+     "AS1299 Arelion Sweden AB 15%, AS6939 Hurricane Electric LLC 14%, AS174 Cogent Communications, LLC 10%"
+    ],
+    [
+     4837,
+     "CNCGROUP IP network of ShangHai IDC",
+     [
+      62,
+      48865,
+      {
+       "Chinese": 5865,
+       "US": 20201,
+       "Russian": 292,
+       "other": 22507
+      }
+     ],
+     "AS1299 Arelion Sweden AB 14%, AS6939 Hurricane Electric LLC 12%, AS174 Cogent Communications, LLC 11%"
+    ],
+    [
+     9808,
+     "China Mobile Communications Corporation",
+     [
+      5,
+      47873,
+      {
+       "Chinese": 47873
+      }
+     ],
+     "AS58453 China Mobile International L 80%, AS58807 China Mobile International L 17%, AS4134 No.31,Jin-rong Street 2%"
+    ],
+    [
+     24490,
+     "Trans-Eurasia Information Network (TEIN2) - SG",
+     [
+      8,
+      17396,
+      {
+       "US": 24,
+       "other": 17372
+      }
+     ],
+     "AS20965 GEANT Vereniging 98%, AS9885 National Knowledge Network 1%, AS24287 Research Organization of Inf 0%"
+    ],
+    [
+     4808,
+     "China Unicom",
+     [
+      2,
+      14286,
+      {
+       "Chinese": 14286
+      }
+     ],
+     "AS4837 CNCGROUP IP network of Shang 93%, AS9929 CNCGROUP IP network of Shang 7%"
+    ]
+   ]
+  },
+  "CZ": {
+   "behind": 6,
+   "sole": 0,
+   "links": {
+    "other": 19,
+    "Russian": 2,
+    "RETN": 6,
+    "US": 12,
+    "Chinese": 1
+   },
+   "nat": [
+    [
+     39392,
+     "SH.cz s.r.o.",
+     [
+      30,
+      41660,
+      {
+       "other": 29398,
+       "US": 12262
+      }
+     ],
+     "AS33891 Core-Backbone GmbH 36%, AS1299 Arelion Sweden AB 34%, AS174 Cogent Communications, LLC 23%"
+    ],
+    [
+     16019,
+     "Vodafone Czech Republic a.s.",
+     [
+      18,
+      23188,
+      {
+       "other": 17764,
+       "US": 5424
+      }
+     ],
+     "AS1273 Vodafone Group PLC 67%, AS6939 Hurricane Electric LLC 19%, AS6461 Zayo Bandwidth 5%"
+    ],
+    [
+     29208,
+     "Quantcom, a.s.",
+     [
+      80,
+      15133,
+      {
+       "Russian": 293,
+       "other": 9870,
+       "Chinese": 6,
+       "US": 4852,
+       "RETN": 112
+      }
+     ],
+     "AS1299 Arelion Sweden AB 20%, AS3257 GTT Communications Inc. 20%, AS6939 Hurricane Electric LLC 9%"
+    ],
+    [
+     5610,
+     "O2 Czech Republic, a.s.",
+     [
+      21,
+      16478,
+      {
+       "other": 8797,
+       "US": 7681
+      }
+     ],
+     "AS1299 Arelion Sweden AB 45%, AS174 Cogent Communications, LLC 31%, AS6939 Hurricane Electric LLC 14%"
+    ],
+    [
+     47232,
+     "ISP Alliance a.s.",
+     [
+      26,
+      17086,
+      {
+       "other": 7957,
+       "US": 9129
+      }
+     ],
+     "AS6939 Hurricane Electric LLC 50%, AS1299 Arelion Sweden AB 25%, AS39392 SH.cz s.r.o. 14%"
+    ]
+   ]
+  },
+  "DE": {
+   "behind": 54,
+   "sole": 3,
+   "links": {
+    "RETN": 54,
+    "other": 153,
+    "US": 33
+   },
+   "nat": [
+    [
+     3320,
+     "Deutsche Telekom AG",
+     [
+      58,
+      307865,
+      {
+       "other": 147494,
+       "US": 144704,
+       "Chinese": 13449,
+       "RETN": 2218
+      }
+     ],
+     "AS1299 Arelion Sweden AB 20%, AS6939 Hurricane Electric LLC 9%, AS3356 Level 3 Parent, LLC 9%"
+    ],
+    [
+     33891,
+     "Core-Backbone GmbH",
+     [
+      110,
+      287906,
+      {
+       "other": 250426,
+       "Russian": 2370,
+       "US": 32716,
+       "Chinese": 1813,
+       "RETN": 581
+      }
+     ],
+     "AS60068 Datacamp Limited 20%, AS47692 Nessus GmbH 18%, AS39392 SH.cz s.r.o. 14%"
+    ],
+    [
+     5405,
+     "Inter.link GmbH",
+     [
+      117,
+      283814,
+      {
+       "US": 15972,
+       "Russian": 5336,
+       "other": 259650,
+       "Chinese": 2632,
+       "RETN": 224
+      }
+     ],
+     "AS50877 Airbeam S.r.l. 33%, AS49585 CoreRoute UG (haftungsbeschr 28%, AS3257 GTT Communications Inc. 3%"
+    ],
+    [
+     50629,
+     "LWLcom GmbH",
+     [
+      79,
+      288184,
+      {
+       "US": 92952,
+       "other": 189939,
+       "Russian": 2944,
+       "RETN": 2349
+      }
+     ],
+     "AS205112 PHILUNET GmbH 26%, AS3214 xTom GmbH 21%, AS1299 Arelion Sweden AB 9%"
+    ],
+    [
+     13237,
+     "euNetworks GmbH",
+     [
+      88,
+      124069,
+      {
+       "US": 34474,
+       "Russian": 4321,
+       "other": 85132,
+       "RETN": 142
+      }
+     ],
+     "AS3320 Deutsche Telekom AG 23%, AS1299 Arelion Sweden AB 17%, AS6939 Hurricane Electric LLC 14%"
+    ]
+   ]
+  },
+  "DK": {
+   "behind": 0,
+   "sole": 0,
+   "links": {},
+   "nat": [
+    [
+     31027,
+     "GlobalConnect A/S",
+     [
+      24,
+      208625,
+      {
+       "Russian": 264,
+       "other": 149299,
+       "Chinese": 144,
+       "US": 58568,
+       "RETN": 350
+      }
+     ],
+     "AS6797 GlobalConnect AB 45%, AS1299 Arelion Sweden AB 20%, AS6939 Hurricane Electric LLC 15%"
+    ],
+    [
+     2603,
+     "NORDUnet",
+     [
+      74,
+      24278,
+      {
+       "other": 18146,
+       "US": 2862,
+       "Russian": 616,
+       "Chinese": 1497,
+       "RETN": 1157
+      }
+     ],
+     "AS1299 Arelion Sweden AB 12%, AS6762 TELECOM ITALIA SPARKLE S.p.A 7%, AS6939 Hurricane Electric LLC 7%"
+    ],
+    [
+     3292,
+     "TDC Holding A/S",
+     [
+      49,
+      21396,
+      {
+       "Russian": 321,
+       "other": 10352,
+       "US": 8300,
+       "Chinese": 1285,
+       "RETN": 1138
+      }
+     ],
+     "AS6939 Hurricane Electric LLC 13%, AS3257 GTT Communications Inc. 10%, AS1299 Arelion Sweden AB 10%"
+    ],
+    [
+     3342,
+     "Cibicom A/S",
+     [
+      5,
+      10213,
+      {
+       "other": 8216,
+       "US": 1997
+      }
+     ],
+     "AS6797 GlobalConnect AB 45%, AS1299 Arelion Sweden AB 21%, AS3356 Level 3 Parent, LLC 20%"
+    ],
+    [
+     39642,
+     "Sinal A/S",
+     [
+      64,
+      3145,
+      {
+       "other": 1545,
+       "US": 1563,
+       "Russian": 37
+      }
+     ],
+     "AS6939 Hurricane Electric LLC 28%, AS3356 Level 3 Parent, LLC 21%, AS1299 Arelion Sweden AB 20%"
+    ]
+   ]
+  },
+  "EE": {
+   "behind": 31,
+   "sole": 1,
+   "links": {
+    "other": 55,
+    "RETN": 35,
+    "US": 22,
+    "Russian": 3,
+    "Chinese": 1
+   },
+   "nat": [
+    [
+     3249,
+     "Telia Eesti AS",
+     [
+      4,
+      9591,
+      {
+       "other": 8664,
+       "RETN": 927
+      }
+     ],
+     "AS1299 Arelion Sweden AB 90%, AS9002 RETN Limited 10%, AS1257 Tele2 Sverige AB 1%"
+    ],
+    [
+     11967,
+     "Hop179 OU",
+     [
+      36,
+      10636,
+      {
+       "US": 4804,
+       "other": 5796,
+       "Russian": 13,
+       "Chinese": 23
+      }
+     ],
+     "AS6939 Hurricane Electric LLC 45%, AS215828 Tizian Maxime Weigt trading  16%, AS213753 InterEdge B.V. 15%"
+    ],
+    [
+     2586,
+     "Elisa Eesti AS",
+     [
+      6,
+      4242,
+      {
+       "other": 3709,
+       "US": 533
+      }
+     ],
+     "AS6667 Elisa Oyj 56%, AS1299 Arelion Sweden AB 31%, AS6939 Hurricane Electric LLC 13%"
+    ],
+    [
+     3920,
+     "PUSHPKT OU",
+     [
+      62,
+      10033,
+      {
+       "US": 3231,
+       "other": 3086,
+       "Russian": 48,
+       "RETN": 3668
+      }
+     ],
+     "AS9002 RETN Limited 37%, AS1299 Arelion Sweden AB 18%, AS6939 Hurricane Electric LLC 16%"
+    ],
+    [
+     8240,
+     "Information System Authority",
+     [
+      3,
+      3044,
+      {
+       "other": 2648,
+       "US": 396
+      }
+     ],
+     "AS1299 Arelion Sweden AB 63%, AS1257 Tele2 Sverige AB 24%, AS6939 Hurricane Electric LLC 13%"
+    ]
+   ]
+  },
+  "ES": {
+   "behind": 11,
+   "sole": 1,
+   "links": {
+    "RETN": 11,
+    "US": 11,
+    "other": 18,
+    "Chinese": 3
+   },
+   "nat": [
+    [
+     12956,
+     "TELEFONICA GLOBAL SOLUTIONS SL",
+     [
+      50,
+      794758,
+      {
+       "US": 362210,
+       "other": 354512,
+       "Chinese": 28544,
+       "RETN": 49492
+      }
+     ],
+     "AS1299 Arelion Sweden AB 15%, AS2914 NTT America, Inc. 11%, AS6939 Hurricane Electric LLC 9%"
+    ],
+    [
+     29119,
+     "AIRE NETWORKS DEL MEDITERRANEO SL UNIPERSONAL",
+     [
+      110,
+      70751,
+      {
+       "US": 26095,
+       "other": 41311,
+       "Russian": 758,
+       "Chinese": 3,
+       "RETN": 2584
+      }
+     ],
+     "AS1299 Arelion Sweden AB 15%, AS174 Cogent Communications, LLC 9%, AS2914 NTT America, Inc. 7%"
+    ],
+    [
+     60171,
+     "AFR-IX TELECOM S.A.",
+     [
+      108,
+      69367,
+      {
+       "US": 43180,
+       "other": 21663,
+       "Russian": 79,
+       "Chinese": 1500,
+       "RETN": 2945
+      }
+     ],
+     "AS6939 Hurricane Electric LLC 59%, AS5405 Inter.link GmbH 8%, AS9002 RETN Limited 4%"
+    ],
+    [
+     42229,
+     "Cesar Maffini Martin",
+     [
+      6,
+      674,
+      {
+       "other": 674
+      }
+     ],
+     "AS50629 LWLcom GmbH 45%, AS12956 TELEFONICA GLOBAL SOLUTIONS  37%, AS34927 iFog GmbH 9%"
+    ],
+    [
+     12430,
+     "VODAFONE ESPANA S.A.U.",
+     [
+      32,
+      21931,
+      {
+       "other": 17636,
+       "US": 2120,
+       "RETN": 2175
+      }
+     ],
+     "AS1273 Vodafone Group PLC 57%, AS9002 RETN Limited 10%, AS6939 Hurricane Electric LLC 10%"
+    ]
+   ]
+  },
+  "FI": {
+   "behind": 5,
+   "sole": 0,
+   "links": {
+    "RETN": 5,
+    "other": 9,
+    "US": 5
+   },
+   "nat": [
+    [
+     6667,
+     "Elisa Oyj",
+     [
+      64,
+      164853,
+      {
+       "Russian": 1483,
+       "other": 51840,
+       "US": 95004,
+       "RETN": 16526
+      }
+     ],
+     "AS6939 Hurricane Electric LLC 19%, AS3257 GTT Communications Inc. 14%, AS3356 Level 3 Parent, LLC 12%"
+    ],
+    [
+     47605,
+     "FNE-Finland Oy",
+     [
+      74,
+      18987,
+      {
+       "other": 10243,
+       "Russian": 192,
+       "US": 5566,
+       "RETN": 2986
+      }
+     ],
+     "AS3356 Level 3 Parent, LLC 20%, AS1299 Arelion Sweden AB 20%, AS9002 RETN Limited 16%"
+    ],
+    [
+     719,
+     "Elisa Oyj",
+     [
+      1,
+      13177,
+      {
+       "other": 13177
+      }
+     ],
+     "AS6667 Elisa Oyj 100%"
+    ],
+    [
+     1759,
+     "Telia Finland Oyj",
+     [
+      2,
+      10626,
+      {
+       "other": 10626
+      }
+     ],
+     "AS1299 Arelion Sweden AB 100%, AS42708 Glesys AB 0%"
+    ],
+    [
+     16086,
+     "DNA Oyj",
+     [
+      22,
+      10744,
+      {
+       "Russian": 177,
+       "other": 1547,
+       "US": 9020
+      }
+     ],
+     "AS174 Cogent Communications, LLC 35%, AS3356 Level 3 Parent, LLC 34%, AS6939 Hurricane Electric LLC 13%"
+    ]
+   ]
+  },
+  "FR": {
+   "behind": 9,
+   "sole": 0,
+   "links": {
+    "other": 41,
+    "RETN": 9,
+    "US": 25,
+    "Chinese": 2
+   },
+   "nat": [
+    [
+     5511,
+     "Orange S.A.",
+     [
+      63,
+      426173,
+      {
+       "other": 284711,
+       "Russian": 7521,
+       "US": 108811,
+       "Chinese": 10234,
+       "RETN": 14896
+      }
+     ],
+     "AS1299 Arelion Sweden AB 14%, AS39801 France IX Services SASU 9%, AS60068 Datacamp Limited 8%"
+    ],
+    [
+     44530,
+     "HOPUS SAS",
+     [
+      17,
+      3817,
+      {
+       "other": 3817
+      }
+     ],
+     "AS41327 Fiber Telecom S.p.A. 68%, AS34019 Hivane Association 11%, AS6830 Liberty Global Europe Holdin 9%"
+    ],
+    [
+     35280,
+     "F5 Networks SARL",
+     [
+      128,
+      0,
+      {
+       "US": 0,
+       "other": 0,
+       "Chinese": 0,
+       "Russian": 0,
+       "RETN": 0
+      }
+     ],
+     "none"
+    ],
+    [
+     16276,
+     "OVH SAS",
+     [
+      131,
+      40843,
+      {
+       "Chinese": 1726,
+       "US": 12625,
+       "other": 25071,
+       "Russian": 886,
+       "RETN": 535
+      }
+     ],
+     "AS174 Cogent Communications, LLC 13%, AS1299 Arelion Sweden AB 7%, AS6762 TELECOM ITALIA SPARKLE S.p.A 6%"
+    ],
+    [
+     8218,
+     "Zayo Infrastructure France SA",
+     [
+      94,
+      184237,
+      {
+       "other": 53522,
+       "Russian": 3007,
+       "Chinese": 1156,
+       "US": 119490,
+       "RETN": 7062
+      }
+     ],
+     "AS6461 Zayo Bandwidth 50%, AS6939 Hurricane Electric LLC 15%, AS34019 Hivane Association 8%"
+    ]
+   ]
+  },
+  "GE": {
+   "behind": 6,
+   "sole": 0,
+   "links": {
+    "RETN": 6,
+    "other": 11,
+    "US": 1
+   },
+   "nat": [
+    [
+     198150,
+     "SIACOM JSC",
+     [
+      28,
+      145993,
+      {
+       "US": 132778,
+       "other": 6247,
+       "Russian": 173,
+       "Chinese": 6795
+      }
+     ],
+     "AS6939 Hurricane Electric LLC 45%, AS3356 Level 3 Parent, LLC 28%, AS174 Cogent Communications, LLC 17%"
+    ],
+    [
+     35805,
+     "JSC \"Silknet\"",
+     [
+      62,
+      19599,
+      {
+       "US": 9447,
+       "other": 10147,
+       "Russian": 5
+      }
+     ],
+     "AS3356 Level 3 Parent, LLC 48%, AS1299 Arelion Sweden AB 47%, AS20771 Caucasus Online Ltd. 2%"
+    ],
+    [
+     20771,
+     "Caucasus Online Ltd.",
+     [
+      11,
+      14262,
+      {
+       "other": 3706,
+       "US": 10556
+      }
+     ],
+     "AS3356 Level 3 Parent, LLC 38%, AS174 Cogent Communications, LLC 33%, AS47872 Sofia Connect EAD 24%"
+    ],
+    [
+     44327,
+     "DELTA COMM LLC",
+     [
+      3,
+      8116,
+      {
+       "other": 8116
+      }
+     ],
+     "AS15924 Vodafone Net Iletisim Hizmet 80%, AS16010 Magticom Ltd. 20%, AS64639 AS64639 0%"
+    ],
+    [
+     16010,
+     "Magticom Ltd.",
+     [
+      2,
+      6613,
+      {
+       "other": 6613
+      }
+     ],
+     "AS44327 DELTA COMM LLC 98%, AS57814 Cloud 9 Ltd. 2%"
+    ]
+   ]
+  },
+  "GR": {
+   "behind": 3,
+   "sole": 0,
+   "links": {
+    "other": 12,
+    "RETN": 3,
+    "US": 7
+   },
+   "nat": [
+    [
+     12713,
+     "Ote SA (Hellenic Telecommunications Organisation)",
+     [
+      93,
+      12336,
+      {
+       "US": 1939,
+       "other": 9776,
+       "Russian": 207,
+       "Chinese": 80,
+       "RETN": 334
+      }
+     ],
+     "AS1299 Arelion Sweden AB 16%, AS1273 Vodafone Group PLC 10%, AS3356 Level 3 Parent, LLC 9%"
+    ],
+    [
+     3329,
+     "Vodafone-panafon Hellenic Telecommunications Company SA",
+     [
+      8,
+      5185,
+      {
+       "other": 4788,
+       "US": 397
+      }
+     ],
+     "AS1273 Vodafone Group PLC 92%, AS6939 Hurricane Electric LLC 8%, AS8280 SYNAPSECOM S.A. Provider of  0%"
+    ],
+    [
+     25472,
+     "Nova Telecommunications & Media Single Member S.A",
+     [
+      15,
+      5123,
+      {
+       "other": 4514,
+       "US": 609
+      }
+     ],
+     "AS21215 UNITED GROUP NETWORK INFRAST 69%, AS6762 TELECOM ITALIA SPARKLE S.p.A 13%, AS6939 Hurricane Electric LLC 12%"
+    ],
+    [
+     199081,
+     "Lancom Ltd.",
+     [
+      52,
+      8163,
+      {
+       "US": 5960,
+       "other": 1224,
+       "RETN": 979
+      }
+     ],
+     "AS3257 GTT Communications Inc. 29%, AS3356 Level 3 Parent, LLC 27%, AS9002 RETN Limited 12%"
+    ],
+    [
+     6799,
+     "Ote SA (Hellenic Telecommunications Organisation)",
+     [
+      11,
+      8321,
+      {
+       "other": 8273,
+       "Chinese": 48
+      }
+     ],
+     "AS12713 Ote SA (Hellenic Telecommuni 97%, AS21320 GEANT Vereniging 1%, AS14840 BR.Digital Telecom 1%"
+    ]
+   ]
+  },
+  "HR": {
+   "behind": 4,
+   "sole": 0,
+   "links": {
+    "US": 7,
+    "RETN": 4,
+    "other": 8
+   },
+   "nat": [
+    [
+     44306,
+     "OMONIA d.o.o.",
+     [
+      81,
+      16797,
+      {
+       "US": 2497,
+       "other": 9991,
+       "Russian": 199,
+       "Chinese": 4036,
+       "RETN": 74
+      }
+     ],
+     "AS3491 PCCW Global (HK) Limited 24%, AS5511 Orange S.A. 15%, AS6939 Hurricane Electric LLC 7%"
+    ],
+    [
+     5391,
+     "Hrvatski Telekom d.d.",
+     [
+      14,
+      23869,
+      {
+       "other": 7021,
+       "US": 12739,
+       "RETN": 4109
+      }
+     ],
+     "AS6939 Hurricane Electric LLC 29%, AS9002 RETN Limited 17%, AS174 Cogent Communications, LLC 16%"
+    ],
+    [
+     15994,
+     "A1 Hrvatska d.o.o.",
+     [
+      11,
+      18044,
+      {
+       "other": 3738,
+       "US": 14306
+      }
+     ],
+     "AS6939 Hurricane Electric LLC 64%, AS8447 A1 Telekom Austria AG 16%, AS3356 Level 3 Parent, LLC 8%"
+    ],
+    [
+     205714,
+     "Telemach Hrvatska d.o.o.",
+     [
+      6,
+      6905,
+      {
+       "US": 3623,
+       "other": 3282
+      }
+     ],
+     "AS6939 Hurricane Electric LLC 44%, AS21215 UNITED GROUP NETWORK INFRAST 28%, AS3212 Telemach Slovenija d.o.o. 19%"
+    ],
+    [
+     13046,
+     "Hrvatski Telekom d.d.",
+     [
+      18,
+      5645,
+      {
+       "other": 4942,
+       "US": 703
+      }
+     ],
+     "AS5391 Hrvatski Telekom d.d. 63%, AS1299 Arelion Sweden AB 23%, AS3356 Level 3 Parent, LLC 12%"
+    ]
+   ]
+  },
+  "HU": {
+   "behind": 16,
+   "sole": 5,
+   "links": {
+    "RETN": 16,
+    "other": 15,
+    "US": 4
+   },
+   "nat": [
+    [
+     5483,
+     "Magyar Telekom Plc.",
+     [
+      19,
+      15414,
+      {
+       "other": 14856,
+       "Russian": 64,
+       "US": 295,
+       "RETN": 199
+      }
+     ],
+     "AS3320 Deutsche Telekom AG 92%, AS33891 Core-Backbone GmbH 3%, AS6939 Hurricane Electric LLC 2%"
+    ],
+    [
+     29278,
+     "Rackhost Zrt.",
+     [
+      41,
+      20230,
+      {
+       "other": 13141,
+       "US": 2984,
+       "RETN": 4105
+      }
+     ],
+     "AS5405 Inter.link GmbH 37%, AS9002 RETN Limited 20%, AS44306 OMONIA d.o.o. 11%"
+    ],
+    [
+     12301,
+     "One Hungary Ltd.",
+     [
+      59,
+      9479,
+      {
+       "other": 5964,
+       "Russian": 131,
+       "US": 711,
+       "RETN": 2673
+      }
+     ],
+     "AS1299 Arelion Sweden AB 30%, AS9002 RETN Limited 28%, AS6939 Hurricane Electric LLC 6%"
+    ],
+    [
+     39533,
+     "Asympto Networks Kft.",
+     [
+      2,
+      8693,
+      {
+       "US": 7965,
+       "other": 728
+      }
+     ],
+     "AS2914 NTT America, Inc. 92%, AS5511 Orange S.A. 8%"
+    ],
+    [
+     47169,
+     "Pro-M Zrt.",
+     [
+      15,
+      6182,
+      {
+       "other": 3378,
+       "US": 2766,
+       "RETN": 38
+      }
+     ],
+     "AS1299 Arelion Sweden AB 48%, AS3257 GTT Communications Inc. 20%, AS174 Cogent Communications, LLC 13%"
+    ]
+   ]
+  },
+  "IE": {
+   "behind": 1,
+   "sole": 0,
+   "links": {
+    "other": 1,
+    "RETN": 1,
+    "US": 1
+   },
+   "nat": [
+    [
+     39122,
+     "Blacknight Internet Solutions Limited",
+     [
+      64,
+      137384,
+      {
+       "US": 73098,
+       "other": 60440,
+       "Russian": 2089,
+       "RETN": 1757
+      }
+     ],
+     "AS1299 Arelion Sweden AB 32%, AS174 Cogent Communications, LLC 30%, AS6939 Hurricane Electric LLC 22%"
+    ],
+    [
+     31122,
+     "Digiweb ltd",
+     [
+      46,
+      48245,
+      {
+       "other": 5501,
+       "US": 39554,
+       "Russian": 266,
+       "Chinese": 896,
+       "RETN": 2028
+      }
+     ],
+     "AS6939 Hurricane Electric LLC 32%, AS6453 TATA COMMUNICATIONS (AMERICA 25%, AS6461 Zayo Bandwidth 14%"
+    ],
+    [
+     207044,
+     "Enet Telecommunications Networks Limited",
+     [
+      50,
+      5237,
+      {
+       "US": 4802,
+       "other": 372,
+       "Russian": 3,
+       "RETN": 60
+      }
+     ],
+     "AS6461 Zayo Bandwidth 44%, AS3257 GTT Communications Inc. 37%, AS6939 Hurricane Electric LLC 10%"
+    ],
+    [
+     5466,
+     "Eircom Limited",
+     [
+      68,
+      2601,
+      {
+       "US": 647,
+       "other": 1791,
+       "Russian": 31,
+       "Chinese": 21,
+       "RETN": 111
+      }
+     ],
+     "AS1299 Arelion Sweden AB 24%, AS174 Cogent Communications, LLC 12%, AS6939 Hurricane Electric LLC 12%"
+    ],
+    [
+     2110,
+     "Enet Communications LIMITED",
+     [
+      11,
+      2448,
+      {
+       "other": 1896,
+       "US": 319,
+       "RETN": 233
+      }
+     ],
+     "AS5400 British Telecommunications L 72%, AS6939 Hurricane Electric LLC 12%, AS9002 RETN Limited 10%"
+    ]
+   ]
+  },
+  "IT": {
+   "behind": 69,
+   "sole": 3,
+   "links": {
+    "other": 76,
+    "RETN": 69,
+    "US": 40,
+    "Russian": 2,
+    "Chinese": 1
+   },
+   "nat": [
+    [
+     6762,
+     "TELECOM ITALIA SPARKLE S.p.A.",
+     [
+      100,
+      1339347,
+      {
+       "US": 453191,
+       "Russian": 25700,
+       "other": 719730,
+       "Chinese": 80997,
+       "RETN": 59729
+      }
+     ],
+     "AS2914 NTT America, Inc. 11%, AS8280 SYNAPSECOM S.A. Provider of  10%, AS198477 TI SPARKLE GREECE SA 9%"
+    ],
+    [
+     12874,
+     "Fastweb SpA",
+     [
+      50,
+      49291,
+      {
+       "other": 37188,
+       "Russian": 334,
+       "US": 9280,
+       "RETN": 2489
+      }
+     ],
+     "AS3303 Swisscom (Schweiz) AG 33%, AS3356 Level 3 Parent, LLC 17%, AS1299 Arelion Sweden AB 16%"
+    ],
+    [
+     3269,
+     "Telecom Italia S.p.A.",
+     [
+      8,
+      29142,
+      {
+       "other": 29142
+      }
+     ],
+     "AS6762 TELECOM ITALIA SPARKLE S.p.A 98%, AS8244 TELECOM ITALIA SPARKLE S.p.A 1%, AS12779 IT.Gate S.p.A. 1%"
+    ],
+    [
+     41327,
+     "Fiber Telecom S.p.A.",
+     [
+      88,
+      149928,
+      {
+       "US": 109268,
+       "other": 36358,
+       "Russian": 378,
+       "Chinese": 3108,
+       "RETN": 816
+      }
+     ],
+     "AS6461 Zayo Bandwidth 21%, AS174 Cogent Communications, LLC 16%, AS6939 Hurricane Electric LLC 13%"
+    ],
+    [
+     1267,
+     "WIND TRE S.P.A.",
+     [
+      93,
+      13711,
+      {
+       "US": 3365,
+       "other": 9542,
+       "Russian": 336,
+       "Chinese": 3,
+       "RETN": 465
+      }
+     ],
+     "AS3356 Level 3 Parent, LLC 18%, AS1299 Arelion Sweden AB 17%, AS6762 TELECOM ITALIA SPARKLE S.p.A 9%"
+    ]
+   ]
+  },
+  "JP": {
+   "behind": 0,
+   "sole": 0,
+   "links": {},
+   "nat": [
+    [
+     7660,
+     "Asia Pacific Advanced Network - Japan",
+     [
+      8,
+      8119,
+      {
+       "US": 491,
+       "other": 7625,
+       "Chinese": 3
+      }
+     ],
+     "AS2500 WIDE Project 84%, AS11537 Internet2 6%, AS2516 KDDI CORPORATION 5%"
+    ],
+    [
+     2497,
+     "Internet Initiative Japan Inc.",
+     [
+      46,
+      269634,
+      {
+       "other": 68875,
+       "Russian": 5409,
+       "US": 184981,
+       "Chinese": 10369
+      }
+     ],
+     "AS174 Cogent Communications, LLC 19%, AS3356 Level 3 Parent, LLC 15%, AS1299 Arelion Sweden AB 12%"
+    ],
+    [
+     17676,
+     "SoftBank Mobile Corp.",
+     [
+      39,
+      35750,
+      {
+       "other": 17251,
+       "Russian": 269,
+       "Chinese": 2449,
+       "US": 15781
+      }
+     ],
+     "AS1299 Arelion Sweden AB 35%, AS2914 NTT America, Inc. 11%, AS3257 GTT Communications Inc. 10%"
+    ],
+    [
+     2516,
+     "KDDI CORPORATION",
+     [
+      38,
+      94155,
+      {
+       "Russian": 364,
+       "other": 54022,
+       "Chinese": 700,
+       "US": 39069
+      }
+     ],
+     "AS2518 BIGLOBE Inc. 43%, AS6939 Hurricane Electric LLC 23%, AS1299 Arelion Sweden AB 8%"
+    ],
+    [
+     2500,
+     "WIDE Project",
+     [
+      10,
+      145553,
+      {
+       "other": 40436,
+       "US": 102816,
+       "RETN": 2301
+      }
+     ],
+     "AS2914 NTT America, Inc. 53%, AS17676 SoftBank Mobile Corp. 23%, AS6939 Hurricane Electric LLC 17%"
+    ]
+   ]
+  },
+  "KR": {
+   "behind": 2,
+   "sole": 0,
+   "links": {
+    "US": 8,
+    "other": 10,
+    "RETN": 2,
+    "Chinese": 1
+   },
+   "nat": [
+    [
+     4766,
+     "Korea Telecom",
+     [
+      62,
+      153339,
+      {
+       "Russian": 1241,
+       "other": 31183,
+       "US": 112290,
+       "Chinese": 4157,
+       "RETN": 4468
+      }
+     ],
+     "AS6939 Hurricane Electric LLC 58%, AS1299 Arelion Sweden AB 9%, AS174 Cogent Communications, LLC 5%"
+    ],
+    [
+     3786,
+     "LG DACOM Corporation",
+     [
+      95,
+      59003,
+      {
+       "Russian": 390,
+       "other": 25978,
+       "US": 26164,
+       "Chinese": 2624,
+       "RETN": 3847
+      }
+     ],
+     "AS3356 Level 3 Parent, LLC 15%, AS6453 TATA COMMUNICATIONS (AMERICA 13%, AS1299 Arelion Sweden AB 7%"
+    ],
+    [
+     9318,
+     "SK Broadband Co Ltd",
+     [
+      74,
+      70772,
+      {
+       "other": 22051,
+       "Russian": 643,
+       "Chinese": 2197,
+       "US": 45353,
+       "RETN": 528
+      }
+     ],
+     "AS6939 Hurricane Electric LLC 49%, AS2914 NTT America, Inc. 10%, AS701 Verizon Business 4%"
+    ],
+    [
+     9957,
+     "KINX",
+     [
+      28,
+      21563,
+      {
+       "other": 7689,
+       "US": 10900,
+       "Russian": 26,
+       "Chinese": 2948
+      }
+     ],
+     "AS4766 Korea Telecom 35%, AS6939 Hurricane Electric LLC 23%, AS174 Cogent Communications, LLC 17%"
+    ],
+    [
+     9848,
+     "SEJONG NETWORKS",
+     [
+      17,
+      21002,
+      {
+       "other": 7908,
+       "Chinese": 11078,
+       "US": 1969,
+       "RETN": 47
+      }
+     ],
+     "AS15412 Flag Telecom UK Limited 31%, AS3491 PCCW Global (HK) Limited 25%, AS58453 China Mobile International L 13%"
+    ]
+   ]
+  },
+  "KZ": {
+   "behind": 5,
+   "sole": 0,
+   "links": {
+    "other": 9,
+    "Russian": 19,
+    "RETN": 5,
+    "Chinese": 4,
+    "US": 4
+   },
+   "nat": [
+    [
+     35168,
+     "TNS-Plus LLP",
+     [
+      57,
+      75972,
+      {
+       "other": 22200,
+       "Russian": 37141,
+       "Chinese": 134,
+       "US": 7366,
+       "RETN": 9131
+      }
+     ],
+     "AS20485 Joint Stock Company TransTel 26%, AS60280 Republican Unitary Enterpris 23%, AS3216 PJSC \"Vimpelcom\" 19%"
+    ],
+    [
+     41798,
+     "JSC Transtelecom",
+     [
+      9,
+      39552,
+      {
+       "other": 275,
+       "Russian": 20637,
+       "US": 4459,
+       "RETN": 14181
+      }
+     ],
+     "AS60299 Mezhdugorodnyaya Mezhdunarod 45%, AS9002 RETN Limited 36%, AS6939 Hurricane Electric LLC 11%"
+    ],
+    [
+     9198,
+     "JSC Kazakhtelecom",
+     [
+      37,
+      46656,
+      {
+       "Russian": 44236,
+       "other": 404,
+       "US": 640,
+       "Chinese": 893,
+       "RETN": 483
+      }
+     ],
+     "AS43727 JSC KVANT-TELEKOM 25%, AS20485 Joint Stock Company TransTel 24%, AS12389 PJSC Rostelecom 24%"
+    ],
+    [
+     35104,
+     "QMOBILE JSC",
+     [
+      37,
+      29148,
+      {
+       "Russian": 17808,
+       "other": 7687,
+       "US": 755,
+       "RETN": 2898
+      }
+     ],
+     "AS43727 JSC KVANT-TELEKOM 36%, AS3216 PJSC \"Vimpelcom\" 13%, AS41798 JSC Transtelecom 12%"
+    ],
+    [
+     21299,
+     "Kar-Tel LLC",
+     [
+      3,
+      11559,
+      {
+       "other": 11559
+      }
+     ],
+     "AS35168 TNS-Plus LLP 94%, AS15549 National Information Technol 3%, AS35566 Kar-Tel LLC 2%"
+    ]
+   ]
+  },
+  "LT": {
+   "behind": 26,
+   "sole": 0,
+   "links": {
+    "US": 21,
+    "RETN": 26,
+    "other": 51,
+    "Chinese": 2
+   },
+   "nat": [
+    [
+     28917,
+     "Fiord Networks, UAB",
+     [
+      116,
+      178971,
+      {
+       "US": 118023,
+       "Russian": 5654,
+       "other": 54416,
+       "RETN": 833,
+       "Chinese": 45
+      }
+     ],
+     "AS3257 GTT Communications Inc. 38%, AS6939 Hurricane Electric LLC 19%, AS6762 TELECOM ITALIA SPARKLE S.p.A 8%"
+    ],
+    [
+     13194,
+     "UAB \"Bite Lietuva\"",
+     [
+      100,
+      26280,
+      {
+       "US": 11605,
+       "Russian": 332,
+       "other": 9733,
+       "RETN": 4610
+      }
+     ],
+     "AS9002 RETN Limited 18%, AS3257 GTT Communications Inc. 13%, AS3356 Level 3 Parent, LLC 11%"
+    ],
+    [
+     8764,
+     "Telia Lietuva, AB",
+     [
+      16,
+      12615,
+      {
+       "other": 7812,
+       "US": 4803
+      }
+     ],
+     "AS1299 Arelion Sweden AB 58%, AS174 Cogent Communications, LLC 38%, AS33922 UAB Nacionalinis Telekomunik 2%"
+    ],
+    [
+     56630,
+     "Melbikomas UAB",
+     [
+      122,
+      23508,
+      {
+       "US": 11909,
+       "other": 10354,
+       "Russian": 1102,
+       "Chinese": 52,
+       "RETN": 91
+      }
+     ],
+     "AS174 Cogent Communications, LLC 16%, AS6762 TELECOM ITALIA SPARKLE S.p.A 13%, AS1299 Arelion Sweden AB 12%"
+    ],
+    [
+     8849,
+     "Melbikomas UAB",
+     [
+      47,
+      22438,
+      {
+       "other": 5866,
+       "US": 10461,
+       "Russian": 31,
+       "Chinese": 6080
+      }
+     ],
+     "AS4637 Telstra International Limite 16%, AS174 Cogent Communications, LLC 14%, AS6453 TATA COMMUNICATIONS (AMERICA 9%"
+    ]
+   ]
+  },
+  "LV": {
+   "behind": 36,
+   "sole": 7,
+   "links": {
+    "RETN": 44,
+    "other": 39,
+    "US": 7,
+    "Russian": 1
+   },
+   "nat": [
+    [
+     12578,
+     "SIA Tet",
+     [
+      85,
+      23206,
+      {
+       "US": 9327,
+       "Russian": 226,
+       "other": 13429,
+       "RETN": 224
+      }
+     ],
+     "AS2914 NTT America, Inc. 19%, AS174 Cogent Communications, LLC 15%, AS1299 Arelion Sweden AB 14%"
+    ],
+    [
+     2588,
+     "SIA \"BITE Latvija\"",
+     [
+      1,
+      11068,
+      {
+       "other": 11068
+      }
+     ],
+     "AS13194 UAB \"Bite Lietuva\" 100%"
+    ],
+    [
+     5518,
+     "SIA Tet",
+     [
+      2,
+      3733,
+      {
+       "other": 3733
+      }
+     ],
+     "AS1299 Arelion Sweden AB 97%, AS12578 SIA Tet 3%"
+    ],
+    [
+     42532,
+     "SIA VEESP",
+     [
+      38,
+      7560,
+      {
+       "Russian": 59,
+       "other": 3264,
+       "US": 6,
+       "RETN": 4231
+      }
+     ],
+     "AS9002 RETN Limited 56%, AS1299 Arelion Sweden AB 27%, AS25091 IP-Max SA 2%"
+    ],
+    [
+     8194,
+     "VAS \"Latvijas Valsts radio un televizijas centrs\"",
+     [
+      12,
+      6321,
+      {
+       "other": 3518,
+       "US": 2803
+      }
+     ],
+     "AS55002 F5, Inc. 33%, AS13194 UAB \"Bite Lietuva\" 25%, AS12578 SIA Tet 15%"
+    ]
+   ]
+  },
+  "MD": {
+   "behind": 9,
+   "sole": 0,
+   "links": {
+    "other": 30,
+    "RETN": 9,
+    "US": 9,
+    "Chinese": 1
+   },
+   "nat": [
+    [
+     25454,
+     "ORANGE MOLDOVA S.A.",
+     [
+      70,
+      7559,
+      {
+       "other": 5254,
+       "Russian": 51,
+       "US": 174,
+       "RETN": 2080
+      }
+     ],
+     "AS9050 Orange Romania S.A. 29%, AS9002 RETN Limited 28%, AS8953 Orange Romania S.A. 13%"
+    ],
+    [
+     8926,
+     "Moldtelecom SA",
+     [
+      94,
+      13768,
+      {
+       "other": 7475,
+       "US": 4557,
+       "Russian": 18,
+       "RETN": 1718
+      }
+     ],
+     "AS1299 Arelion Sweden AB 14%, AS174 Cogent Communications, LLC 13%, AS9002 RETN Limited 12%"
+    ],
+    [
+     43289,
+     "Trabia SRL",
+     [
+      36,
+      9298,
+      {
+       "other": 2706,
+       "US": 5795,
+       "Russian": 6,
+       "RETN": 791
+      }
+     ],
+     "AS6939 Hurricane Electric LLC 56%, AS57463 NetIX Communications JSC 14%, AS3223 Voxility LLP 9%"
+    ],
+    [
+     15836,
+     "Arax-Impex s.r.l.",
+     [
+      11,
+      9300,
+      {
+       "other": 9300
+      }
+     ],
+     "AS43289 Trabia SRL 84%, AS25454 ORANGE MOLDOVA S.A. 15%, AS60405 Radeon Service S.R.L. 0%"
+    ],
+    [
+     31252,
+     "StarNet Solutii SRL",
+     [
+      17,
+      4174,
+      {
+       "other": 2381,
+       "US": 630,
+       "Russian": 2,
+       "RETN": 1161
+      }
+     ],
+     "AS5405 Inter.link GmbH 49%, AS9002 RETN Limited 28%, AS174 Cogent Communications, LLC 15%"
+    ]
+   ]
+  },
+  "NL": {
+   "behind": 30,
+   "sole": 0,
+   "links": {
+    "RETN": 33,
+    "other": 196,
+    "US": 51,
+    "Russian": 14,
+    "Chinese": 6
+   },
+   "nat": [
+    [
+     6830,
+     "Liberty Global Europe Holding B.V.",
+     [
+      63,
+      456397,
+      {
+       "other": 291951,
+       "US": 149144,
+       "Chinese": 7389,
+       "RETN": 7913
+      }
+     ],
+     "AS6730 Sunrise GmbH 27%, AS1299 Arelion Sweden AB 11%, AS174 Cogent Communications, LLC 8%"
+    ],
+    [
+     39686,
+     "Eurofiber Nederland BV",
+     [
+      78,
+      24468,
+      {
+       "US": 11903,
+       "other": 12130,
+       "Russian": 228,
+       "RETN": 207
+      }
+     ],
+     "AS35625 Eurofiber France SAS 23%, AS3257 GTT Communications Inc. 19%, AS3356 Level 3 Parent, LLC 18%"
+    ],
+    [
+     15830,
+     "Equinix (EMEA) Acquisition Enterprises B.V.",
+     [
+      163,
+      234796,
+      {
+       "US": 84364,
+       "other": 141818,
+       "Chinese": 7390,
+       "Russian": 959,
+       "RETN": 265
+      }
+     ],
+     "AS1299 Arelion Sweden AB 21%, AS3257 GTT Communications Inc. 12%, AS4826 VOCUS PTY LTD 10%"
+    ],
+    [
+     20965,
+     "GEANT Vereniging",
+     [
+      9,
+      7997,
+      {
+       "other": 6953,
+       "US": 512,
+       "Chinese": 532
+      }
+     ],
+     "AS1103 SURF B.V. 65%, AS1853 ACONET 15%, AS24490 Trans-Eurasia Information Ne 7%"
+    ],
+    [
+     20562,
+     "Broadband Hosting B.V.",
+     [
+      104,
+      33629,
+      {
+       "US": 1655,
+       "other": 30626,
+       "Russian": 355,
+       "Chinese": 298,
+       "RETN": 695
+      }
+     ],
+     "AS24785 Broadband Hosting B.V. 27%, AS1103 SURF B.V. 24%, AS34549 meerfarbig GmbH & Co. KG 3%"
+    ]
+   ]
+  },
+  "PH": {
+   "behind": 3,
+   "sole": 0,
+   "links": {
+    "US": 8,
+    "RETN": 3,
+    "other": 8,
+    "Chinese": 6
+   },
+   "nat": [
+    [
+     9299,
+     "Philippine Long Distance Telephone Co.",
+     [
+      89,
+      55626,
+      {
+       "other": 10117,
+       "US": 31988,
+       "Russian": 158,
+       "Chinese": 13232,
+       "RETN": 131
+      }
+     ],
+     "AS6939 Hurricane Electric LLC 48%, AS23764 China Telecom Global Limited 21%, AS1299 Arelion Sweden AB 8%"
+    ],
+    [
+     135607,
+     "Infinivan Inc.",
+     [
+      25,
+      49503,
+      {
+       "other": 23998,
+       "US": 13415,
+       "Chinese": 11876,
+       "RETN": 214
+      }
+     ],
+     "AS15412 Flag Telecom UK Limited 39%, AS3356 Level 3 Parent, LLC 24%, AS4637 Telstra International Limite 24%"
+    ],
+    [
+     4775,
+     "Globe Telecom (GMCR,INC)",
+     [
+      97,
+      36196,
+      {
+       "other": 9120,
+       "Russian": 29,
+       "US": 23975,
+       "Chinese": 2891,
+       "RETN": 181
+      }
+     ],
+     "AS6939 Hurricane Electric LLC 51%, AS1299 Arelion Sweden AB 7%, AS15412 Flag Telecom UK Limited 7%"
+    ],
+    [
+     17639,
+     "ComClark Network & Technology Corp",
+     [
+      102,
+      145518,
+      {
+       "US": 85652,
+       "other": 27658,
+       "Russian": 2502,
+       "Chinese": 21416,
+       "RETN": 8290
+      }
+     ],
+     "AS6939 Hurricane Electric LLC 31%, AS3356 Level 3 Parent, LLC 15%, AS174 Cogent Communications, LLC 9%"
+    ],
+    [
+     9658,
+     "Robinsons Bank Corporation",
+     [
+      102,
+      10427,
+      {
+       "US": 3406,
+       "Russian": 143,
+       "other": 5515,
+       "Chinese": 1318,
+       "RETN": 45
+      }
+     ],
+     "AS57463 NetIX Communications JSC 21%, AS6939 Hurricane Electric LLC 10%, AS2914 NTT America, Inc. 7%"
+    ]
+   ]
+  },
+  "PL": {
+   "behind": 54,
+   "sole": 0,
+   "links": {
+    "other": 118,
+    "RETN": 54,
+    "US": 38,
+    "Chinese": 1
+   },
+   "nat": [
+    [
+     50263,
+     "A-Systems Sp. z o.o.",
+     [
+      53,
+      16863,
+      {
+       "other": 9131,
+       "US": 7708,
+       "Russian": 21,
+       "Chinese": 3
+      }
+     ],
+     "AS3257 GTT Communications Inc. 21%, AS2914 NTT America, Inc. 19%, AS60159 EUROLINE UKRAINE LLC 7%"
+    ],
+    [
+     20804,
+     "Exatel S.A.",
+     [
+      97,
+      41596,
+      {
+       "other": 24519,
+       "US": 16389,
+       "Russian": 597,
+       "Chinese": 4,
+       "RETN": 87
+      }
+     ],
+     "AS6461 Zayo Bandwidth 18%, AS6453 TATA COMMUNICATIONS (AMERICA 17%, AS6762 TELECOM ITALIA SPARKLE S.p.A 9%"
+    ],
+    [
+     5617,
+     "Orange Polska Spolka Akcyjna",
+     [
+      2,
+      32646,
+      {
+       "other": 32646
+      }
+     ],
+     "AS1299 Arelion Sweden AB 77%, AS5511 Orange S.A. 23%"
+    ],
+    [
+     12741,
+     "Netia SA",
+     [
+      92,
+      72850,
+      {
+       "US": 32587,
+       "other": 39362,
+       "Russian": 791,
+       "Chinese": 2,
+       "RETN": 108
+      }
+     ],
+     "AS57463 NetIX Communications JSC 23%, AS174 Cogent Communications, LLC 15%, AS3356 Level 3 Parent, LLC 13%"
+    ],
+    [
+     201054,
+     "Stowarzyszenie e-Poludnie",
+     [
+      18,
+      10436,
+      {
+       "other": 6497,
+       "US": 3899,
+       "Russian": 40
+      }
+     ],
+     "AS6939 Hurricane Electric LLC 26%, AS24115 Equinix Asia Pacific Pte Ltd 17%, AS3303 Swisscom (Schweiz) AG 16%"
+    ]
+   ]
+  },
+  "RO": {
+   "behind": 18,
+   "sole": 1,
+   "links": {
+    "RETN": 18,
+    "US": 15,
+    "other": 36
+   },
+   "nat": [
+    [
+     6663,
+     "Euroweb Romania S.R.L.",
+     [
+      113,
+      55139,
+      {
+       "US": 8627,
+       "other": 45531,
+       "Russian": 493,
+       "Chinese": 1,
+       "RETN": 487
+      }
+     ],
+     "AS5405 Inter.link GmbH 35%, AS2914 NTT America, Inc. 8%, AS1299 Arelion Sweden AB 6%"
+    ],
+    [
+     6204,
+     "INTERKVM HOST SRL",
+     [
+      111,
+      53298,
+      {
+       "US": 15287,
+       "other": 37413,
+       "Russian": 502,
+       "RETN": 96
+      }
+     ],
+     "AS1299 Arelion Sweden AB 13%, AS174 Cogent Communications, LLC 10%, AS2914 NTT America, Inc. 7%"
+    ],
+    [
+     6910,
+     "DIGI ROMANIA S.A.",
+     [
+      64,
+      76720,
+      {
+       "other": 49912,
+       "US": 26141,
+       "Russian": 664,
+       "Chinese": 3
+      }
+     ],
+     "AS8708 DIGI ROMANIA S.A. 26%, AS1299 Arelion Sweden AB 19%, AS3356 Level 3 Parent, LLC 14%"
+    ],
+    [
+     8708,
+     "DIGI ROMANIA S.A.",
+     [
+      4,
+      64498,
+      {
+       "other": 64498
+      }
+     ],
+     "AS6910 DIGI ROMANIA S.A. 100%, AS12310 iNES GROUP SRL 0%, AS58175 AD Auto Total SRL 0%"
+    ],
+    [
+     9050,
+     "Orange Romania S.A.",
+     [
+      88,
+      33240,
+      {
+       "US": 11671,
+       "other": 20867,
+       "Russian": 672,
+       "RETN": 30
+      }
+     ],
+     "AS6939 Hurricane Electric LLC 14%, AS1299 Arelion Sweden AB 13%, AS3356 Level 3 Parent, LLC 11%"
+    ]
+   ]
+  },
+  "RS": {
+   "behind": 5,
+   "sole": 0,
+   "links": {
+    "other": 14,
+    "RETN": 5,
+    "US": 7
+   },
+   "nat": [
+    [
+     21215,
+     "UNITED GROUP NETWORK INFRASTRUCTURE d.o.o. Beograd",
+     [
+      72,
+      8173,
+      {
+       "US": 3405,
+       "other": 4674,
+       "Russian": 77,
+       "RETN": 17
+      }
+     ],
+     "AS174 Cogent Communications, LLC 26%, AS1299 Arelion Sweden AB 21%, AS3356 Level 3 Parent, LLC 14%"
+    ],
+    [
+     8400,
+     "TELEKOM SRBIJA a.d.",
+     [
+      83,
+      23209,
+      {
+       "US": 7197,
+       "other": 12556,
+       "RETN": 3456
+      }
+     ],
+     "AS9002 RETN Limited 15%, AS3356 Level 3 Parent, LLC 15%, AS1299 Arelion Sweden AB 12%"
+    ],
+    [
+     15958,
+     "CETIN Ltd. Belgrade",
+     [
+      85,
+      12596,
+      {
+       "US": 4160,
+       "other": 6406,
+       "Russian": 52,
+       "Chinese": 1,
+       "RETN": 1977
+      }
+     ],
+     "AS1299 Arelion Sweden AB 17%, AS9002 RETN Limited 16%, AS3356 Level 3 Parent, LLC 14%"
+    ],
+    [
+     13004,
+     "Serbian Open Exchange DOO",
+     [
+      46,
+      38224,
+      {
+       "other": 11737,
+       "US": 24359,
+       "RETN": 2128
+      }
+     ],
+     "AS6939 Hurricane Electric LLC 63%, AS9002 RETN Limited 6%, AS137409 GSL Networks Pty LTD 4%"
+    ],
+    [
+     31042,
+     "Yettel d.o.o.",
+     [
+      62,
+      9444,
+      {
+       "other": 9182,
+       "Russian": 159,
+       "US": 103
+      }
+     ],
+     "AS15958 CETIN Ltd. Belgrade 62%, AS13004 Serbian Open Exchange DOO 5%, AS21215 UNITED GROUP NETWORK INFRAST 3%"
+    ]
+   ]
+  },
+  "RU": {
+   "behind": 307,
+   "sole": 1,
+   "links": {
+    "RETN": 601,
+    "Russian": 707,
+    "other": 129,
+    "Chinese": 2,
+    "US": 5
+   },
+   "nat": [
+    [
+     12389,
+     "PJSC Rostelecom",
+     [
+      68,
+      527967,
+      {
+       "other": 122350,
+       "Russian": 5080,
+       "US": 376282,
+       "Chinese": 24255
+      }
+     ],
+     "AS6939 Hurricane Electric LLC 64%, AS1299 Arelion Sweden AB 7%, AS3257 GTT Communications Inc. 5%"
+    ],
+    [
+     3216,
+     "PJSC \"Vimpelcom\"",
+     [
+      106,
+      221832,
+      {
+       "US": 82435,
+       "other": 128376,
+       "Russian": 4249,
+       "RETN": 6675,
+       "Chinese": 97
+      }
+     ],
+     "AS3356 Level 3 Parent, LLC 17%, AS1299 Arelion Sweden AB 13%, AS3257 GTT Communications Inc. 9%"
+    ],
+    [
+     31133,
+     "PJSC MegaFon",
+     [
+      115,
+      164345,
+      {
+       "US": 32592,
+       "other": 112825,
+       "Russian": 2256,
+       "Chinese": 16671,
+       "RETN": 1
+      }
+     ],
+     "AS6939 Hurricane Electric LLC 18%, AS1299 Arelion Sweden AB 16%, AS6762 TELECOM ITALIA SPARKLE S.p.A 15%"
+    ],
+    [
+     20485,
+     "Joint Stock Company TransTeleCom",
+     [
+      109,
+      188837,
+      {
+       "Russian": 16546,
+       "other": 129686,
+       "Chinese": 18051,
+       "US": 24552,
+       "RETN": 2
+      }
+     ],
+     "AS1299 Arelion Sweden AB 19%, AS6762 TELECOM ITALIA SPARKLE S.p.A 11%, AS6453 TATA COMMUNICATIONS (AMERICA 8%"
+    ],
+    [
+     57304,
+     "JSC \"RetnNet\"",
+     [
+      82,
+      112517,
+      {
+       "US": 4308,
+       "Russian": 825,
+       "other": 42901,
+       "RETN": 64483
+      }
+     ],
+     "AS9002 RETN Limited 57%, AS6939 Hurricane Electric LLC 3%, AS34549 meerfarbig GmbH & Co. KG 3%"
+    ]
+   ]
+  },
+  "SE": {
+   "behind": 2,
+   "sole": 0,
+   "links": {
+    "RETN": 2,
+    "other": 4
+   },
+   "nat": [
+    [
+     1299,
+     "Arelion Sweden AB",
+     [
+      0,
+      0,
+      {}
+     ],
+     "none"
+    ],
+    [
+     6797,
+     "GlobalConnect AB",
+     [
+      76,
+      98416,
+      {
+       "US": 1668,
+       "other": 96685,
+       "Russian": 57,
+       "RETN": 6
+      }
+     ],
+     "AS31027 GlobalConnect A/S 76%, AS12552 GlobalConnect AB 2%, AS34549 meerfarbig GmbH & Co. KG 1%"
+    ],
+    [
+     12552,
+     "GlobalConnect AB",
+     [
+      83,
+      60753,
+      {
+       "US": 11279,
+       "Russian": 1063,
+       "other": 45967,
+       "Chinese": 581,
+       "RETN": 1863
+      }
+     ],
+     "AS6797 GlobalConnect AB 24%, AS3356 Level 3 Parent, LLC 13%, AS31027 GlobalConnect A/S 11%"
+    ],
+    [
+     1257,
+     "Tele2 Sverige AB",
+     [
+      39,
+      197299,
+      {
+       "other": 98818,
+       "US": 87313,
+       "Chinese": 3273,
+       "RETN": 7895
+      }
+     ],
+     "AS1299 Arelion Sweden AB 32%, AS6939 Hurricane Electric LLC 15%, AS174 Cogent Communications, LLC 12%"
+    ],
+    [
+     3399,
+     "Obenet AB",
+     [
+      60,
+      161555,
+      {
+       "US": 95193,
+       "Russian": 6731,
+       "other": 57534,
+       "Chinese": 2097
+      }
+     ],
+     "AS6453 TATA COMMUNICATIONS (AMERICA 30%, AS5511 Orange S.A. 14%, AS3257 GTT Communications Inc. 12%"
+    ]
+   ]
+  },
+  "SG": {
+   "behind": 17,
+   "sole": 1,
+   "links": {
+    "other": 169,
+    "Russian": 9,
+    "Chinese": 22,
+    "US": 47,
+    "RETN": 19
+   },
+   "nat": [
+    [
+     7473,
+     "Singapore Telecommunications (SINGTEL Internet Exchange)",
+     [
+      41,
+      236107,
+      {
+       "other": 112336,
+       "Russian": 107,
+       "Chinese": 2784,
+       "US": 116894,
+       "RETN": 3986
+      }
+     ],
+     "AS6461 Zayo Bandwidth 30%, AS7474 SingTel Optus Pty Ltd 24%, AS6939 Hurricane Electric LLC 16%"
+    ],
+    [
+     64049,
+     "Reliance Jio Infocomm Pte.Ltd",
+     [
+      113,
+      140993,
+      {
+       "US": 40464,
+       "other": 72129,
+       "Chinese": 23819,
+       "Russian": 699,
+       "RETN": 3882
+      }
+     ],
+     "AS4637 Telstra International Limite 16%, AS1299 Arelion Sweden AB 11%, AS174 Cogent Communications, LLC 11%"
+    ],
+    [
+     139057,
+     "Edgenext Legend Dynasty Pte. Ltd.",
+     [
+      170,
+      37938,
+      {
+       "other": 21973,
+       "US": 8409,
+       "Russian": 3105,
+       "Chinese": 3430,
+       "RETN": 1021
+      }
+     ],
+     "AS21859 Zenlayer Inc 12%, AS35598 INETCOM CARRIER LLC 4%, AS43766 Mobile Telecommunication Com 3%"
+    ],
+    [
+     4657,
+     "Starhub Ltd.",
+     [
+      94,
+      34257,
+      {
+       "Chinese": 2815,
+       "US": 14404,
+       "other": 15229,
+       "Russian": 275,
+       "RETN": 1534
+      }
+     ],
+     "AS174 Cogent Communications, LLC 15%, AS1299 Arelion Sweden AB 15%, AS6939 Hurricane Electric LLC 13%"
+    ],
+    [
+     55518,
+     "Singapore Internet Exchange Limited",
+     [
+      1,
+      183,
+      {
+       "Chinese": 183
+      }
+     ],
+     "AS23764 China Telecom Global Limited 100%"
+    ]
+   ]
+  },
+  "SK": {
+   "behind": 3,
+   "sole": 0,
+   "links": {
+    "RETN": 3,
+    "US": 4,
+    "other": 6
+   },
+   "nat": [
+    [
+     59796,
+     "StormWall s.r.o.",
+     [
+      97,
+      34104,
+      {
+       "US": 9578,
+       "other": 19585,
+       "Chinese": 4359,
+       "Russian": 430,
+       "RETN": 152
+      }
+     ],
+     "AS1299 Arelion Sweden AB 29%, AS2914 NTT America, Inc. 19%, AS6939 Hurricane Electric LLC 8%"
+    ],
+    [
+     31230,
+     "Slovak University of Technology in Bratislava",
+     [
+      8,
+      1565,
+      {
+       "other": 1430,
+       "RETN": 135
+      }
+     ],
+     "AS5405 Inter.link GmbH 32%, AS48362 Stadtwerke Feldkirch 21%, AS47147 Anexia Cloud Solutions GmbH 18%"
+    ],
+    [
+     6855,
+     "Slovak Telekom, a.s.",
+     [
+      10,
+      25861,
+      {
+       "other": 23876,
+       "US": 1985
+      }
+     ],
+     "AS1299 Arelion Sweden AB 61%, AS3320 Deutsche Telekom AG 18%, AS33891 Core-Backbone GmbH 13%"
+    ],
+    [
+     5578,
+     "SWAN, a.s.",
+     [
+      61,
+      12148,
+      {
+       "other": 8182,
+       "US": 3712,
+       "Russian": 194,
+       "RETN": 60
+      }
+     ],
+     "AS1299 Arelion Sweden AB 28%, AS174 Cogent Communications, LLC 23%, AS6939 Hurricane Electric LLC 6%"
+    ],
+    [
+     31117,
+     "ENERGOTEL a.s.",
+     [
+      20,
+      17056,
+      {
+       "other": 12259,
+       "US": 4797
+      }
+     ],
+     "AS60068 Datacamp Limited 38%, AS6939 Hurricane Electric LLC 25%, AS39392 SH.cz s.r.o. 13%"
+    ]
+   ]
+  },
+  "TR": {
+   "behind": 17,
+   "sole": 0,
+   "links": {
+    "other": 61,
+    "Russian": 2,
+    "RETN": 17,
+    "US": 9
+   },
+   "nat": [
+    [
+     9121,
+     "Turk Telekomunikasyon Anonim Sirketi",
+     [
+      37,
+      117429,
+      {
+       "Russian": 2112,
+       "other": 48469,
+       "US": 65456,
+       "Chinese": 6,
+       "RETN": 1386
+      }
+     ],
+     "AS1299 Arelion Sweden AB 25%, AS3356 Level 3 Parent, LLC 19%, AS2914 NTT America, Inc. 18%"
+    ],
+    [
+     34984,
+     "Superonline Iletisim Hizmetleri A.S.",
+     [
+      11,
+      100813,
+      {
+       "other": 9604,
+       "US": 90849,
+       "Chinese": 360
+      }
+     ],
+     "AS3356 Level 3 Parent, LLC 37%, AS3257 GTT Communications Inc. 34%, AS6453 TATA COMMUNICATIONS (AMERICA 18%"
+    ],
+    [
+     15924,
+     "Vodafone Net Iletisim Hizmetler AS",
+     [
+      16,
+      58380,
+      {
+       "other": 34295,
+       "US": 24085
+      }
+     ],
+     "AS1273 Vodafone Group PLC 37%, AS3257 GTT Communications Inc. 31%, AS6762 TELECOM ITALIA SPARKLE S.p.A 20%"
+    ],
+    [
+     12735,
+     "TurkNet Iletisim Hizmetleri A.S.",
+     [
+      61,
+      88907,
+      {
+       "US": 11953,
+       "other": 76738,
+       "Russian": 216
+      }
+     ],
+     "AS60707 Kapteyan Bilisim Teknolojile 57%, AS216265 ARISTO NETWORKS LTD 12%, AS57463 NetIX Communications JSC 8%"
+    ],
+    [
+     208972,
+     "GIBIRNET ILETISIM HIZMETLERI SANAYI VE TICARET LIMITED SIRKETI",
+     [
+      47,
+      74987,
+      {
+       "other": 38770,
+       "Russian": 553,
+       "US": 35554,
+       "RETN": 110
+      }
+     ],
+     "AS6939 Hurricane Electric LLC 40%, AS6204 INTERKVM HOST SRL 31%, AS3257 GTT Communications Inc. 8%"
+    ]
+   ]
+  },
+  "TW": {
+   "behind": 10,
+   "sole": 2,
+   "links": {
+    "US": 8,
+    "RETN": 10,
+    "other": 20,
+    "Chinese": 11
+   },
+   "nat": [
+    [
+     3462,
+     "Chunghwa Telecom Co., Ltd.",
+     [
+      87,
+      16624,
+      {
+       "US": 1567,
+       "other": 14201,
+       "Russian": 111,
+       "Chinese": 649,
+       "RETN": 96
+      }
+     ],
+     "AS9680 Data Communication Business  57%, AS6939 Hurricane Electric LLC 5%, AS134823 Sky Digital Co., Ltd. 3%"
+    ],
+    [
+     9680,
+     "Data Communication Business Group,",
+     [
+      19,
+      9804,
+      {
+       "other": 2252,
+       "US": 7503,
+       "Chinese": 49
+      }
+     ],
+     "AS6939 Hurricane Electric LLC 36%, AS174 Cogent Communications, LLC 28%, AS1299 Arelion Sweden AB 12%"
+    ],
+    [
+     4780,
+     "Digital United Inc.",
+     [
+      22,
+      38340,
+      {
+       "other": 685,
+       "US": 16420,
+       "Chinese": 7337,
+       "Russian": 140,
+       "RETN": 13758
+      }
+     ],
+     "AS9002 RETN Limited 36%, AS6453 TATA COMMUNICATIONS (AMERICA 19%, AS3491 PCCW Global (HK) Limited 18%"
+    ],
+    [
+     17408,
+     "AboveNet Communications Taiwan Co., Ltd",
+     [
+      24,
+      27096,
+      {
+       "other": 6313,
+       "Russian": 216,
+       "Chinese": 223,
+       "US": 20326,
+       "RETN": 18
+      }
+     ],
+     "AS6939 Hurricane Electric LLC 75%, AS15412 Flag Telecom UK Limited 15%, AS3462 Chunghwa Telecom Co., Ltd. 5%"
+    ],
+    [
+     9505,
+     "Chunghwa Telecom Co., Ltd.",
+     [
+      48,
+      14337,
+      {
+       "other": 5523,
+       "US": 7316,
+       "Russian": 141,
+       "Chinese": 685,
+       "RETN": 672
+      }
+     ],
+     "AS1299 Arelion Sweden AB 30%, AS174 Cogent Communications, LLC 22%, AS3356 Level 3 Parent, LLC 18%"
+    ]
+   ]
+  },
+  "UA": {
+   "behind": 126,
+   "sole": 2,
+   "links": {
+    "RETN": 126,
+    "other": 332,
+    "US": 62
+   },
+   "nat": [
+    [
+     35320,
+     "Eurotranstelecom Ltd",
+     [
+      80,
+      21309,
+      {
+       "US": 1415,
+       "other": 19447,
+       "Russian": 351,
+       "RETN": 96
+      }
+     ],
+     "AS1299 Arelion Sweden AB 38%, AS6939 Hurricane Electric LLC 4%, AS34549 meerfarbig GmbH & Co. KG 3%"
+    ],
+    [
+     3326,
+     "PRIVATE JOINT STOCK COMPANY \"DATAGROUP\"",
+     [
+      82,
+      42094,
+      {
+       "US": 10083,
+       "other": 22650,
+       "Russian": 534,
+       "RETN": 8827
+      }
+     ],
+     "AS9002 RETN Limited 21%, AS1299 Arelion Sweden AB 20%, AS6939 Hurricane Electric LLC 13%"
+    ],
+    [
+     35297,
+     "Dataline LLC",
+     [
+      91,
+      44906,
+      {
+       "US": 32345,
+       "other": 11693,
+       "Russian": 57,
+       "Chinese": 1,
+       "RETN": 810
+      }
+     ],
+     "AS6939 Hurricane Electric LLC 66%, AS1299 Arelion Sweden AB 7%, AS3257 GTT Communications Inc. 5%"
+    ],
+    [
+     3255,
+     "LLC EKSINTECH",
+     [
+      46,
+      59346,
+      {
+       "US": 48750,
+       "other": 9194,
+       "Russian": 6,
+       "RETN": 1396
+      }
+     ],
+     "AS6939 Hurricane Electric LLC 69%, AS174 Cogent Communications, LLC 5%, AS1299 Arelion Sweden AB 5%"
+    ],
+    [
+     50581,
+     "Ukrainian Telecommunication Group LLC",
+     [
+      61,
+      9893,
+      {
+       "other": 8042,
+       "Russian": 80,
+       "US": 449,
+       "RETN": 1322
+      }
+     ],
+     "AS6204 INTERKVM HOST SRL 31%, AS5405 Inter.link GmbH 22%, AS9002 RETN Limited 13%"
+    ]
+   ]
+  },
+  "GB": {
+   "behind": 49,
+   "sole": 2,
+   "links": {
+    "US": 61,
+    "RETN": 51,
+    "other": 165,
+    "Russian": 5,
+    "Chinese": 7
+   },
+   "nat": [
+    [
+     9002,
+     "RETN Limited",
+     [
+      147,
+      826837,
+      {
+       "other": 521698,
+       "US": 269778,
+       "Russian": 4011,
+       "Chinese": 25341,
+       "RETN": 6009
+      }
+     ],
+     "AS3356 Level 3 Parent, LLC 11%, AS6762 TELECOM ITALIA SPARKLE S.p.A 7%, AS47147 Anexia Cloud Solutions GmbH 6%"
+    ],
+    [
+     8220,
+     "COLT Technology Services Group Limited",
+     [
+      112,
+      257539,
+      {
+       "Russian": 2932,
+       "other": 176191,
+       "US": 66788,
+       "Chinese": 11628
+      }
+     ],
+     "AS8758 Iway AG 18%, AS3356 Level 3 Parent, LLC 13%, AS1299 Arelion Sweden AB 13%"
+    ],
+    [
+     52025,
+     "ParadoxNetworks Limited",
+     [
+      116,
+      87239,
+      {
+       "Chinese": 71,
+       "US": 36149,
+       "other": 50933,
+       "Russian": 32,
+       "RETN": 54
+      }
+     ],
+     "AS6939 Hurricane Electric LLC 28%, AS34927 iFog GmbH 17%, AS835 GoCodeIT Inc 15%"
+    ],
+    [
+     15412,
+     "Flag Telecom UK Limited",
+     [
+      68,
+      141924,
+      {
+       "Russian": 166,
+       "other": 45400,
+       "US": 89846,
+       "Chinese": 6309,
+       "RETN": 203
+      }
+     ],
+     "AS6939 Hurricane Electric LLC 56%, AS15802 Emirates Integrated Telecomm 10%, AS1299 Arelion Sweden AB 6%"
+    ],
+    [
+     30844,
+     "Liquid Telecommunications Ltd",
+     [
+      121,
+      80635,
+      {
+       "US": 38917,
+       "other": 37245,
+       "Russian": 928,
+       "Chinese": 3273,
+       "RETN": 272
+      }
+     ],
+     "AS3257 GTT Communications Inc. 13%, AS174 Cogent Communications, LLC 13%, AS3356 Level 3 Parent, LLC 10%"
+    ]
+   ]
+  },
+  "US": {
+   "behind": 36,
+   "sole": 1,
+   "links": {
+    "other": 368,
+    "RETN": 42,
+    "US": 137,
+    "Chinese": 46,
+    "Russian": 7
+   },
+   "nat": [
+    [
+     3356,
+     "Level 3 Parent, LLC",
+     [
+      0,
+      0,
+      {}
+     ],
+     "none"
+    ],
+    [
+     3257,
+     "GTT Communications Inc.",
+     [
+      110,
+      1553004,
+      {
+       "Chinese": 89353,
+       "other": 954241,
+       "Russian": 37168,
+       "US": 379530,
+       "RETN": 92712
+      }
+     ],
+     "AS1299 Arelion Sweden AB 10%, AS12586 GHOSTnet GmbH 7%, AS3356 Level 3 Parent, LLC 6%"
+    ],
+    [
+     174,
+     "Cogent Communications, LLC",
+     [
+      199,
+      3181991,
+      {
+       "Chinese": 197718,
+       "US": 564533,
+       "other": 2419694,
+       "Russian": 46
+      }
+     ],
+     "AS1299 Arelion Sweden AB 11%, AS3356 Level 3 Parent, LLC 4%, AS327727 C-Squared Limited 4%"
+    ],
+    [
+     6453,
+     "TATA COMMUNICATIONS (AMERICA) INC",
+     [
+      96,
+      1615259,
+      {
+       "other": 950696,
+       "US": 496525,
+       "Chinese": 82243,
+       "Russian": 21786,
+       "RETN": 64009
+      }
+     ],
+     "AS1299 Arelion Sweden AB 12%, AS174 Cogent Communications, LLC 7%, AS3356 Level 3 Parent, LLC 6%"
+    ],
+    [
+     2914,
+     "NTT America, Inc.",
+     [
+      125,
+      1485663,
+      {
+       "other": 1066284,
+       "Chinese": 65580,
+       "US": 295439,
+       "RETN": 58360
+      }
+     ],
+     "AS3356 Level 3 Parent, LLC 8%, AS6762 TELECOM ITALIA SPARKLE S.p.A 6%, AS47692 Nessus GmbH 5%"
+    ]
+   ]
+  },
+  "UZ": {
+   "behind": 2,
+   "sole": 0,
+   "links": {
+    "Russian": 7,
+    "other": 7,
+    "US": 5,
+    "RETN": 3,
+    "Chinese": 1
+   },
+   "nat": [
+    [
+     28910,
+     "\"Uzbektelekom\" Joint Stock Company",
+     [
+      42,
+      230997,
+      {
+       "Russian": 55010,
+       "other": 37042,
+       "US": 87450,
+       "Chinese": 21051,
+       "RETN": 30444
+      }
+     ],
+     "AS9002 RETN Limited 13%, AS3356 Level 3 Parent, LLC 13%, AS12389 PJSC Rostelecom 13%"
+    ],
+    [
+     34250,
+     "\"Uzbektelekom\" Joint Stock Company",
+     [
+      1,
+      16469,
+      {
+       "other": 16469
+      }
+     ],
+     "AS28910 \"Uzbektelekom\" Joint Stock C 100%"
+    ],
+    [
+     34718,
+     "\"IST TELEKOM\" JV LLC",
+     [
+      1,
+      10396,
+      {
+       "other": 10396
+      }
+     ],
+     "AS28910 \"Uzbektelekom\" Joint Stock C 100%"
+    ],
+    [
+     43060,
+     "IPLUS LLC",
+     [
+      2,
+      6496,
+      {
+       "other": 6496
+      }
+     ],
+     "AS28910 \"Uzbektelekom\" Joint Stock C 96%, AS34250 \"Uzbektelekom\" Joint Stock C 4%"
+    ],
+    [
+     12365,
+     "JC LLC Sarkor-Telecom",
+     [
+      1,
+      3420,
+      {
+       "other": 3420
+      }
+     ],
+     "AS28910 \"Uzbektelekom\" Joint Stock C 100%"
+    ]
+   ]
+  },
+  "HK": {
+   "behind": 18,
+   "sole": 0,
+   "links": {
+    "US": 55,
+    "RETN": 19,
+    "other": 52,
+    "Chinese": 36,
+    "Russian": 1
+   },
+   "nat": [
+    [
+     3491,
+     "PCCW Global (HK) Limited",
+     [
+      86,
+      882216,
+      {
+       "other": 328679,
+       "Russian": 24172,
+       "Chinese": 156108,
+       "US": 352739,
+       "RETN": 20518
+      }
+     ],
+     "AS38008 Aperture Science Limited 17%, AS174 Cogent Communications, LLC 10%, AS1299 Arelion Sweden AB 10%"
+    ],
+    [
+     4637,
+     "Telstra International Limited",
+     [
+      105,
+      642302,
+      {
+       "other": 419048,
+       "US": 198017,
+       "Chinese": 6736,
+       "Russian": 75,
+       "RETN": 18426
+      }
+     ],
+     "AS1221 Telstra Limited 43%, AS6939 Hurricane Electric LLC 22%, AS3356 Level 3 Parent, LLC 4%"
+    ],
+    [
+     58453,
+     "China Mobile International Limited",
+     [
+      143,
+      166971,
+      {
+       "other": 93935,
+       "US": 59186,
+       "Chinese": 5812,
+       "Russian": 2064,
+       "RETN": 5974
+      }
+     ],
+     "AS1299 Arelion Sweden AB 16%, AS174 Cogent Communications, LLC 7%, AS2914 NTT America, Inc. 7%"
+    ],
+    [
+     23764,
+     "China Telecom Global Limited",
+     [
+      148,
+      119853,
+      {
+       "US": 39838,
+       "other": 65831,
+       "Russian": 5556,
+       "Chinese": 8188,
+       "RETN": 440
+      }
+     ],
+     "AS3356 Level 3 Parent, LLC 9%, AS6762 TELECOM ITALIA SPARKLE S.p.A 8%, AS3257 GTT Communications Inc. 7%"
+    ],
+    [
+     9304,
+     "HGC Global Communications Limited",
+     [
+      125,
+      109383,
+      {
+       "US": 40947,
+       "other": 65413,
+       "Chinese": 2313,
+       "Russian": 193,
+       "RETN": 517
+      }
+     ],
+     "AS15412 Flag Telecom UK Limited 35%, AS6453 TATA COMMUNICATIONS (AMERICA 15%, AS2914 NTT America, Inc. 11%"
+    ]
+   ]
+  }
+ },
+ "flagged": {
+  "12389": [
+   "name-only candidate match to OFAC entry PUBLIC JOINT STOCK COMPANY ROSTELECOM (non-SDN consolidated list, program RUSSIA-EO14024); identity not verified; state-controlled operator by name (ownership not verified here)",
+   "PJSC Rostelecom"
+  ],
+  "20485": [
+   "state-controlled operator by name (ownership not verified here)",
+   "Joint Stock Company TransTeleCom"
+  ],
+  "31133": [
+   "name-only candidate match to OFAC entry MEGAFON PAO (SDN, program RUSSIA-EO14024); identity not verified",
+   "PJSC MegaFon"
+  ],
+  "43226": [
+   "name-only candidate match to OFAC entry LIMITED LIABILITY COMPANY SAFEDATA (SDN, program RUSSIA-EO14024); identity not verified",
+   "Data Storage Center JSC"
+  ],
+  "208502": [
+   "name-only candidate match to OFAC entry LIMITED LIABILITY COMPANY SAFEDATA (SDN, program RUSSIA-EO14024); identity not verified",
+   "Data Storage Center JSC"
+  ]
+ },
+ "us_customers": [
+  [
+   112,
+   "DNS-OARC",
+   37,
+   "also AS917, AS1103, AS3320, AS6939, AS7195, AS7500..."
+  ],
+  [
+   917,
+   "Misaka Network, Inc.",
+   10,
+   "also AS1299, AS3356, AS3741, AS6233, AS6797, AS23764..."
+  ],
+  [
+   932,
+   "XNNET LLC",
+   10,
+   "also AS174, AS2914, AS4637, AS17476, AS23764, AS55518..."
+  ],
+  [
+   983,
+   "Akari Networks LLC",
+   11,
+   "also AS1299, AS2497, AS3257, AS3491, AS6939, AS9304..."
+  ],
+  [
+   6507,
+   "Riot Games, Inc",
+   20,
+   "also AS174, AS1299, AS2914, AS3320, AS3356, AS4637..."
+  ],
+  [
+   8254,
+   "GREEN FLOID LLC",
+   4,
+   "also AS3356, AS8280, AS15830"
+  ],
+  [
+   9294,
+   "GNET INC.",
+   7,
+   "also AS2914, AS3491, AS18013, AS22427, AS23764, AS58453"
+  ],
+  [
+   12198,
+   "JSMSR Network",
+   4,
+   "also AS983, AS18450, AS137409"
+  ],
+  [
+   14576,
+   "Hosting Solution Ltd.",
+   4,
+   "also AS6939, AS49127, AS57304"
+  ],
+  [
+   14593,
+   "Space Exploration Technologies Corporation",
+   54,
+   "also AS1221, AS1299, AS2516, AS2914, AS3257, AS3356..."
+  ],
+  [
+   14947,
+   "RETN US LLC",
+   1,
+   "RETN only"
+  ],
+  [
+   16625,
+   "Akamai Technologies, Inc.",
+   4,
+   "also AS9498, AS20940, AS55836"
+  ],
+  [
+   19527,
+   "Google LLC",
+   18,
+   "also AS174, AS1273, AS1299, AS1680, AS3356, AS4637..."
+  ],
+  [
+   19551,
+   "Incapsula Inc",
+   39,
+   "also AS174, AS1221, AS1299, AS1680, AS2914, AS3257..."
+  ],
+  [
+   21100,
+   "ROUTE 95 LLC",
+   7,
+   "also AS174, AS6461, AS24785, AS24961, AS41441, AS50673"
+  ],
+  [
+   24429,
+   "Alibaba (US) Technology Co., Ltd.",
+   91,
+   "also AS174, AS1299, AS2914, AS3356, AS3462, AS3491..."
+  ],
+  [
+   25393,
+   "Internet Invest, Ltd.",
+   2,
+   "also AS12741"
+  ],
+  [
+   28907,
+   "Internet Invest, Ltd.",
+   5,
+   "also AS174, AS3326, AS25393, AS28917"
+  ],
+  [
+   30081,
+   "CacheFly",
+   17,
+   "also AS174, AS3257, AS3491, AS6453, AS6797, AS7195..."
+  ],
+  [
+   32590,
+   "Valve Corporation",
+   27,
+   "also AS174, AS286, AS701, AS1221, AS1299, AS2914..."
+  ],
+  [
+   36182,
+   "Accretive Networks",
+   7,
+   "also AS286, AS1299, AS2914, AS3257, AS6830, AS39686"
+  ],
+  [
+   41625,
+   "Express Teleservice Corp",
+   9,
+   "also AS174, AS3320, AS3356, AS3491, AS6762, AS9304..."
+  ],
+  [
+   45102,
+   "Alibaba (US) Technology Co., Ltd.",
+   47,
+   "also AS174, AS701, AS1273, AS1299, AS2914, AS3356..."
+  ],
+  [
+   46562,
+   "Performive LLC",
+   4,
+   "also AS174, AS3257, AS15830"
+  ],
+  [
+   50979,
+   "ROUTE 95 LLC",
+   1,
+   "RETN only"
+  ],
+  [
+   54113,
+   "Fastly, Inc.",
+   64,
+   "also AS174, AS577, AS1221, AS1299, AS2856, AS2914..."
+  ],
+  [
+   57578,
+   "Misaka Network, Inc.",
+   5,
+   "also AS917, AS56630, AS57304, AS210756"
+  ],
+  [
+   59729,
+   "ROUTE 95 LLC",
+   4,
+   "also AS174, AS50263, AS57344"
+  ],
+  [
+   60527,
+   "Xsolla (USA), Inc",
+   3,
+   "also AS13335, AS15830"
+  ],
+  [
+   63199,
+   "CDS Global Cloud Co., Ltd",
+   25,
+   "also AS174, AS1299, AS2914, AS3257, AS3356, AS3491..."
+  ],
+  [
+   202756,
+   "RFE/RL, INC.",
+   14,
+   "also AS3356, AS8764, AS12297, AS12963, AS25454, AS25467..."
+  ],
+  [
+   204957,
+   "ROUTE 95 LLC",
+   11,
+   "also AS8254, AS9009, AS23033, AS24971, AS26548, AS29222..."
+  ],
+  [
+   206980,
+   "AntiDDoS Solutions LLC",
+   9,
+   "also AS16276, AS23961, AS43298, AS50673, AS57304, AS57695..."
+  ],
+  [
+   212336,
+   "ByteVirt LLC",
+   6,
+   "also AS906, AS983, AS17433, AS26042, AS51847"
+  ],
+  [
+   396998,
+   "Path Network, Inc.",
+   2,
+   "also AS3257"
+  ],
+  [
+   398704,
+   "STACKS INC",
+   13,
+   "also AS174, AS1299, AS2497, AS2914, AS3356, AS4766..."
+  ],
+  [
+   401443,
+   "WAP.AC LLC",
+   5,
+   "also AS983, AS7720, AS17433, AS51847"
+  ]
+ ]
+}

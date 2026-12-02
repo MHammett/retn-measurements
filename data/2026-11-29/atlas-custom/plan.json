@@ -1,0 +1,2555 @@
+{
+ "probe_sets": {
+  "a": [
+   {
+    "id": 126,
+    "asn_v4": 29067,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.4,
+    "lon": 30.5,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 289,
+    "asn_v4": 56433,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.5,
+    "lon": 30.4,
+    "v6": false,
+    "v4": false
+   },
+   {
+    "id": 604,
+    "asn_v4": 211621,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 48.2,
+    "lon": 34.9,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 657,
+    "asn_v4": 34814,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 51.5,
+    "lon": 31.3,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 681,
+    "asn_v4": 35731,
+    "asn_v6": 35731,
+    "anchor": false,
+    "lat": 48.7,
+    "lon": 33.1,
+    "v6": false,
+    "v4": false
+   },
+   {
+    "id": 2496,
+    "asn_v4": 48438,
+    "asn_v6": 48438,
+    "anchor": false,
+    "lat": 50.4,
+    "lon": 30.4,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 2862,
+    "asn_v4": 34056,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.4,
+    "lon": 30.5,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 2946,
+    "asn_v4": 39608,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.5,
+    "lon": 30.4,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 2968,
+    "asn_v4": 8779,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 49.4,
+    "lon": 27.0,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 2970,
+    "asn_v4": null,
+    "asn_v6": 28773,
+    "anchor": false,
+    "lat": 49.4,
+    "lon": 27.0,
+    "v6": false,
+    "v4": false
+   },
+   {
+    "id": 4183,
+    "asn_v4": 25521,
+    "asn_v6": 25521,
+    "anchor": false,
+    "lat": 50.4,
+    "lon": 30.5,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 4229,
+    "asn_v4": 44032,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.2,
+    "lon": 30.3,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 4472,
+    "asn_v4": 25514,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.3,
+    "lon": 30.3,
+    "v6": false,
+    "v4": false
+   },
+   {
+    "id": 4477,
+    "asn_v4": 13188,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.0,
+    "lon": 36.2,
+    "v6": false,
+    "v4": false
+   },
+   {
+    "id": 4594,
+    "asn_v4": 49337,
+    "asn_v6": 42372,
+    "anchor": false,
+    "lat": 50.4,
+    "lon": 30.6,
+    "v6": false,
+    "v4": false
+   },
+   {
+    "id": 4686,
+    "asn_v4": 34867,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.4,
+    "lon": 30.5,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 4821,
+    "asn_v4": 21497,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.4,
+    "lon": 30.6,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 4861,
+    "asn_v4": 15895,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 48.7,
+    "lon": 26.6,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 4884,
+    "asn_v4": 48957,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 49.8,
+    "lon": 24.0,
+    "v6": false,
+    "v4": false
+   },
+   {
+    "id": 10070,
+    "asn_v4": 12963,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.4,
+    "lon": 30.5,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 10076,
+    "asn_v4": 57670,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 48.5,
+    "lon": 35.1,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 10973,
+    "asn_v4": 16066,
+    "asn_v6": 16066,
+    "anchor": false,
+    "lat": 50.5,
+    "lon": 30.5,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 11055,
+    "asn_v4": 21497,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.5,
+    "lon": 30.6,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 11282,
+    "asn_v4": 39608,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.5,
+    "lon": 30.5,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 11594,
+    "asn_v4": 34136,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.5,
+    "lon": 30.5,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 11595,
+    "asn_v4": 34743,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.5,
+    "lon": 30.6,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 11629,
+    "asn_v4": 15683,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.4,
+    "lon": 30.7,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 11818,
+    "asn_v4": 13188,
+    "asn_v6": 13188,
+    "anchor": false,
+    "lat": 50.5,
+    "lon": 30.5,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 12179,
+    "asn_v4": 211101,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 48.0,
+    "lon": 38.2,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 12429,
+    "asn_v4": 13188,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 48.5,
+    "lon": 35.0,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 12558,
+    "asn_v4": 8772,
+    "asn_v6": 8772,
+    "anchor": false,
+    "lat": 50.5,
+    "lon": 30.5,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 12571,
+    "asn_v4": 6789,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 44.9,
+    "lon": 34.1,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 12576,
+    "asn_v4": 35362,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.6,
+    "lon": 29.9,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 12592,
+    "asn_v4": 31725,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 48.5,
+    "lon": 32.3,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 12597,
+    "asn_v4": 202619,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 48.6,
+    "lon": 39.4,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 12598,
+    "asn_v4": 35320,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.5,
+    "lon": 30.5,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 12601,
+    "asn_v4": 21390,
+    "asn_v6": 1820,
+    "anchor": false,
+    "lat": 50.0,
+    "lon": 36.2,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 12605,
+    "asn_v4": 15626,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.0,
+    "lon": 36.2,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 12626,
+    "asn_v4": 49588,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 48.9,
+    "lon": 37.6,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 12639,
+    "asn_v4": 21500,
+    "asn_v6": 15800,
+    "anchor": false,
+    "lat": 50.0,
+    "lon": 36.2,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 12660,
+    "asn_v4": 48756,
+    "asn_v6": 6663,
+    "anchor": false,
+    "lat": 50.4,
+    "lon": 30.5,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 12666,
+    "asn_v4": 21497,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.5,
+    "lon": 30.5,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 12701,
+    "asn_v4": 35320,
+    "asn_v6": 35320,
+    "anchor": false,
+    "lat": 50.5,
+    "lon": 30.4,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 12718,
+    "asn_v4": 35320,
+    "asn_v6": 35320,
+    "anchor": false,
+    "lat": 48.5,
+    "lon": 35.0,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 12784,
+    "asn_v4": 13188,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 49.9,
+    "lon": 36.4,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 12839,
+    "asn_v4": 50392,
+    "asn_v6": 50392,
+    "anchor": false,
+    "lat": 50.6,
+    "lon": 26.3,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 13376,
+    "asn_v4": 48437,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.1,
+    "lon": 30.2,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 13410,
+    "asn_v4": 13188,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.0,
+    "lon": 36.1,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 13443,
+    "asn_v4": 58309,
+    "asn_v6": 6939,
+    "anchor": false,
+    "lat": 48.3,
+    "lon": 25.9,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 13452,
+    "asn_v4": 197159,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 45.0,
+    "lon": 34.1,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 18959,
+    "asn_v4": 25500,
+    "asn_v6": 25500,
+    "anchor": false,
+    "lat": 50.5,
+    "lon": 30.4,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 20339,
+    "asn_v4": 41710,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.4,
+    "lon": 30.5,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 21332,
+    "asn_v4": 213361,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 48.5,
+    "lon": 35.0,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 21724,
+    "asn_v4": 13188,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.0,
+    "lon": 36.2,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 22101,
+    "asn_v4": 208139,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 49.7,
+    "lon": 32.3,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 22642,
+    "asn_v4": 52191,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 46.5,
+    "lon": 30.7,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 25432,
+    "asn_v4": 43320,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 46.5,
+    "lon": 30.7,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 26290,
+    "asn_v4": 51124,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.4,
+    "lon": 30.5,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 26622,
+    "asn_v4": 42905,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 46.8,
+    "lon": 30.1,
+    "v6": false,
+    "v4": false
+   },
+   {
+    "id": 27074,
+    "asn_v4": 25229,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 46.6,
+    "lon": 32.6,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 29863,
+    "asn_v4": 201094,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 49.4,
+    "lon": 27.0,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 32175,
+    "asn_v4": 198754,
+    "asn_v6": 43668,
+    "anchor": false,
+    "lat": 50.4,
+    "lon": 30.4,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 34338,
+    "asn_v4": 8788,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.4,
+    "lon": 30.7,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 35016,
+    "asn_v4": 205515,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 45.0,
+    "lon": 34.1,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 35320,
+    "asn_v4": 8788,
+    "asn_v6": 8788,
+    "anchor": false,
+    "lat": 50.4,
+    "lon": 30.7,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 35333,
+    "asn_v4": 8788,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.4,
+    "lon": 30.6,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 35722,
+    "asn_v4": 48648,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.5,
+    "lon": 30.6,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 50015,
+    "asn_v4": 24725,
+    "asn_v6": 24725,
+    "anchor": false,
+    "lat": 50.4,
+    "lon": 30.5,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 50611,
+    "asn_v4": 56622,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 48.4,
+    "lon": 22.7,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 51266,
+    "asn_v4": 44600,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.4,
+    "lon": 30.5,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 51287,
+    "asn_v4": 35297,
+    "asn_v6": 35297,
+    "anchor": false,
+    "lat": 50.4,
+    "lon": 30.5,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 52273,
+    "asn_v4": 56622,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 48.4,
+    "lon": 22.7,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 52295,
+    "asn_v4": 6712,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 49.6,
+    "lon": 34.6,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 52353,
+    "asn_v4": 31272,
+    "asn_v6": 31272,
+    "anchor": false,
+    "lat": 47.0,
+    "lon": 32.0,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 52804,
+    "asn_v4": 16007,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.4,
+    "lon": 30.5,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 52812,
+    "asn_v4": 14593,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.0,
+    "lon": 36.2,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 53120,
+    "asn_v4": 49223,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 49.2,
+    "lon": 28.4,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 53167,
+    "asn_v4": 43139,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.4,
+    "lon": 30.3,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 53197,
+    "asn_v4": 21497,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.4,
+    "lon": 30.5,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 53249,
+    "asn_v4": 9205,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 48.7,
+    "lon": 37.6,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 53379,
+    "asn_v4": 51500,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 49.9,
+    "lon": 24.0,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 53737,
+    "asn_v4": 6877,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 49.5,
+    "lon": 26.4,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 53752,
+    "asn_v4": 49824,
+    "asn_v6": 49824,
+    "anchor": false,
+    "lat": 49.8,
+    "lon": 24.0,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 53829,
+    "asn_v4": 31520,
+    "asn_v6": 42372,
+    "anchor": false,
+    "lat": 49.2,
+    "lon": 28.5,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 53847,
+    "asn_v4": 49824,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 49.8,
+    "lon": 24.0,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 53857,
+    "asn_v4": 213024,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 48.4,
+    "lon": 22.7,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 54849,
+    "asn_v4": 31272,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 46.9,
+    "lon": 32.0,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 54989,
+    "asn_v4": 34867,
+    "asn_v6": 8772,
+    "anchor": false,
+    "lat": 50.4,
+    "lon": 30.5,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 55034,
+    "asn_v4": 13188,
+    "asn_v6": 13188,
+    "anchor": false,
+    "lat": 50.0,
+    "lon": 36.3,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 55061,
+    "asn_v4": 34136,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 48.5,
+    "lon": 35.9,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 60139,
+    "asn_v4": 21497,
+    "asn_v6": 211509,
+    "anchor": false,
+    "lat": 50.5,
+    "lon": 30.6,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 60181,
+    "asn_v4": 43050,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.4,
+    "lon": 30.5,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 60871,
+    "asn_v4": 8772,
+    "asn_v6": 8772,
+    "anchor": false,
+    "lat": 50.4,
+    "lon": 30.5,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 62196,
+    "asn_v4": 48648,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.5,
+    "lon": 30.5,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 62860,
+    "asn_v4": 25526,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.4,
+    "lon": 30.5,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 64704,
+    "asn_v4": 8772,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.5,
+    "lon": 30.4,
+    "v6": false,
+    "v4": false
+   },
+   {
+    "id": 65765,
+    "asn_v4": 57197,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 48.5,
+    "lon": 35.0,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1000358,
+    "asn_v4": 59497,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 48.3,
+    "lon": 25.9,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 1000413,
+    "asn_v4": 31272,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 47.8,
+    "lon": 31.2,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1001139,
+    "asn_v4": 43380,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.5,
+    "lon": 30.5,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1001742,
+    "asn_v4": 31069,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 47.6,
+    "lon": 37.5,
+    "v6": false,
+    "v4": false
+   },
+   {
+    "id": 1002662,
+    "asn_v4": 213694,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 48.1,
+    "lon": 37.9,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1002679,
+    "asn_v4": 13121,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.5,
+    "lon": 30.5,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1003493,
+    "asn_v4": 202619,
+    "asn_v6": 202619,
+    "anchor": false,
+    "lat": 48.6,
+    "lon": 39.4,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 1004904,
+    "asn_v4": 24812,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 49.3,
+    "lon": 29.0,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1005917,
+    "asn_v4": 207301,
+    "asn_v6": 207301,
+    "anchor": false,
+    "lat": 49.8,
+    "lon": 24.1,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 1006327,
+    "asn_v4": 15895,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.4,
+    "lon": 30.6,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1007521,
+    "asn_v4": 13188,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.5,
+    "lon": 30.8,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1007729,
+    "asn_v4": 60754,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 47.8,
+    "lon": 35.1,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1007730,
+    "asn_v4": 15738,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 47.9,
+    "lon": 35.1,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1007731,
+    "asn_v4": 198030,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 47.8,
+    "lon": 35.1,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1007844,
+    "asn_v4": 31520,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 47.8,
+    "lon": 35.1,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1007845,
+    "asn_v4": 15895,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 47.8,
+    "lon": 35.1,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1008179,
+    "asn_v4": 202422,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.5,
+    "lon": 30.5,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1008225,
+    "asn_v4": 43022,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 47.8,
+    "lon": 35.1,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1008247,
+    "asn_v4": 15738,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 47.8,
+    "lon": 35.1,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1008678,
+    "asn_v4": 48438,
+    "asn_v6": 48438,
+    "anchor": false,
+    "lat": 50.5,
+    "lon": 30.5,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 1010173,
+    "asn_v4": 56465,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.0,
+    "lon": 36.3,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1010182,
+    "asn_v4": 59497,
+    "asn_v6": 211509,
+    "anchor": false,
+    "lat": 48.3,
+    "lon": 26.0,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 1010460,
+    "asn_v4": 26383,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.4,
+    "lon": 30.5,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1010461,
+    "asn_v4": 48693,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.4,
+    "lon": 30.5,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1010494,
+    "asn_v4": 44695,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 47.9,
+    "lon": 35.0,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1010624,
+    "asn_v4": 20539,
+    "asn_v6": 20539,
+    "anchor": false,
+    "lat": 50.9,
+    "lon": 34.8,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 1010638,
+    "asn_v4": 20539,
+    "asn_v6": 20539,
+    "anchor": false,
+    "lat": 50.9,
+    "lon": 34.8,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 1010666,
+    "asn_v4": 207301,
+    "asn_v6": 215887,
+    "anchor": false,
+    "lat": 49.8,
+    "lon": 24.0,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 1010709,
+    "asn_v4": 214379,
+    "asn_v6": 205563,
+    "anchor": false,
+    "lat": 50.5,
+    "lon": 30.5,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 1010711,
+    "asn_v4": 39608,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.5,
+    "lon": 30.5,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1011856,
+    "asn_v4": 3255,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 49.8,
+    "lon": 24.0,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1012805,
+    "asn_v4": 62206,
+    "asn_v6": 62206,
+    "anchor": false,
+    "lat": 50.5,
+    "lon": 30.5,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 1013144,
+    "asn_v4": 57944,
+    "asn_v6": 57944,
+    "anchor": false,
+    "lat": 49.2,
+    "lon": 28.5,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 1014651,
+    "asn_v4": 16223,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 49.5,
+    "lon": 25.6,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1014681,
+    "asn_v4": 48693,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.4,
+    "lon": 30.5,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1015928,
+    "asn_v4": 34700,
+    "asn_v6": 34700,
+    "anchor": false,
+    "lat": 50.0,
+    "lon": 36.3,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 1015932,
+    "asn_v4": 6876,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 46.5,
+    "lon": 30.7,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1015999,
+    "asn_v4": 47702,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 48.9,
+    "lon": 24.7,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1016031,
+    "asn_v4": 43145,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.5,
+    "lon": 30.5,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1016400,
+    "asn_v4": 34743,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.5,
+    "lon": 30.5,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1016824,
+    "asn_v4": 50321,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 50.4,
+    "lon": 30.5,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1017521,
+    "asn_v4": 15895,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 49.8,
+    "lon": 24.0,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1017782,
+    "asn_v4": 30779,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 47.9,
+    "lon": 33.4,
+    "v6": false,
+    "v4": false
+   },
+   {
+    "id": 1018083,
+    "asn_v4": 16223,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 49.6,
+    "lon": 25.7,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1018200,
+    "asn_v4": 21497,
+    "asn_v6": 21497,
+    "anchor": false,
+    "lat": 50.4,
+    "lon": 30.5,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 1018518,
+    "asn_v4": 42396,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 48.5,
+    "lon": 35.0,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1018747,
+    "asn_v4": 44291,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 46.4,
+    "lon": 30.7,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1018782,
+    "asn_v4": 6876,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 46.3,
+    "lon": 30.7,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1019120,
+    "asn_v4": null,
+    "asn_v6": 218127,
+    "anchor": false,
+    "lat": 46.4,
+    "lon": 30.7,
+    "v6": true,
+    "v4": false
+   },
+   {
+    "id": 1019236,
+    "asn_v4": 48693,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 48.5,
+    "lon": 35.0,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1019325,
+    "asn_v4": 49332,
+    "asn_v6": 8772,
+    "anchor": false,
+    "lat": 48.7,
+    "lon": 26.6,
+    "v6": true,
+    "v4": true
+   }
+  ],
+  "b": [
+   {
+    "id": 1010871,
+    "asn_v4": 20473,
+    "asn_v6": 20473,
+    "anchor": false,
+    "lat": 21.3,
+    "lon": -157.9,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 1002242,
+    "asn_v4": 20055,
+    "asn_v6": 6939,
+    "anchor": false,
+    "lat": 45.5,
+    "lon": -122.9,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 55722,
+    "asn_v4": 7922,
+    "asn_v6": 7922,
+    "anchor": false,
+    "lat": 37.9,
+    "lon": -122.5,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 1008282,
+    "asn_v4": 7922,
+    "asn_v6": 7922,
+    "anchor": false,
+    "lat": 37.8,
+    "lon": -122.4,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 1005140,
+    "asn_v4": 292,
+    "asn_v6": 63331,
+    "anchor": false,
+    "lat": 37.9,
+    "lon": -122.3,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 1009833,
+    "asn_v4": 46375,
+    "asn_v6": 46375,
+    "anchor": false,
+    "lat": 37.5,
+    "lon": -122.2,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 63028,
+    "asn_v4": 7018,
+    "asn_v6": 7018,
+    "anchor": false,
+    "lat": 37.2,
+    "lon": -122.0,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 34517,
+    "asn_v4": 7018,
+    "asn_v6": 7018,
+    "anchor": false,
+    "lat": 37.3,
+    "lon": -121.9,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 1015071,
+    "asn_v4": 7203,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 37.3,
+    "lon": -121.9,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 1014272,
+    "asn_v4": 15169,
+    "asn_v6": 212895,
+    "anchor": false,
+    "lat": 45.6,
+    "lon": -121.2,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 12735,
+    "asn_v4": 7018,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 34.1,
+    "lon": -118.4,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1010823,
+    "asn_v4": 63473,
+    "asn_v6": 205563,
+    "anchor": false,
+    "lat": 34.0,
+    "lon": -118.2,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 1019018,
+    "asn_v4": 54600,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 34.1,
+    "lon": -118.2,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 14164,
+    "asn_v4": 7922,
+    "asn_v6": 7922,
+    "anchor": false,
+    "lat": 47.7,
+    "lon": -117.1,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 1004411,
+    "asn_v4": 8075,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 33.4,
+    "lon": -112.1,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 33139,
+    "asn_v4": 6510,
+    "asn_v6": 6510,
+    "anchor": false,
+    "lat": 40.3,
+    "lon": -111.7,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 65475,
+    "asn_v4": 393552,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 40.2,
+    "lon": -105.1,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1018750,
+    "asn_v4": 22612,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 39.8,
+    "lon": -100.5,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1015801,
+    "asn_v4": 18854,
+    "asn_v6": 18854,
+    "anchor": false,
+    "lat": 37.7,
+    "lon": -97.8,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1004665,
+    "asn_v4": 53698,
+    "asn_v6": 53698,
+    "anchor": false,
+    "lat": 32.9,
+    "lon": -97.0,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 52383,
+    "asn_v4": 7018,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 32.9,
+    "lon": -96.7,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 53101,
+    "asn_v4": 35847,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 30.2,
+    "lon": -95.5,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1007238,
+    "asn_v4": 54148,
+    "asn_v6": 54148,
+    "anchor": false,
+    "lat": 39.1,
+    "lon": -94.6,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 51459,
+    "asn_v4": 20115,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 45.2,
+    "lon": -93.9,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1014592,
+    "asn_v4": 399493,
+    "asn_v6": 6939,
+    "anchor": false,
+    "lat": 35.6,
+    "lon": -92.5,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 1018309,
+    "asn_v4": 40021,
+    "asn_v6": 40021,
+    "anchor": false,
+    "lat": 38.6,
+    "lon": -90.2,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 61324,
+    "asn_v4": 63311,
+    "asn_v6": 63311,
+    "anchor": false,
+    "lat": 41.9,
+    "lon": -88.2,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 12452,
+    "asn_v4": 7922,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 41.4,
+    "lon": -87.7,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1012010,
+    "asn_v4": 5758,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 45.7,
+    "lon": -87.1,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1014884,
+    "asn_v4": 32002,
+    "asn_v6": 32002,
+    "anchor": false,
+    "lat": 42.8,
+    "lon": -85.7,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 34156,
+    "asn_v4": 7018,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 33.8,
+    "lon": -84.4,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1016285,
+    "asn_v4": 21928,
+    "asn_v6": 21928,
+    "anchor": false,
+    "lat": 33.9,
+    "lon": -84.2,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 10517,
+    "asn_v4": 7922,
+    "asn_v6": 7922,
+    "anchor": false,
+    "lat": 42.6,
+    "lon": -83.2,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 55114,
+    "asn_v4": 5650,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 28.1,
+    "lon": -82.5,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 12402,
+    "asn_v4": 40098,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 39.3,
+    "lon": -81.6,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 61677,
+    "asn_v4": 7018,
+    "asn_v6": 7018,
+    "anchor": false,
+    "lat": 41.0,
+    "lon": -80.7,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 11911,
+    "asn_v4": 701,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 40.4,
+    "lon": -80.0,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1009964,
+    "asn_v4": 11776,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 39.5,
+    "lon": -78.9,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 10423,
+    "asn_v4": 397005,
+    "asn_v6": 397005,
+    "anchor": false,
+    "lat": 37.8,
+    "lon": -78.4,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1004144,
+    "asn_v4": 701,
+    "asn_v6": 701,
+    "anchor": false,
+    "lat": 39.0,
+    "lon": -77.5,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 50632,
+    "asn_v4": 701,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 39.0,
+    "lon": -77.4,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 52449,
+    "asn_v4": 22773,
+    "asn_v6": 22773,
+    "anchor": false,
+    "lat": 38.9,
+    "lon": -77.1,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 1003853,
+    "asn_v4": 20057,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 41.1,
+    "lon": -76.3,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 1008334,
+    "asn_v4": 46307,
+    "asn_v6": 46307,
+    "anchor": false,
+    "lat": 40.1,
+    "lon": -75.6,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 12012,
+    "asn_v4": 7922,
+    "asn_v6": 7922,
+    "anchor": false,
+    "lat": 40.0,
+    "lon": -74.6,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 1011430,
+    "asn_v4": 6269,
+    "asn_v6": 7018,
+    "anchor": false,
+    "lat": 40.4,
+    "lon": -74.1,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 1013315,
+    "asn_v4": 36352,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 40.7,
+    "lon": -74.0,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 50235,
+    "asn_v4": 701,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 40.7,
+    "lon": -73.4,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 18667,
+    "asn_v4": 13977,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 42.9,
+    "lon": -71.5,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 33170,
+    "asn_v4": 3,
+    "asn_v6": 3,
+    "anchor": false,
+    "lat": 42.4,
+    "lon": -71.1,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 6407,
+    "asn_v4": 55002,
+    "asn_v6": 55002,
+    "anchor": true,
+    "lat": 47.6,
+    "lon": -122.4,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 6782,
+    "asn_v4": 19750,
+    "asn_v6": 19750,
+    "anchor": true,
+    "lat": 37.4,
+    "lon": -122.0,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 7788,
+    "asn_v4": 17024,
+    "asn_v6": 17024,
+    "anchor": true,
+    "lat": 37.5,
+    "lon": -121.9,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 6989,
+    "asn_v4": 16552,
+    "asn_v6": 16552,
+    "anchor": true,
+    "lat": 34.1,
+    "lon": -118.3,
+    "v6": false,
+    "v4": true
+   },
+   {
+    "id": 7038,
+    "asn_v4": 14907,
+    "asn_v6": 14907,
+    "anchor": true,
+    "lat": 33.0,
+    "lon": -96.9,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 7215,
+    "asn_v4": 1003,
+    "asn_v6": 1003,
+    "anchor": true,
+    "lat": 39.1,
+    "lon": -94.6,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 7205,
+    "asn_v4": 204770,
+    "asn_v6": 204770,
+    "anchor": true,
+    "lat": 41.9,
+    "lon": -87.6,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 6452,
+    "asn_v4": 20473,
+    "asn_v6": 20473,
+    "anchor": true,
+    "lat": 25.8,
+    "lon": -80.2,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 7668,
+    "asn_v4": 399728,
+    "asn_v6": 399728,
+    "anchor": true,
+    "lat": 39.0,
+    "lon": -77.5,
+    "v6": true,
+    "v4": true
+   },
+   {
+    "id": 6574,
+    "asn_v4": 40809,
+    "asn_v6": null,
+    "anchor": true,
+    "lat": 40.8,
+    "lon": -74.1,
+    "v6": false,
+    "v4": true
+   }
+  ],
+  "c": [
+   {
+    "id": 6619,
+    "asn_v4": 12773,
+    "asn_v6": null,
+    "anchor": true,
+    "lat": 48.0,
+    "lon": 37.8,
+    "v6": false,
+    "v4": true,
+    "region_by_box": "Donetsk",
+    "occupied_asn": true
+   },
+   {
+    "id": 12179,
+    "asn_v4": 211101,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 48.0,
+    "lon": 38.2,
+    "v6": false,
+    "v4": true,
+    "region_by_box": "Donetsk",
+    "occupied_asn": false
+   },
+   {
+    "id": 12571,
+    "asn_v4": 6789,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 44.9,
+    "lon": 34.1,
+    "v6": false,
+    "v4": true,
+    "region_by_box": "Crimea",
+    "occupied_asn": true
+   },
+   {
+    "id": 12597,
+    "asn_v4": 202619,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 48.6,
+    "lon": 39.4,
+    "v6": false,
+    "v4": true,
+    "region_by_box": "Luhansk",
+    "occupied_asn": true
+   },
+   {
+    "id": 13452,
+    "asn_v4": 197159,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 45.0,
+    "lon": 34.1,
+    "v6": false,
+    "v4": true,
+    "region_by_box": "Crimea",
+    "occupied_asn": false
+   },
+   {
+    "id": 35016,
+    "asn_v4": 205515,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 45.0,
+    "lon": 34.1,
+    "v6": false,
+    "v4": true,
+    "region_by_box": "Crimea",
+    "occupied_asn": false
+   },
+   {
+    "id": 1001742,
+    "asn_v4": 31069,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 47.6,
+    "lon": 37.5,
+    "v6": false,
+    "v4": false,
+    "region_by_box": "Donetsk",
+    "occupied_asn": false
+   },
+   {
+    "id": 1002662,
+    "asn_v4": 213694,
+    "asn_v6": null,
+    "anchor": false,
+    "lat": 48.1,
+    "lon": 37.9,
+    "v6": false,
+    "v4": true,
+    "region_by_box": "Donetsk",
+    "occupied_asn": false
+   },
+   {
+    "id": 1003493,
+    "asn_v4": 202619,
+    "asn_v6": 202619,
+    "anchor": false,
+    "lat": 48.6,
+    "lon": 39.4,
+    "v6": true,
+    "v4": true,
+    "region_by_box": "Luhansk",
+    "occupied_asn": true
+   }
+  ]
+ },
+ "target_sets": {
+  "a": [
+   {
+    "label": "us-qas-as55002.anchors.atlas.ripe.net",
+    "target": "107.162.216.5",
+    "resolve": false,
+    "af": [
+     4
+    ]
+   },
+   {
+    "label": "us-nyc-as40809.anchors.atlas.ripe.net",
+    "target": "162.255.145.7",
+    "resolve": false,
+    "af": [
+     4
+    ]
+   },
+   {
+    "label": "us-sea-as55002.anchors.atlas.ripe.net",
+    "target": "107.162.223.5",
+    "resolve": false,
+    "af": [
+     4
+    ]
+   },
+   {
+    "label": "s3.us-east-1.amazonaws.com",
+    "target": "s3.us-east-1.amazonaws.com",
+    "resolve": true,
+    "af": [
+     4,
+     6
+    ]
+   },
+   {
+    "label": "www.google.com",
+    "target": "www.google.com",
+    "resolve": true,
+    "af": [
+     4,
+     6
+    ]
+   },
+   {
+    "label": "www.facebook.com",
+    "target": "www.facebook.com",
+    "resolve": true,
+    "af": [
+     4,
+     6
+    ]
+   },
+   {
+    "label": "www.netflix.com",
+    "target": "www.netflix.com",
+    "resolve": true,
+    "af": [
+     4,
+     6
+    ]
+   },
+   {
+    "label": "www.microsoft.com",
+    "target": "www.microsoft.com",
+    "resolve": true,
+    "af": [
+     4,
+     6
+    ]
+   }
+  ],
+  "b": [
+   {
+    "label": "AS43139",
+    "asn": 43139,
+    "target": "91.196.148.1",
+    "resolve": false,
+    "af": [
+     4,
+     6
+    ],
+    "target6": "2001:67c:738::1"
+   },
+   {
+    "label": "AS13053",
+    "asn": 13053,
+    "target": "213.156.65.1",
+    "resolve": false,
+    "af": [
+     4
+    ],
+    "target6": null
+   },
+   {
+    "label": "AS12700",
+    "asn": 12700,
+    "target": "91.202.240.1",
+    "resolve": false,
+    "af": [
+     4
+    ],
+    "target6": null
+   },
+   {
+    "label": "AS203447",
+    "asn": 203447,
+    "target": "185.132.0.1",
+    "resolve": false,
+    "af": [
+     4,
+     6
+    ],
+    "target6": "2a10:4d80::1"
+   },
+   {
+    "label": "AS50494",
+    "asn": 50494,
+    "target": "83.150.204.1",
+    "resolve": false,
+    "af": [
+     4
+    ],
+    "target6": null
+   },
+   {
+    "label": "AS39361",
+    "asn": 39361,
+    "target": "46.231.227.1",
+    "resolve": false,
+    "af": [
+     4
+    ],
+    "target6": null
+   },
+   {
+    "label": "AS41317",
+    "asn": 41317,
+    "target": "194.24.186.1",
+    "resolve": false,
+    "af": [
+     4
+    ],
+    "target6": null
+   },
+   {
+    "label": "AS208941",
+    "asn": 208941,
+    "target": "95.46.73.1",
+    "resolve": false,
+    "af": [
+     4
+    ],
+    "target6": null
+   },
+   {
+    "label": "AS209221",
+    "asn": 209221,
+    "target": "91.247.39.1",
+    "resolve": false,
+    "af": [
+     4,
+     6
+    ],
+    "target6": "2001:678:a28::1"
+   },
+   {
+    "label": "AS47743",
+    "asn": 47743,
+    "target": "91.208.94.1",
+    "resolve": false,
+    "af": [
+     4
+    ],
+    "target6": null
+   },
+   {
+    "label": "AS42510",
+    "asn": 42510,
+    "target": "176.103.64.1",
+    "resolve": false,
+    "af": [
+     4
+    ],
+    "target6": null
+   },
+   {
+    "label": "AS51528",
+    "asn": 51528,
+    "target": "91.219.52.1",
+    "resolve": false,
+    "af": [
+     4
+    ],
+    "target6": null
+   },
+   {
+    "label": "AS56834",
+    "asn": 56834,
+    "target": "95.214.12.1",
+    "resolve": false,
+    "af": [
+     4,
+     6
+    ],
+    "target6": null
+   },
+   {
+    "label": "AS41009",
+    "asn": 41009,
+    "target": "195.189.60.1",
+    "resolve": false,
+    "af": [
+     4,
+     6
+    ],
+    "target6": null
+   },
+   {
+    "label": "Kazakhtelecom AS9198",
+    "asn": 9198,
+    "target": "2.132.64.1",
+    "resolve": false,
+    "af": [
+     4,
+     6
+    ],
+    "target6": "2a00:12f8:3910::1"
+   },
+   {
+    "label": "Uztelecom AS8193",
+    "asn": 8193,
+    "target": "5.133.120.1",
+    "resolve": false,
+    "af": [
+     4,
+     6
+    ],
+    "target6": "2a05:45c0::1"
+   },
+   {
+    "label": "RETN Kazakhstan AS44877",
+    "asn": 44877,
+    "target": "139.45.211.1",
+    "resolve": false,
+    "af": [
+     4
+    ],
+    "target6": null
+   }
+  ],
+  "c": [
+   {
+    "label": "us-qas-as55002.anchors.atlas.ripe.net",
+    "target": "107.162.216.5",
+    "resolve": false,
+    "af": [
+     4
+    ]
+   },
+   {
+    "label": "us-nyc-as40809.anchors.atlas.ripe.net",
+    "target": "162.255.145.7",
+    "resolve": false,
+    "af": [
+     4
+    ]
+   },
+   {
+    "label": "us-sea-as55002.anchors.atlas.ripe.net",
+    "target": "107.162.223.5",
+    "resolve": false,
+    "af": [
+     4
+    ]
+   },
+   {
+    "label": "s3.us-east-1.amazonaws.com",
+    "target": "s3.us-east-1.amazonaws.com",
+    "resolve": true,
+    "af": [
+     4,
+     6
+    ]
+   },
+   {
+    "label": "www.google.com",
+    "target": "www.google.com",
+    "resolve": true,
+    "af": [
+     4,
+     6
+    ]
+   },
+   {
+    "label": "www.facebook.com",
+    "target": "www.facebook.com",
+    "resolve": true,
+    "af": [
+     4,
+     6
+    ]
+   },
+   {
+    "label": "www.netflix.com",
+    "target": "www.netflix.com",
+    "resolve": true,
+    "af": [
+     4,
+     6
+    ]
+   },
+   {
+    "label": "www.microsoft.com",
+    "target": "www.microsoft.com",
+    "resolve": true,
+    "af": [
+     4,
+     6
+    ]
+   }
+  ]
+ },
+ "estimate": [
+  {
+   "set": "a",
+   "probes": 148,
+   "probes_v6": 37,
+   "targets": 8,
+   "results_v4": 1184,
+   "results_v6": 185,
+   "credits_oneoff": 82140,
+   "credits_if_periodic_rate": 41070
+  },
+  {
+   "set": "b",
+   "probes": 60,
+   "probes_v6": 36,
+   "targets": 17,
+   "results_v4": 1020,
+   "results_v6": 252,
+   "credits_oneoff": 76320,
+   "credits_if_periodic_rate": 38160
+  },
+  {
+   "set": "c",
+   "probes": 9,
+   "probes_v6": 1,
+   "targets": 8,
+   "results_v4": 72,
+   "results_v6": 5,
+   "credits_oneoff": 4620,
+   "credits_if_periodic_rate": 2310
+  }
+ ],
+ "total_credits_oneoff": 163080,
+ "cost_model": "traceroute 10*N*(int(S/1500)+1)=30 per result, x2 for one-offs = 60 (Atlas docs, 2026-11-29)"
+}

@@ -1,0 +1,65 @@
+{
+  "_note": "Carrier list for hop mapping. Re-created from the networks named in tier1-ukraine-access-and-records.md and sanctioned-and-occupied-routing.md; the exact 44-network list used on 2026-11-29 was not saved, so counts will differ slightly from that pass. 'hq' is the parent's headquarters country (approximate, for grouping only); 'ru' marks Russian carriers for the 'Russian carriers on path' metric; 'us_reg' marks networks whose RIR registration is US.",
+  "carriers": [
+    {"name": "Lumen", "asns": [3356, 3549, 209], "hq": "US", "us_reg": true},
+    {"name": "GTT", "asns": [3257], "hq": "US", "us_reg": true},
+    {"name": "Arelion", "asns": [1299], "hq": "SE"},
+    {"name": "Cogent", "asns": [174], "hq": "US", "us_reg": true},
+    {"name": "Tata (AS6453)", "asns": [6453], "hq": "IN", "us_reg": true},
+    {"name": "NTT (AS2914)", "asns": [2914], "hq": "JP", "us_reg": true},
+    {"name": "Hurricane Electric", "asns": [6939], "hq": "US", "us_reg": true},
+    {"name": "Zayo", "asns": [6461], "hq": "US", "us_reg": true},
+    {"name": "Sparkle", "asns": [6762], "hq": "IT"},
+    {"name": "PCCW", "asns": [3491], "hq": "HK"},
+    {"name": "RETN", "asns": [9002], "hq": "GB"},
+    {"name": "GlobalConnect", "asns": [6797], "hq": "SE"},
+    {"name": "Telxius", "asns": [12956], "hq": "ES"},
+    {"name": "Orange", "asns": [5511], "hq": "FR"},
+    {"name": "Vodafone/CW", "asns": [1273], "hq": "GB"},
+    {"name": "Telstra", "asns": [4637], "hq": "AU"},
+    {"name": "Deutsche Telekom", "asns": [3320], "hq": "DE"},
+    {"name": "Verizon", "asns": [701, 2828], "hq": "US", "us_reg": true},
+    {"name": "AT&T", "asns": [7018], "hq": "US", "us_reg": true},
+    {"name": "Liberty Global", "asns": [6830], "hq": "GB"},
+    {"name": "Cloudflare", "asns": [13335], "hq": "US", "us_reg": true},
+    {"name": "Google", "asns": [15169, 396982], "hq": "US", "us_reg": true},
+    {"name": "Meta", "asns": [32934], "hq": "US", "us_reg": true},
+    {"name": "Akamai", "asns": [20940, 16625, 12222], "hq": "US", "us_reg": true},
+    {"name": "Amazon", "asns": [16509, 14618, 8987], "hq": "US", "us_reg": true},
+    {"name": "Microsoft", "asns": [8075], "hq": "US", "us_reg": true},
+    {"name": "Netflix", "asns": [2906], "hq": "US", "us_reg": true},
+    {"name": "Apple", "asns": [714], "hq": "US", "us_reg": true},
+    {"name": "Rostelecom", "asns": [12389], "hq": "RU", "ru": true},
+    {"name": "MegaFon", "asns": [31133], "hq": "RU", "ru": true},
+    {"name": "MTS", "asns": [8359], "hq": "RU", "ru": true},
+    {"name": "VimpelCom", "asns": [3216], "hq": "RU", "ru": true},
+    {"name": "TTK", "asns": [20485], "hq": "RU", "ru": true},
+    {"name": "RASCOM", "asns": [20764], "hq": "RU", "ru": true},
+    {"name": "RetnNet", "asns": [57304, 29470, 198947, 199966], "hq": "RU", "ru": true},
+    {"name": "Level-MSK", "asns": [52091], "hq": "RU", "ru": true},
+    {"name": "UMLC", "asns": [48084], "hq": "RU", "ru": true},
+    {"name": "Ugletelecom (occupied Donetsk)", "asns": [39089, 206810], "hq": "RU", "ru": true},
+    {"name": "Qrator Labs CZ", "asns": [200449], "hq": "CZ"},
+    {"name": "Servicepipe", "asns": [201706], "hq": "RU", "ru": true},
+    {"name": "Kazakhtelecom", "asns": [9198], "hq": "KZ"},
+    {"name": "Uztelecom", "asns": [8193], "hq": "UZ"},
+    {"name": "RETN Kazakhstan", "asns": [44877], "hq": "GB"},
+    {"name": "RETN US LLC", "asns": [14947], "hq": "US", "us_reg": true}
+  ],
+  "ua_domestic_skip": {
+    "_note": "Skipped when finding the 'first carrier' after the Ukrainian source network (as on 2026-11-29). Any other UA-registered ASN is also skipped, via as-org2info country.",
+    "asns": [15895, 25229, 21219, 6849, 21497, 34058, 3326, 6768]
+  },
+  "individual_asns": {
+    "_note": "Networks registered to private individuals. Referred to by ASN only; addresses inside their prefixes are redacted from saved data.",
+    "asns": [42510, 51528, 56834, 41009]
+  },
+  "majority_retn_ua": {
+    "_note": "The 14 Ukrainian networks for which AS9002 is more than half of visible upstream (tier1-ukraine-access-and-records.md, section 2).",
+    "asns": [43139, 13053, 12700, 203447, 50494, 39361, 41317, 208941, 209221, 47743, 42510, 51528, 56834, 41009]
+  },
+  "occupied_asns": {
+    "_note": "Occupied-territory networks and RetnNet's ASNs, from sanctioned-and-occupied-routing.md sections 5 and 2. Used with coordinates to pick probes.",
+    "asns": [6789, 8654, 28761, 35816, 47939, 201302, 203451, 201776, 215654, 39089, 206810, 12773, 48276, 202619]
+  }
+}

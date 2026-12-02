@@ -1,0 +1,332 @@
+{
+ "178.210.33.195": {
+  "answered": 56,
+  "of": 58,
+  "nearest": [
+   {
+    "rtt_ms": 29.2,
+    "probe": 6335,
+    "country": "RU",
+    "lat": 55.7595,
+    "lon": 37.6185,
+    "asn": 47764,
+    "max_distance_km": 2920
+   },
+   {
+    "rtt_ms": 30.8,
+    "probe": 6733,
+    "country": "RU",
+    "lat": 55.7985,
+    "lon": 37.4785,
+    "asn": 8985,
+    "max_distance_km": 3084
+   },
+   {
+    "rtt_ms": 31.9,
+    "probe": 6526,
+    "country": "RU",
+    "lat": 56.9905,
+    "lon": 40.9885,
+    "asn": 29114,
+    "max_distance_km": 3195
+   }
+  ]
+ },
+ "178.210.33.239": {
+  "answered": 56,
+  "of": 58,
+  "nearest": [
+   {
+    "rtt_ms": 27.9,
+    "probe": 6733,
+    "country": "RU",
+    "lat": 55.7985,
+    "lon": 37.4785,
+    "asn": 8985,
+    "max_distance_km": 2793
+   },
+   {
+    "rtt_ms": 32.9,
+    "probe": 6583,
+    "country": "RU",
+    "lat": 55.7685,
+    "lon": 37.6515,
+    "asn": 20764,
+    "max_distance_km": 3290
+   },
+   {
+    "rtt_ms": 35.7,
+    "probe": 6335,
+    "country": "RU",
+    "lat": 55.7595,
+    "lon": 37.6185,
+    "asn": 47764,
+    "max_distance_km": 3573
+   }
+  ]
+ },
+ "2a01:620:1:20db::2": {
+  "answered": 53,
+  "of": 58,
+  "nearest": [
+   {
+    "rtt_ms": 1.1,
+    "probe": 6745,
+    "country": "KZ",
+    "lat": 51.1695,
+    "lon": 71.4195,
+    "asn": 48503,
+    "max_distance_km": 105
+   },
+   {
+    "rtt_ms": 20.3,
+    "probe": 6730,
+    "country": "KZ",
+    "lat": 43.2075,
+    "lon": 76.8985,
+    "asn": 48503,
+    "max_distance_km": 2033
+   },
+   {
+    "rtt_ms": 30.4,
+    "probe": 6752,
+    "country": "KZ",
+    "lat": 42.8985,
+    "lon": 71.3795,
+    "asn": 48503,
+    "max_distance_km": 3041
+   }
+  ]
+ },
+ "2a01:620:1:20e4::2": {
+  "answered": 53,
+  "of": 58,
+  "nearest": [
+   {
+    "rtt_ms": 1.1,
+    "probe": 6745,
+    "country": "KZ",
+    "lat": 51.1695,
+    "lon": 71.4195,
+    "asn": 48503,
+    "max_distance_km": 106
+   },
+   {
+    "rtt_ms": 16.4,
+    "probe": 6730,
+    "country": "KZ",
+    "lat": 43.2075,
+    "lon": 76.8985,
+    "asn": 48503,
+    "max_distance_km": 1636
+   },
+   {
+    "rtt_ms": 28.2,
+    "probe": 6752,
+    "country": "KZ",
+    "lat": 42.8985,
+    "lon": 71.3795,
+    "asn": 48503,
+    "max_distance_km": 2815
+   }
+  ]
+ },
+ "2a01:620:1:2291::2": {
+  "answered": 53,
+  "of": 58,
+  "nearest": [
+   {
+    "rtt_ms": 39.8,
+    "probe": 6745,
+    "country": "KZ",
+    "lat": 51.1695,
+    "lon": 71.4195,
+    "asn": 48503,
+    "max_distance_km": 3981
+   },
+   {
+    "rtt_ms": 48.7,
+    "probe": 6733,
+    "country": "RU",
+    "lat": 55.7985,
+    "lon": 37.4785,
+    "asn": 8985,
+    "max_distance_km": 4868
+   },
+   {
+    "rtt_ms": 50.7,
+    "probe": 6752,
+    "country": "KZ",
+    "lat": 42.8985,
+    "lon": 71.3795,
+    "asn": 48503,
+    "max_distance_km": 5065
+   }
+  ]
+ },
+ "2a01:620:1:9035::2": {
+  "answered": 4,
+  "of": 58,
+  "nearest": [
+   {
+    "rtt_ms": 41.9,
+    "probe": 6745,
+    "country": "KZ",
+    "lat": 51.1695,
+    "lon": 71.4195,
+    "asn": 48503,
+    "max_distance_km": 4194
+   },
+   {
+    "rtt_ms": 50.6,
+    "probe": 6752,
+    "country": "KZ",
+    "lat": 42.8985,
+    "lon": 71.3795,
+    "asn": 48503,
+    "max_distance_km": 5060
+   },
+   {
+    "rtt_ms": 58.3,
+    "probe": 6730,
+    "country": "KZ",
+    "lat": 43.2075,
+    "lon": 76.8985,
+    "asn": 48503,
+    "max_distance_km": 5831
+   }
+  ]
+ },
+ "195.16.47.147": {
+  "answered": 56,
+  "of": 58,
+  "nearest": [
+   {
+    "rtt_ms": 32.4,
+    "probe": 7355,
+    "country": "UZ",
+    "lat": 41.2995,
+    "lon": 69.2395,
+    "asn": 8193,
+    "max_distance_km": 3235
+   },
+   {
+    "rtt_ms": 34.5,
+    "probe": 7845,
+    "country": "UZ",
+    "lat": 40.5395,
+    "lon": 70.9495,
+    "asn": 202660,
+    "max_distance_km": 3452
+   },
+   {
+    "rtt_ms": 45.3,
+    "probe": 6335,
+    "country": "RU",
+    "lat": 55.7595,
+    "lon": 37.6185,
+    "asn": 47764,
+    "max_distance_km": 4529
+   }
+  ]
+ },
+ "2a00:1248:5021:2::31": {
+  "answered": 53,
+  "of": 58,
+  "nearest": [
+   {
+    "rtt_ms": 1.0,
+    "probe": 6583,
+    "country": "RU",
+    "lat": 55.7685,
+    "lon": 37.6515,
+    "asn": 20764,
+    "max_distance_km": 104
+   },
+   {
+    "rtt_ms": 1.9,
+    "probe": 6733,
+    "country": "RU",
+    "lat": 55.7985,
+    "lon": 37.4785,
+    "asn": 8985,
+    "max_distance_km": 188
+   },
+   {
+    "rtt_ms": 1.9,
+    "probe": 7072,
+    "country": "RU",
+    "lat": 59.8885,
+    "lon": 30.3305,
+    "asn": 57578,
+    "max_distance_km": 189
+   }
+  ]
+ },
+ "2a00:1248:5022:1::11": {
+  "answered": 53,
+  "of": 58,
+  "nearest": [
+   {
+    "rtt_ms": 1.2,
+    "probe": 6583,
+    "country": "RU",
+    "lat": 55.7685,
+    "lon": 37.6515,
+    "asn": 20764,
+    "max_distance_km": 123
+   },
+   {
+    "rtt_ms": 1.8,
+    "probe": 6733,
+    "country": "RU",
+    "lat": 55.7985,
+    "lon": 37.4785,
+    "asn": 8985,
+    "max_distance_km": 178
+   },
+   {
+    "rtt_ms": 2.1,
+    "probe": 7072,
+    "country": "RU",
+    "lat": 59.8885,
+    "lon": 30.3305,
+    "asn": 57578,
+    "max_distance_km": 212
+   }
+  ]
+ },
+ "2a00:1248:5022:3::1": {
+  "answered": 53,
+  "of": 58,
+  "nearest": [
+   {
+    "rtt_ms": 1.0,
+    "probe": 6583,
+    "country": "RU",
+    "lat": 55.7685,
+    "lon": 37.6515,
+    "asn": 20764,
+    "max_distance_km": 99
+   },
+   {
+    "rtt_ms": 1.9,
+    "probe": 6335,
+    "country": "RU",
+    "lat": 55.7595,
+    "lon": 37.6185,
+    "asn": 47764,
+    "max_distance_km": 189
+   },
+   {
+    "rtt_ms": 2.1,
+    "probe": 7072,
+    "country": "RU",
+    "lat": 59.8885,
+    "lon": 30.3305,
+    "asn": 57578,
+    "max_distance_km": 206
+   }
+  ]
+ }
+}

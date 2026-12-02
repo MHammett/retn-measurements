@@ -1,0 +1,1106 @@
+{
+ "summaries": {
+  "all set a": {
+   "all": {
+    "traces": 1240,
+    "completed": 1217,
+    "completion_pct": 98.14516129032258,
+    "cross_9002": 120,
+    "cross_9002_pct": 9.67741935483871,
+    "first_carrier": [
+     [
+      "AS55002 F5, Inc.",
+      184,
+      14.838709677419354
+     ],
+     [
+      "Google",
+      146,
+      11.774193548387096
+     ],
+     [
+      "Meta",
+      128,
+      10.32258064516129
+     ],
+     [
+      "Netflix",
+      124,
+      10.0
+     ],
+     [
+      "Cloudflare",
+      116,
+      9.35483870967742
+     ],
+     [
+      "RETN",
+      109,
+      8.790322580645162
+     ],
+     [
+      "Akamai",
+      75,
+      6.048387096774194
+     ],
+     [
+      "Arelion",
+      50,
+      4.032258064516129
+     ],
+     [
+      "Cogent",
+      30,
+      2.4193548387096775
+     ],
+     [
+      "Hurricane Electric",
+      28,
+      2.2580645161290325
+     ],
+     [
+      "AS6663 Euroweb Romania S.R.L.",
+      23,
+      1.8548387096774193
+     ],
+     [
+      "GTT",
+      23,
+      1.8548387096774193
+     ]
+    ],
+    "next_after_9002": [
+     [
+      "Amazon",
+      50,
+      41.666666666666664
+     ],
+     [
+      "Akamai",
+      29,
+      24.166666666666668
+     ],
+     [
+      "Netflix",
+      15,
+      12.5
+     ],
+     [
+      "Tata (AS6453)",
+      13,
+      10.833333333333334
+     ],
+     [
+      "Meta",
+      8,
+      6.666666666666667
+     ],
+     [
+      "Cloudflare",
+      3,
+      2.5
+     ],
+     [
+      "Google",
+      1,
+      0.8333333333333334
+     ],
+     [
+      "IX Netnod Stockholm GREEN -- MTU1500",
+      1,
+      0.8333333333333334
+     ]
+    ],
+    "russian_any": 54,
+    "russian_any_pct": 4.354838709677419,
+    "russian_carriers": [
+     [
+      "TTK",
+      17,
+      1.3709677419354838
+     ],
+     [
+      "AS51369 LLC \"TRC FIORD\"",
+      9,
+      0.7258064516129032
+     ],
+     [
+      "AS41039 Timer, LLC",
+      8,
+      0.6451612903225806
+     ],
+     [
+      "AS6789 CRELCOM LLC",
+      8,
+      0.6451612903225806
+     ],
+     [
+      "MegaFon",
+      7,
+      0.5645161290322581
+     ],
+     [
+      "Ugletelecom (occupied Donetsk)",
+      7,
+      0.5645161290322581
+     ],
+     [
+      "RASCOM",
+      4,
+      0.3225806451612903
+     ],
+     [
+      "RetnNet",
+      4,
+      0.3225806451612903
+     ],
+     [
+      "Rostelecom",
+      3,
+      0.24193548387096775
+     ],
+     [
+      "AS199961 Multitelesystems LLC",
+      2,
+      0.16129032258064516
+     ]
+    ],
+    "median_rtt_ms": 42.546,
+    "rtt_n": 1217
+   },
+   "af=4": {
+    "traces": 1096,
+    "completed": 1084,
+    "completion_pct": 98.9051094890511,
+    "cross_9002": 107,
+    "cross_9002_pct": 9.762773722627736,
+    "first_carrier": [
+     [
+      "AS55002 F5, Inc.",
+      184,
+      16.78832116788321
+     ],
+     [
+      "Google",
+      122,
+      11.13138686131387
+     ],
+     [
+      "Cloudflare",
+      116,
+      10.583941605839415
+     ],
+     [
+      "Meta",
+      104,
+      9.489051094890511
+     ],
+     [
+      "RETN",
+      103,
+      9.397810218978103
+     ],
+     [
+      "Netflix",
+      103,
+      9.397810218978103
+     ],
+     [
+      "Akamai",
+      65,
+      5.930656934306569
+     ],
+     [
+      "Arelion",
+      48,
+      4.37956204379562
+     ],
+     [
+      "Cogent",
+      30,
+      2.7372262773722627
+     ],
+     [
+      "GTT",
+      23,
+      2.0985401459854014
+     ],
+     [
+      "Hurricane Electric",
+      22,
+      2.0072992700729926
+     ],
+     [
+      "AS6663 Euroweb Romania S.R.L.",
+      22,
+      2.0072992700729926
+     ]
+    ],
+    "next_after_9002": [
+     [
+      "Amazon",
+      50,
+      46.728971962616825
+     ],
+     [
+      "Akamai",
+      21,
+      19.626168224299064
+     ],
+     [
+      "Netflix",
+      14,
+      13.08411214953271
+     ],
+     [
+      "Tata (AS6453)",
+      13,
+      12.149532710280374
+     ],
+     [
+      "Meta",
+      6,
+      5.607476635514018
+     ],
+     [
+      "Cloudflare",
+      3,
+      2.803738317757009
+     ]
+    ],
+    "russian_any": 50,
+    "russian_any_pct": 4.562043795620438,
+    "russian_carriers": [
+     [
+      "TTK",
+      17,
+      1.551094890510949
+     ],
+     [
+      "AS51369 LLC \"TRC FIORD\"",
+      9,
+      0.8211678832116789
+     ],
+     [
+      "AS41039 Timer, LLC",
+      8,
+      0.7299270072992701
+     ],
+     [
+      "AS6789 CRELCOM LLC",
+      8,
+      0.7299270072992701
+     ],
+     [
+      "MegaFon",
+      7,
+      0.6386861313868614
+     ],
+     [
+      "Ugletelecom (occupied Donetsk)",
+      7,
+      0.6386861313868614
+     ],
+     [
+      "RASCOM",
+      4,
+      0.36496350364963503
+     ],
+     [
+      "Rostelecom",
+      3,
+      0.2737226277372263
+     ],
+     [
+      "AS199961 Multitelesystems LLC",
+      2,
+      0.18248175182481752
+     ]
+    ],
+    "median_rtt_ms": 108.9385,
+    "rtt_n": 1084
+   },
+   "af=6": {
+    "traces": 144,
+    "completed": 133,
+    "completion_pct": 92.36111111111111,
+    "cross_9002": 13,
+    "cross_9002_pct": 9.027777777777779,
+    "first_carrier": [
+     [
+      "Google",
+      24,
+      16.666666666666668
+     ],
+     [
+      "Meta",
+      24,
+      16.666666666666668
+     ],
+     [
+      "Netflix",
+      21,
+      14.583333333333334
+     ],
+     [
+      "AS42372 Netassist International EOOD",
+      14,
+      9.722222222222221
+     ],
+     [
+      "none matched",
+      11,
+      7.638888888888889
+     ],
+     [
+      "Akamai",
+      10,
+      6.944444444444445
+     ],
+     [
+      "AS8772 Netassist International EOOD",
+      9,
+      6.25
+     ],
+     [
+      "Hurricane Electric",
+      6,
+      4.166666666666667
+     ],
+     [
+      "RETN",
+      6,
+      4.166666666666667
+     ],
+     [
+      "AS1820 WNET TELECOM USA Corp.",
+      5,
+      3.4722222222222223
+     ],
+     [
+      "RetnNet",
+      4,
+      2.7777777777777777
+     ],
+     [
+      "AS28917 Fiord Networks, UAB",
+      2,
+      1.3888888888888888
+     ]
+    ],
+    "next_after_9002": [
+     [
+      "Akamai",
+      8,
+      61.53846153846154
+     ],
+     [
+      "Meta",
+      2,
+      15.384615384615385
+     ],
+     [
+      "Google",
+      1,
+      7.6923076923076925
+     ],
+     [
+      "Netflix",
+      1,
+      7.6923076923076925
+     ],
+     [
+      "IX Netnod Stockholm GREEN -- MTU1500",
+      1,
+      7.6923076923076925
+     ]
+    ],
+    "russian_any": 4,
+    "russian_any_pct": 2.7777777777777777,
+    "russian_carriers": [
+     [
+      "RetnNet",
+      4,
+      2.7777777777777777
+     ]
+    ],
+    "median_rtt_ms": 22.712,
+    "rtt_n": 133
+   }
+  },
+  "excluded": {
+   "all": {
+    "traces": 60,
+    "completed": 58,
+    "completion_pct": 96.66666666666667,
+    "cross_9002": 3,
+    "cross_9002_pct": 5.0,
+    "first_carrier": [
+     [
+      "TTK",
+      17,
+      28.333333333333332
+     ],
+     [
+      "AS41039 Timer, LLC",
+      8,
+      13.333333333333334
+     ],
+     [
+      "AS6789 CRELCOM LLC",
+      8,
+      13.333333333333334
+     ],
+     [
+      "Ugletelecom (occupied Donetsk)",
+      7,
+      11.666666666666666
+     ],
+     [
+      "GTT",
+      4,
+      6.666666666666667
+     ],
+     [
+      "RetnNet",
+      4,
+      6.666666666666667
+     ],
+     [
+      "AS51369 LLC \"TRC FIORD\"",
+      2,
+      3.3333333333333335
+     ],
+     [
+      "Rostelecom",
+      2,
+      3.3333333333333335
+     ],
+     [
+      "AS199961 Multitelesystems LLC",
+      2,
+      3.3333333333333335
+     ],
+     [
+      "none matched",
+      2,
+      3.3333333333333335
+     ],
+     [
+      "MegaFon",
+      1,
+      1.6666666666666667
+     ],
+     [
+      "Google",
+      1,
+      1.6666666666666667
+     ]
+    ],
+    "next_after_9002": [
+     [
+      "Google",
+      1,
+      33.333333333333336
+     ],
+     [
+      "Meta",
+      1,
+      33.333333333333336
+     ],
+     [
+      "IX Netnod Stockholm GREEN -- MTU1500",
+      1,
+      33.333333333333336
+     ]
+    ],
+    "russian_any": 51,
+    "russian_any_pct": 85.0,
+    "russian_carriers": [
+     [
+      "TTK",
+      17,
+      28.333333333333332
+     ],
+     [
+      "AS41039 Timer, LLC",
+      8,
+      13.333333333333334
+     ],
+     [
+      "AS6789 CRELCOM LLC",
+      8,
+      13.333333333333334
+     ],
+     [
+      "MegaFon",
+      7,
+      11.666666666666666
+     ],
+     [
+      "Ugletelecom (occupied Donetsk)",
+      7,
+      11.666666666666666
+     ],
+     [
+      "AS51369 LLC \"TRC FIORD\"",
+      6,
+      10.0
+     ],
+     [
+      "RASCOM",
+      4,
+      6.666666666666667
+     ],
+     [
+      "RetnNet",
+      4,
+      6.666666666666667
+     ],
+     [
+      "Rostelecom",
+      3,
+      5.0
+     ],
+     [
+      "AS199961 Multitelesystems LLC",
+      2,
+      3.3333333333333335
+     ]
+    ],
+    "median_rtt_ms": 95.4285,
+    "rtt_n": 58
+   },
+   "af=4": {
+    "traces": 56,
+    "completed": 54,
+    "completion_pct": 96.42857142857143,
+    "cross_9002": 0,
+    "cross_9002_pct": 0.0,
+    "first_carrier": [
+     [
+      "TTK",
+      17,
+      30.357142857142858
+     ],
+     [
+      "AS41039 Timer, LLC",
+      8,
+      14.285714285714286
+     ],
+     [
+      "AS6789 CRELCOM LLC",
+      8,
+      14.285714285714286
+     ],
+     [
+      "Ugletelecom (occupied Donetsk)",
+      7,
+      12.5
+     ],
+     [
+      "GTT",
+      4,
+      7.142857142857143
+     ],
+     [
+      "AS51369 LLC \"TRC FIORD\"",
+      2,
+      3.5714285714285716
+     ],
+     [
+      "Rostelecom",
+      2,
+      3.5714285714285716
+     ],
+     [
+      "AS199961 Multitelesystems LLC",
+      2,
+      3.5714285714285716
+     ],
+     [
+      "none matched",
+      2,
+      3.5714285714285716
+     ],
+     [
+      "MegaFon",
+      1,
+      1.7857142857142858
+     ],
+     [
+      "Google",
+      1,
+      1.7857142857142858
+     ],
+     [
+      "AS50952 Global Network Management Inc",
+      1,
+      1.7857142857142858
+     ]
+    ],
+    "next_after_9002": [],
+    "russian_any": 47,
+    "russian_any_pct": 83.92857142857143,
+    "russian_carriers": [
+     [
+      "TTK",
+      17,
+      30.357142857142858
+     ],
+     [
+      "AS41039 Timer, LLC",
+      8,
+      14.285714285714286
+     ],
+     [
+      "AS6789 CRELCOM LLC",
+      8,
+      14.285714285714286
+     ],
+     [
+      "MegaFon",
+      7,
+      12.5
+     ],
+     [
+      "Ugletelecom (occupied Donetsk)",
+      7,
+      12.5
+     ],
+     [
+      "AS51369 LLC \"TRC FIORD\"",
+      6,
+      10.714285714285714
+     ],
+     [
+      "RASCOM",
+      4,
+      7.142857142857143
+     ],
+     [
+      "Rostelecom",
+      3,
+      5.357142857142857
+     ],
+     [
+      "AS199961 Multitelesystems LLC",
+      2,
+      3.5714285714285716
+     ]
+    ],
+    "median_rtt_ms": 130.22525000000002,
+    "rtt_n": 54
+   },
+   "af=6": {
+    "traces": 4,
+    "completed": 4,
+    "completion_pct": 100.0,
+    "cross_9002": 3,
+    "cross_9002_pct": 75.0,
+    "first_carrier": [
+     [
+      "RetnNet",
+      4,
+      100.0
+     ]
+    ],
+    "next_after_9002": [
+     [
+      "Google",
+      1,
+      33.333333333333336
+     ],
+     [
+      "Meta",
+      1,
+      33.333333333333336
+     ],
+     [
+      "IX Netnod Stockholm GREEN -- MTU1500",
+      1,
+      33.333333333333336
+     ]
+    ],
+    "russian_any": 4,
+    "russian_any_pct": 100.0,
+    "russian_carriers": [
+     [
+      "RetnNet",
+      4,
+      100.0
+     ]
+    ],
+    "median_rtt_ms": 53.482,
+    "rtt_n": 4
+   }
+  },
+  "government-controlled Ukraine": {
+   "all": {
+    "traces": 1180,
+    "completed": 1159,
+    "completion_pct": 98.22033898305085,
+    "cross_9002": 117,
+    "cross_9002_pct": 9.915254237288135,
+    "first_carrier": [
+     [
+      "AS55002 F5, Inc.",
+      184,
+      15.59322033898305
+     ],
+     [
+      "Google",
+      145,
+      12.288135593220339
+     ],
+     [
+      "Meta",
+      127,
+      10.76271186440678
+     ],
+     [
+      "Netflix",
+      124,
+      10.508474576271187
+     ],
+     [
+      "Cloudflare",
+      116,
+      9.830508474576272
+     ],
+     [
+      "RETN",
+      109,
+      9.23728813559322
+     ],
+     [
+      "Akamai",
+      75,
+      6.3559322033898304
+     ],
+     [
+      "Arelion",
+      50,
+      4.237288135593221
+     ],
+     [
+      "Cogent",
+      30,
+      2.542372881355932
+     ],
+     [
+      "Hurricane Electric",
+      28,
+      2.3728813559322033
+     ],
+     [
+      "AS6663 Euroweb Romania S.R.L.",
+      23,
+      1.9491525423728813
+     ],
+     [
+      "AS1820 WNET TELECOM USA Corp.",
+      21,
+      1.7796610169491525
+     ]
+    ],
+    "next_after_9002": [
+     [
+      "Amazon",
+      50,
+      42.73504273504273
+     ],
+     [
+      "Akamai",
+      29,
+      24.786324786324787
+     ],
+     [
+      "Netflix",
+      15,
+      12.820512820512821
+     ],
+     [
+      "Tata (AS6453)",
+      13,
+      11.11111111111111
+     ],
+     [
+      "Meta",
+      7,
+      5.982905982905983
+     ],
+     [
+      "Cloudflare",
+      3,
+      2.5641025641025643
+     ]
+    ],
+    "russian_any": 3,
+    "russian_any_pct": 0.2542372881355932,
+    "russian_carriers": [
+     [
+      "AS51369 LLC \"TRC FIORD\"",
+      3,
+      0.2542372881355932
+     ]
+    ],
+    "median_rtt_ms": 38.115,
+    "rtt_n": 1159
+   },
+   "af=4": {
+    "traces": 1040,
+    "completed": 1030,
+    "completion_pct": 99.03846153846153,
+    "cross_9002": 107,
+    "cross_9002_pct": 10.288461538461538,
+    "first_carrier": [
+     [
+      "AS55002 F5, Inc.",
+      184,
+      17.692307692307693
+     ],
+     [
+      "Google",
+      121,
+      11.634615384615385
+     ],
+     [
+      "Cloudflare",
+      116,
+      11.153846153846153
+     ],
+     [
+      "RETN",
+      103,
+      9.903846153846153
+     ],
+     [
+      "Meta",
+      103,
+      9.903846153846153
+     ],
+     [
+      "Netflix",
+      103,
+      9.903846153846153
+     ],
+     [
+      "Akamai",
+      65,
+      6.25
+     ],
+     [
+      "Arelion",
+      48,
+      4.615384615384615
+     ],
+     [
+      "Cogent",
+      30,
+      2.8846153846153846
+     ],
+     [
+      "Hurricane Electric",
+      22,
+      2.1153846153846154
+     ],
+     [
+      "AS6663 Euroweb Romania S.R.L.",
+      22,
+      2.1153846153846154
+     ],
+     [
+      "GTT",
+      19,
+      1.8269230769230769
+     ]
+    ],
+    "next_after_9002": [
+     [
+      "Amazon",
+      50,
+      46.728971962616825
+     ],
+     [
+      "Akamai",
+      21,
+      19.626168224299064
+     ],
+     [
+      "Netflix",
+      14,
+      13.08411214953271
+     ],
+     [
+      "Tata (AS6453)",
+      13,
+      12.149532710280374
+     ],
+     [
+      "Meta",
+      6,
+      5.607476635514018
+     ],
+     [
+      "Cloudflare",
+      3,
+      2.803738317757009
+     ]
+    ],
+    "russian_any": 3,
+    "russian_any_pct": 0.28846153846153844,
+    "russian_carriers": [
+     [
+      "AS51369 LLC \"TRC FIORD\"",
+      3,
+      0.28846153846153844
+     ]
+    ],
+    "median_rtt_ms": 108.679,
+    "rtt_n": 1030
+   },
+   "af=6": {
+    "traces": 140,
+    "completed": 129,
+    "completion_pct": 92.14285714285714,
+    "cross_9002": 10,
+    "cross_9002_pct": 7.142857142857143,
+    "first_carrier": [
+     [
+      "Google",
+      24,
+      17.142857142857142
+     ],
+     [
+      "Meta",
+      24,
+      17.142857142857142
+     ],
+     [
+      "Netflix",
+      21,
+      15.0
+     ],
+     [
+      "AS42372 Netassist International EOOD",
+      14,
+      10.0
+     ],
+     [
+      "none matched",
+      11,
+      7.857142857142857
+     ],
+     [
+      "Akamai",
+      10,
+      7.142857142857143
+     ],
+     [
+      "AS8772 Netassist International EOOD",
+      9,
+      6.428571428571429
+     ],
+     [
+      "Hurricane Electric",
+      6,
+      4.285714285714286
+     ],
+     [
+      "RETN",
+      6,
+      4.285714285714286
+     ],
+     [
+      "AS1820 WNET TELECOM USA Corp.",
+      5,
+      3.5714285714285716
+     ],
+     [
+      "AS28917 Fiord Networks, UAB",
+      2,
+      1.4285714285714286
+     ],
+     [
+      "NTT (AS2914)",
+      2,
+      1.4285714285714286
+     ]
+    ],
+    "next_after_9002": [
+     [
+      "Akamai",
+      8,
+      80.0
+     ],
+     [
+      "Meta",
+      1,
+      10.0
+     ],
+     [
+      "Netflix",
+      1,
+      10.0
+     ]
+    ],
+    "russian_any": 0,
+    "russian_any_pct": 0.0,
+    "russian_carriers": [],
+    "median_rtt_ms": 21.83,
+    "rtt_n": 129
+   }
+  }
+ },
+ "excluded": {
+  "1002662": [
+   "in set c",
+   "coordinates in Donetsk box",
+   "network listed as occupied-territory operator",
+   "registrant country RU",
+   "Russian-registered network on at least half of its traces"
+  ],
+  "35016": [
+   "in set c",
+   "coordinates in Crimea box",
+   "network listed as occupied-territory operator",
+   "registrant country RU",
+   "Russian-registered network on at least half of its traces"
+  ],
+  "12597": [
+   "in set c",
+   "coordinates in Luhansk box",
+   "network listed as occupied-territory operator",
+   "registrant country RU",
+   "Russian-registered network on at least half of its traces"
+  ],
+  "13452": [
+   "in set c",
+   "coordinates in Crimea box",
+   "network listed as occupied-territory operator",
+   "registrant country RU",
+   "Russian-registered network on at least half of its traces"
+  ],
+  "12179": [
+   "in set c",
+   "coordinates in Donetsk box",
+   "network listed as occupied-territory operator",
+   "registrant country RU",
+   "Russian-registered network on at least half of its traces"
+  ],
+  "12571": [
+   "in set c",
+   "coordinates in Crimea box",
+   "network listed as occupied-territory operator",
+   "registrant country RU"
+  ],
+  "1003493": [
+   "in set c",
+   "coordinates in Luhansk box",
+   "network listed as occupied-territory operator",
+   "registrant country RU",
+   "Russian-registered network on at least half of its traces"
+  ]
+ }
+}

@@ -1,0 +1,2298 @@
+{
+ "found": [
+  {
+   "msm_id": 28697409,
+   "af": 4,
+   "target": "gu-pit-as140627.anchors.atlas.ripe.net",
+   "target_ip": "103.151.64.31",
+   "target_asn": 140627,
+   "participants": 1086
+  },
+  {
+   "msm_id": 28697413,
+   "af": 6,
+   "target": "gu-pit-as140627.anchors.atlas.ripe.net",
+   "target_ip": "2406:1540::5",
+   "target_asn": 140627,
+   "participants": 1013
+  },
+  {
+   "msm_id": 142788604,
+   "af": 4,
+   "target": "gu-pit-as141682-client.anchors.atlas.ripe.net",
+   "target_ip": "103.161.244.86",
+   "target_asn": 141682,
+   "participants": 1085
+  },
+  {
+   "msm_id": 142788607,
+   "af": 6,
+   "target": "gu-pit-as141682-client.anchors.atlas.ripe.net",
+   "target_ip": "2407:940:0:112::6",
+   "target_asn": 141682,
+   "participants": 1010
+  },
+  {
+   "msm_id": 50894290,
+   "af": 4,
+   "target": "us-abn-as208722.anchors.atlas.ripe.net",
+   "target_ip": "45.87.135.250",
+   "target_asn": 208722,
+   "participants": 1043
+  },
+  {
+   "msm_id": 50894295,
+   "af": 6,
+   "target": "us-abn-as208722.anchors.atlas.ripe.net",
+   "target_ip": "2a02:6bf:7000:f::2",
+   "target_asn": 208722,
+   "participants": 968
+  },
+  {
+   "msm_id": 22453851,
+   "af": 4,
+   "target": "us-abn-as36236.anchors.atlas.ripe.net",
+   "target_ip": "192.73.253.2",
+   "target_asn": 36236,
+   "participants": 1085
+  },
+  {
+   "msm_id": 22453854,
+   "af": 6,
+   "target": "us-abn-as36236.anchors.atlas.ripe.net",
+   "target_ip": "2607:fc50:3000:53::2",
+   "target_asn": 36236,
+   "participants": 1012
+  },
+  {
+   "msm_id": 150370269,
+   "af": 4,
+   "target": "us-aev-as27446.anchors.atlas.ripe.net",
+   "target_ip": "72.27.242.133",
+   "target_asn": 27446,
+   "participants": 1085
+  },
+  {
+   "msm_id": 150370286,
+   "af": 6,
+   "target": "us-aev-as27446.anchors.atlas.ripe.net",
+   "target_ip": "2001:4850:ef01:2003::133",
+   "target_asn": 27446,
+   "participants": 1010
+  },
+  {
+   "msm_id": 40101890,
+   "af": 4,
+   "target": "us-asc-as40581.anchors.atlas.ripe.net",
+   "target_ip": "208.90.108.84",
+   "target_asn": 40581,
+   "participants": 1086
+  },
+  {
+   "msm_id": 40101895,
+   "af": 6,
+   "target": "us-asc-as40581.anchors.atlas.ripe.net",
+   "target_ip": "2607:f4f0:0:e000:1::3",
+   "target_asn": 40581,
+   "participants": 1011
+  },
+  {
+   "msm_id": 85989999,
+   "af": 4,
+   "target": "us-atl-as10490.anchors.atlas.ripe.net",
+   "target_ip": "143.215.193.117",
+   "target_asn": 10490,
+   "participants": 1086
+  },
+  {
+   "msm_id": 85990002,
+   "af": 6,
+   "target": "us-atl-as10490.anchors.atlas.ripe.net",
+   "target_ip": "2607:f7b8:1f02:c170:1111:2222:3333:1234",
+   "target_asn": 10490,
+   "participants": 1010
+  },
+  {
+   "msm_id": 18398355,
+   "af": 4,
+   "target": "us-atl-as20473.anchors.atlas.ripe.net",
+   "target_ip": "144.202.18.114",
+   "target_asn": 20473,
+   "participants": 1085
+  },
+  {
+   "msm_id": 18398360,
+   "af": 6,
+   "target": "us-atl-as20473.anchors.atlas.ripe.net",
+   "target_ip": "2001:19f0:5401:16bb:5400:1ff:fecb:ec5f",
+   "target_asn": 20473,
+   "participants": 1012
+  },
+  {
+   "msm_id": 84116935,
+   "af": 4,
+   "target": "us-atl-as2637.anchors.atlas.ripe.net",
+   "target_ip": "38.110.42.251",
+   "target_asn": 2637,
+   "participants": 1086
+  },
+  {
+   "msm_id": 84116943,
+   "af": 6,
+   "target": "us-atl-as2637.anchors.atlas.ripe.net",
+   "target_ip": "2001:550:5605::6",
+   "target_asn": 2637,
+   "participants": 1010
+  },
+  {
+   "msm_id": 86749345,
+   "af": 4,
+   "target": "us-atl-as3842.anchors.atlas.ripe.net",
+   "target_ip": "107.161.22.19",
+   "target_asn": 3842,
+   "participants": 1086
+  },
+  {
+   "msm_id": 86749349,
+   "af": 6,
+   "target": "us-atl-as3842.anchors.atlas.ripe.net",
+   "target_ip": "2604:180:f1:1::5",
+   "target_asn": 3842,
+   "participants": 1010
+  },
+  {
+   "msm_id": 165322394,
+   "af": 4,
+   "target": "us-cfd-as19366.anchors.atlas.ripe.net",
+   "target_ip": "209.189.225.2",
+   "target_asn": 19366,
+   "participants": 1085
+  },
+  {
+   "msm_id": 157614263,
+   "af": 4,
+   "target": "us-chi-as11878.anchors.atlas.ripe.net",
+   "target_ip": "208.77.16.28",
+   "target_asn": 11878,
+   "participants": 1085
+  },
+  {
+   "msm_id": 157614269,
+   "af": 6,
+   "target": "us-chi-as11878.anchors.atlas.ripe.net",
+   "target_ip": "2607:9000:100:1::8",
+   "target_asn": 11878,
+   "participants": 1010
+  },
+  {
+   "msm_id": 29746738,
+   "af": 4,
+   "target": "us-chi-as12008.anchors.atlas.ripe.net",
+   "target_ip": "156.154.39.254",
+   "target_asn": 12008,
+   "participants": 1086
+  },
+  {
+   "msm_id": 29746741,
+   "af": 6,
+   "target": "us-chi-as12008.anchors.atlas.ripe.net",
+   "target_ip": "2610:a1:3018:252::254",
+   "target_asn": 12008,
+   "participants": 1012
+  },
+  {
+   "msm_id": 23077548,
+   "af": 4,
+   "target": "us-chi-as199524.anchors.atlas.ripe.net",
+   "target_ip": "92.38.176.25",
+   "target_asn": 199524,
+   "participants": 1085
+  },
+  {
+   "msm_id": 23077551,
+   "af": 6,
+   "target": "us-chi-as199524.anchors.atlas.ripe.net",
+   "target_ip": "2a03:90c0:135::1e",
+   "target_asn": 199524,
+   "participants": 1012
+  },
+  {
+   "msm_id": 22586800,
+   "af": 4,
+   "target": "us-chi-as20473.anchors.atlas.ripe.net",
+   "target_ip": "66.42.119.57",
+   "target_asn": 20473,
+   "participants": 1085
+  },
+  {
+   "msm_id": 22586803,
+   "af": 6,
+   "target": "us-chi-as20473.anchors.atlas.ripe.net",
+   "target_ip": "2001:19f0:5c01:12c0:5400:1ff:fec9:b553",
+   "target_asn": 20473,
+   "participants": 1012
+  },
+  {
+   "msm_id": 52019652,
+   "af": 4,
+   "target": "us-chi-as204770.anchors.atlas.ripe.net",
+   "target_ip": "84.32.130.43",
+   "target_asn": 204770,
+   "participants": 1086
+  },
+  {
+   "msm_id": 52019658,
+   "af": 6,
+   "target": "us-chi-as204770.anchors.atlas.ripe.net",
+   "target_ip": "2a02:ae02:0:1::3",
+   "target_asn": 204770,
+   "participants": 1011
+  },
+  {
+   "msm_id": 141632467,
+   "af": 4,
+   "target": "us-chi-as23352.anchors.atlas.ripe.net",
+   "target_ip": "50.31.137.188",
+   "target_asn": 23352,
+   "participants": 1085
+  },
+  {
+   "msm_id": 141632477,
+   "af": 6,
+   "target": "us-chi-as23352.anchors.atlas.ripe.net",
+   "target_ip": "2001:1838:2000:21:8384::1",
+   "target_asn": 23352,
+   "participants": 1010
+  },
+  {
+   "msm_id": 155560825,
+   "af": 4,
+   "target": "us-chi-as30058.anchors.atlas.ripe.net",
+   "target_ip": "50.7.0.210",
+   "target_asn": 30058,
+   "participants": 1085
+  },
+  {
+   "msm_id": 155561118,
+   "af": 6,
+   "target": "us-chi-as30058.anchors.atlas.ripe.net",
+   "target_ip": "2001:49f0:d0c8::2",
+   "target_asn": 30058,
+   "participants": 1010
+  },
+  {
+   "msm_id": 69721566,
+   "af": 4,
+   "target": "us-chi-as394177.anchors.atlas.ripe.net",
+   "target_ip": "170.39.178.162",
+   "target_asn": 394177,
+   "participants": 1044
+  },
+  {
+   "msm_id": 69721569,
+   "af": 6,
+   "target": "us-chi-as394177.anchors.atlas.ripe.net",
+   "target_ip": "2607:29c0:2001:1c::b00b",
+   "target_asn": 394177,
+   "participants": 969
+  },
+  {
+   "msm_id": 79818522,
+   "af": 4,
+   "target": "us-chi-as396163.anchors.atlas.ripe.net",
+   "target_ip": "104.234.31.4",
+   "target_asn": 396163,
+   "participants": 1048
+  },
+  {
+   "msm_id": 99344287,
+   "af": 4,
+   "target": "us-cxp-as32281.anchors.atlas.ripe.net",
+   "target_ip": "199.192.70.17",
+   "target_asn": 32281,
+   "participants": 1086
+  },
+  {
+   "msm_id": 99344292,
+   "af": 6,
+   "target": "us-cxp-as32281.anchors.atlas.ripe.net",
+   "target_ip": "2605:f880:2000:683:199:192:70:17",
+   "target_asn": 32281,
+   "participants": 1010
+  },
+  {
+   "msm_id": 29748328,
+   "af": 4,
+   "target": "us-dal-as12008.anchors.atlas.ripe.net",
+   "target_ip": "156.154.40.254",
+   "target_asn": 12008,
+   "participants": 1086
+  },
+  {
+   "msm_id": 29748331,
+   "af": 6,
+   "target": "us-dal-as12008.anchors.atlas.ripe.net",
+   "target_ip": "2610:a1:301c:252::254",
+   "target_asn": 12008,
+   "participants": 1012
+  },
+  {
+   "msm_id": 32390537,
+   "af": 4,
+   "target": "us-dal-as14907.anchors.atlas.ripe.net",
+   "target_ip": "208.80.152.244",
+   "target_asn": 14907,
+   "participants": 1086
+  },
+  {
+   "msm_id": 32390540,
+   "af": 6,
+   "target": "us-dal-as14907.anchors.atlas.ripe.net",
+   "target_ip": "2620:0:860:201:208:80:152:244",
+   "target_asn": 14907,
+   "participants": 1012
+  },
+  {
+   "msm_id": 148462986,
+   "af": 4,
+   "target": "us-dal-as198990.anchors.atlas.ripe.net",
+   "target_ip": "66.51.99.19",
+   "target_asn": 198990,
+   "participants": 1085
+  },
+  {
+   "msm_id": 213806607,
+   "af": 4,
+   "target": "us-dal-as30456.anchors.atlas.ripe.net",
+   "target_ip": "216.39.243.151",
+   "target_asn": 30456,
+   "participants": 1072
+  },
+  {
+   "msm_id": 213806652,
+   "af": 6,
+   "target": "us-dal-as30456.anchors.atlas.ripe.net",
+   "target_ip": "2605:7940:8000::2",
+   "target_asn": 30456,
+   "participants": 999
+  },
+  {
+   "msm_id": 114073163,
+   "af": 4,
+   "target": "us-dal-as396993.anchors.atlas.ripe.net",
+   "target_ip": "199.47.145.34",
+   "target_asn": 396993,
+   "participants": 1086
+  },
+  {
+   "msm_id": 114073176,
+   "af": 6,
+   "target": "us-dal-as396993.anchors.atlas.ripe.net",
+   "target_ip": "2602:f743:119::34",
+   "target_asn": 396993,
+   "participants": 1011
+  },
+  {
+   "msm_id": 52026987,
+   "af": 4,
+   "target": "us-dal-as60841.anchors.atlas.ripe.net",
+   "target_ip": "140.235.72.167",
+   "target_asn": 60841,
+   "participants": 1086
+  },
+  {
+   "msm_id": 29397121,
+   "af": 4,
+   "target": "us-dca-as11039.anchors.atlas.ripe.net",
+   "target_ip": "128.164.88.178",
+   "target_asn": 11039,
+   "participants": 1086
+  },
+  {
+   "msm_id": 29397128,
+   "af": 6,
+   "target": "us-dca-as11039.anchors.atlas.ripe.net",
+   "target_ip": "2620:106:c005:4f85:5269:7065:a746:ca73",
+   "target_asn": 11039,
+   "participants": 1013
+  },
+  {
+   "msm_id": 23663000,
+   "af": 4,
+   "target": "us-dcx-as5006.anchors.atlas.ripe.net",
+   "target_ip": "206.144.243.4",
+   "target_asn": 5006,
+   "participants": 1085
+  },
+  {
+   "msm_id": 149199384,
+   "af": 4,
+   "target": "us-det-as215129.anchors.atlas.ripe.net",
+   "target_ip": "23.135.52.20",
+   "target_asn": 215129,
+   "participants": 1085
+  },
+  {
+   "msm_id": 149199406,
+   "af": 6,
+   "target": "us-det-as215129.anchors.atlas.ripe.net",
+   "target_ip": "2602:f6d8:1::20",
+   "target_asn": 215129,
+   "participants": 1010
+  },
+  {
+   "msm_id": 15393460,
+   "af": 4,
+   "target": "us-dur-as36236.anchors.atlas.ripe.net",
+   "target_ip": "104.225.3.74",
+   "target_asn": 36236,
+   "participants": 1085
+  },
+  {
+   "msm_id": 15393463,
+   "af": 6,
+   "target": "us-dur-as36236.anchors.atlas.ripe.net",
+   "target_ip": "2607:fc50:4000:11::2",
+   "target_asn": 36236,
+   "participants": 1012
+  },
+  {
+   "msm_id": 62003601,
+   "af": 4,
+   "target": "us-evi-as400245.anchors.atlas.ripe.net",
+   "target_ip": "165.140.127.23",
+   "target_asn": 400245,
+   "participants": 950
+  },
+  {
+   "msm_id": 62003604,
+   "af": 6,
+   "target": "us-evi-as400245.anchors.atlas.ripe.net",
+   "target_ip": "2602:fb7d:1::a58c:7f17",
+   "target_asn": 400245,
+   "participants": 886
+  },
+  {
+   "msm_id": 18997005,
+   "af": 4,
+   "target": "us-fnc-as13925.anchors.atlas.ripe.net",
+   "target_ip": "23.131.160.206",
+   "target_asn": 13925,
+   "participants": 1085
+  },
+  {
+   "msm_id": 18997010,
+   "af": 6,
+   "target": "us-fnc-as13925.anchors.atlas.ripe.net",
+   "target_ip": "2620:138:5000:1003::206",
+   "target_asn": 13925,
+   "participants": 1012
+  },
+  {
+   "msm_id": 199584393,
+   "af": 4,
+   "target": "us-fnc-as17024.anchors.atlas.ripe.net",
+   "target_ip": "198.135.185.46",
+   "target_asn": 17024,
+   "participants": 1084
+  },
+  {
+   "msm_id": 199584400,
+   "af": 6,
+   "target": "us-fnc-as17024.anchors.atlas.ripe.net",
+   "target_ip": "2602:2d1:227:1000:a1::125",
+   "target_asn": 17024,
+   "participants": 1009
+  },
+  {
+   "msm_id": 26509362,
+   "af": 4,
+   "target": "us-fnc-as208590.anchors.atlas.ripe.net",
+   "target_ip": "79.110.170.42",
+   "target_asn": 208590,
+   "participants": 1085
+  },
+  {
+   "msm_id": 26509369,
+   "af": 6,
+   "target": "us-fnc-as208590.anchors.atlas.ripe.net",
+   "target_ip": "2a0d:1a43:c010:127::",
+   "target_asn": 208590,
+   "participants": 1012
+  },
+  {
+   "msm_id": 54459331,
+   "af": 4,
+   "target": "us-fnc-as35008.anchors.atlas.ripe.net",
+   "target_ip": "23.153.56.30",
+   "target_asn": 35008,
+   "participants": 1086
+  },
+  {
+   "msm_id": 54459337,
+   "af": 6,
+   "target": "us-fnc-as35008.anchors.atlas.ripe.net",
+   "target_ip": "2602:2d5:4:103::30",
+   "target_asn": 35008,
+   "participants": 1011
+  },
+  {
+   "msm_id": 157705962,
+   "af": 4,
+   "target": "us-fnc-as397270.anchors.atlas.ripe.net",
+   "target_ip": "208.86.34.5",
+   "target_asn": 397270,
+   "participants": 1085
+  },
+  {
+   "msm_id": 157705965,
+   "af": 6,
+   "target": "us-fnc-as397270.anchors.atlas.ripe.net",
+   "target_ip": "2602:fea7:d00::5",
+   "target_asn": 397270,
+   "participants": 1010
+  },
+  {
+   "msm_id": 88970219,
+   "af": 4,
+   "target": "us-fnc-as398960.anchors.atlas.ripe.net",
+   "target_ip": "23.168.145.10",
+   "target_asn": 398960,
+   "participants": 1086
+  },
+  {
+   "msm_id": 88970225,
+   "af": 6,
+   "target": "us-fnc-as398960.anchors.atlas.ripe.net",
+   "target_ip": "2602:808:4000:2::da53",
+   "target_asn": 398960,
+   "participants": 1010
+  },
+  {
+   "msm_id": 160695408,
+   "af": 4,
+   "target": "us-fnc-as40916.anchors.atlas.ripe.net",
+   "target_ip": "163.123.153.200",
+   "target_asn": 40916,
+   "participants": 1085
+  },
+  {
+   "msm_id": 160695411,
+   "af": 6,
+   "target": "us-fnc-as40916.anchors.atlas.ripe.net",
+   "target_ip": "2602:fcff:ca::200",
+   "target_asn": 40916,
+   "participants": 1010
+  },
+  {
+   "msm_id": 92656093,
+   "af": 4,
+   "target": "us-fnc-as53356-client.anchors.atlas.ripe.net",
+   "target_ip": "23.129.32.21",
+   "target_asn": 53356,
+   "participants": 1086
+  },
+  {
+   "msm_id": 92656097,
+   "af": 6,
+   "target": "us-fnc-as53356-client.anchors.atlas.ripe.net",
+   "target_ip": "2602:fed2:fc0:3d::3",
+   "target_asn": 53356,
+   "participants": 1010
+  },
+  {
+   "msm_id": 88756546,
+   "af": 4,
+   "target": "us-fnc-as58057.anchors.atlas.ripe.net",
+   "target_ip": "185.102.84.201",
+   "target_asn": 58057,
+   "participants": 1086
+  },
+  {
+   "msm_id": 88756549,
+   "af": 6,
+   "target": "us-fnc-as58057.anchors.atlas.ripe.net",
+   "target_ip": "2a09:4c0:f00:55ca::cbc9",
+   "target_asn": 58057,
+   "participants": 1010
+  },
+  {
+   "msm_id": 28329795,
+   "af": 4,
+   "target": "us-fnc-as63949-client.anchors.atlas.ripe.net",
+   "target_ip": "45.79.110.82",
+   "target_asn": 63949,
+   "participants": 1086
+  },
+  {
+   "msm_id": 28329798,
+   "af": 6,
+   "target": "us-fnc-as63949-client.anchors.atlas.ripe.net",
+   "target_ip": "2600:3c01::f03c:92ff:fe15:477e",
+   "target_asn": 63949,
+   "participants": 1013
+  },
+  {
+   "msm_id": 88535262,
+   "af": 4,
+   "target": "us-fnc-as7247.anchors.atlas.ripe.net",
+   "target_ip": "204.87.183.13",
+   "target_asn": 7247,
+   "participants": 1086
+  },
+  {
+   "msm_id": 88535265,
+   "af": 6,
+   "target": "us-fnc-as7247.anchors.atlas.ripe.net",
+   "target_ip": "2607:7c80:54:6::13",
+   "target_asn": 7247,
+   "participants": 1010
+  },
+  {
+   "msm_id": 79761963,
+   "af": 4,
+   "target": "us-fwt-as396163.anchors.atlas.ripe.net",
+   "target_ip": "166.0.67.4",
+   "target_asn": 396163,
+   "participants": 1086
+  },
+  {
+   "msm_id": 54360454,
+   "af": 4,
+   "target": "us-grh-as54316.anchors.atlas.ripe.net",
+   "target_ip": "23.175.209.11",
+   "target_asn": 54316,
+   "participants": 1086
+  },
+  {
+   "msm_id": 54360476,
+   "af": 6,
+   "target": "us-grh-as54316.anchors.atlas.ripe.net",
+   "target_ip": "2602:fcad:2::11",
+   "target_asn": 54316,
+   "participants": 1011
+  },
+  {
+   "msm_id": 26526032,
+   "af": 4,
+   "target": "us-gv4-as30475-client.anchors.atlas.ripe.net",
+   "target_ip": "173.248.145.27",
+   "target_asn": 30475,
+   "participants": 1085
+  },
+  {
+   "msm_id": 26526035,
+   "af": 6,
+   "target": "us-gv4-as30475-client.anchors.atlas.ripe.net",
+   "target_ip": "2607:fc88:1008:4000::2",
+   "target_asn": 30475,
+   "participants": 1012
+  },
+  {
+   "msm_id": 58906463,
+   "af": 4,
+   "target": "us-hop-as13781.anchors.atlas.ripe.net",
+   "target_ip": "66.255.252.225",
+   "target_asn": 13781,
+   "participants": 1086
+  },
+  {
+   "msm_id": 58906482,
+   "af": 6,
+   "target": "us-hop-as13781.anchors.atlas.ripe.net",
+   "target_ip": "2606:6dc0:1301::225",
+   "target_asn": 13781,
+   "participants": 1011
+  },
+  {
+   "msm_id": 214666261,
+   "af": 4,
+   "target": "us-hou-as16970.anchors.atlas.ripe.net",
+   "target_ip": "23.169.254.83",
+   "target_asn": 16970,
+   "participants": 1071
+  },
+  {
+   "msm_id": 214666283,
+   "af": 6,
+   "target": "us-hou-as16970.anchors.atlas.ripe.net",
+   "target_ip": "2602:800:1000:92::5b",
+   "target_asn": 16970,
+   "participants": 998
+  },
+  {
+   "msm_id": 70113190,
+   "af": 4,
+   "target": "us-hou-as400226.anchors.atlas.ripe.net",
+   "target_ip": "23.128.248.9",
+   "target_asn": 400226,
+   "participants": 1086
+  },
+  {
+   "msm_id": 70113194,
+   "af": 6,
+   "target": "us-hou-as400226.anchors.atlas.ripe.net",
+   "target_ip": "2602:fc05::9",
+   "target_asn": 400226,
+   "participants": 1011
+  },
+  {
+   "msm_id": 88756609,
+   "af": 4,
+   "target": "us-hrv-as16409.anchors.atlas.ripe.net",
+   "target_ip": "204.9.92.179",
+   "target_asn": 16409,
+   "participants": 1086
+  },
+  {
+   "msm_id": 88756613,
+   "af": 6,
+   "target": "us-hrv-as16409.anchors.atlas.ripe.net",
+   "target_ip": "2604:5e40:102:18::179",
+   "target_asn": 16409,
+   "participants": 1010
+  },
+  {
+   "msm_id": 79954801,
+   "af": 4,
+   "target": "us-hvo-as152735.anchors.atlas.ripe.net",
+   "target_ip": "103.142.152.109",
+   "target_asn": 152735,
+   "participants": 1086
+  },
+  {
+   "msm_id": 79954806,
+   "af": 6,
+   "target": "us-hvo-as152735.anchors.atlas.ripe.net",
+   "target_ip": "2001:def:c000:500::6d",
+   "target_asn": 152735,
+   "participants": 1010
+  },
+  {
+   "msm_id": 85993340,
+   "af": 4,
+   "target": "us-jbk-as16.anchors.atlas.ripe.net",
+   "target_ip": "128.3.53.110",
+   "target_asn": 16,
+   "participants": 1086
+  },
+  {
+   "msm_id": 85993343,
+   "af": 6,
+   "target": "us-jbk-as16.anchors.atlas.ripe.net",
+   "target_ip": "2620:83:8000:128::b",
+   "target_asn": 16,
+   "participants": 1010
+  },
+  {
+   "msm_id": 27471534,
+   "af": 4,
+   "target": "us-jhy-as11488.anchors.atlas.ripe.net",
+   "target_ip": "192.1.110.32",
+   "target_asn": 11488,
+   "participants": 1085
+  },
+  {
+   "msm_id": 27471537,
+   "af": 6,
+   "target": "us-jhy-as11488.anchors.atlas.ripe.net",
+   "target_ip": "2620:3b:0:106e::20",
+   "target_asn": 11488,
+   "participants": 1012
+  },
+  {
+   "msm_id": 143241218,
+   "af": 4,
+   "target": "us-kas-as399727.anchors.atlas.ripe.net",
+   "target_ip": "172.98.48.131",
+   "target_asn": 399727,
+   "participants": 1085
+  },
+  {
+   "msm_id": 143241221,
+   "af": 6,
+   "target": "us-kas-as399727.anchors.atlas.ripe.net",
+   "target_ip": "2620:98:e003:131::",
+   "target_asn": 399727,
+   "participants": 1010
+  },
+  {
+   "msm_id": 57527970,
+   "af": 4,
+   "target": "us-kck-as23428.anchors.atlas.ripe.net",
+   "target_ip": "23.147.72.15",
+   "target_asn": 23428,
+   "participants": 1086
+  },
+  {
+   "msm_id": 57527976,
+   "af": 6,
+   "target": "us-kck-as23428.anchors.atlas.ripe.net",
+   "target_ip": "2602:fb68:140::15",
+   "target_asn": 23428,
+   "participants": 1011
+  },
+  {
+   "msm_id": 66193043,
+   "af": 4,
+   "target": "us-kck-as393577.anchors.atlas.ripe.net",
+   "target_ip": "23.142.248.60",
+   "target_asn": 393577,
+   "participants": 1086
+  },
+  {
+   "msm_id": 66193046,
+   "af": 6,
+   "target": "us-kck-as393577.anchors.atlas.ripe.net",
+   "target_ip": "2602:291:69::60",
+   "target_asn": 393577,
+   "participants": 1011
+  },
+  {
+   "msm_id": 84603073,
+   "af": 4,
+   "target": "us-kck-as54148.anchors.atlas.ripe.net",
+   "target_ip": "216.238.41.68",
+   "target_asn": 54148,
+   "participants": 1086
+  },
+  {
+   "msm_id": 84603076,
+   "af": 6,
+   "target": "us-kck-as54148.anchors.atlas.ripe.net",
+   "target_ip": "2602:fa43:40:1::4",
+   "target_asn": 54148,
+   "participants": 1010
+  },
+  {
+   "msm_id": 79255204,
+   "af": 4,
+   "target": "us-ktd-as33362.anchors.atlas.ripe.net",
+   "target_ip": "69.89.207.87",
+   "target_asn": 33362,
+   "participants": 1086
+  },
+  {
+   "msm_id": 79255209,
+   "af": 6,
+   "target": "us-ktd-as33362.anchors.atlas.ripe.net",
+   "target_ip": "2600:2600::87",
+   "target_asn": 33362,
+   "participants": 1010
+  },
+  {
+   "msm_id": 158336520,
+   "af": 4,
+   "target": "us-kvd-as19751.anchors.atlas.ripe.net",
+   "target_ip": "209.132.160.20",
+   "target_asn": 19751,
+   "participants": 1085
+  },
+  {
+   "msm_id": 158336525,
+   "af": 6,
+   "target": "us-kvd-as19751.anchors.atlas.ripe.net",
+   "target_ip": "2606:b500:2:3::20",
+   "target_asn": 19751,
+   "participants": 1010
+  },
+  {
+   "msm_id": 157619355,
+   "af": 4,
+   "target": "us-lax-as11878.anchors.atlas.ripe.net",
+   "target_ip": "198.54.129.8",
+   "target_asn": 11878,
+   "participants": 1085
+  },
+  {
+   "msm_id": 157619359,
+   "af": 6,
+   "target": "us-lax-as11878.anchors.atlas.ripe.net",
+   "target_ip": "2607:9000:300:1::8",
+   "target_asn": 11878,
+   "participants": 1010
+  },
+  {
+   "msm_id": 29751735,
+   "af": 4,
+   "target": "us-lax-as12008.anchors.atlas.ripe.net",
+   "target_ip": "156.154.38.254",
+   "target_asn": 12008,
+   "participants": 1086
+  },
+  {
+   "msm_id": 29751739,
+   "af": 6,
+   "target": "us-lax-as12008.anchors.atlas.ripe.net",
+   "target_ip": "2610:a1:3014:252::254",
+   "target_asn": 12008,
+   "participants": 1012
+  },
+  {
+   "msm_id": 97360438,
+   "af": 4,
+   "target": "us-lax-as1299-client.anchors.atlas.ripe.net",
+   "target_ip": "62.115.157.74",
+   "target_asn": 1299,
+   "participants": 1086
+  },
+  {
+   "msm_id": 23170450,
+   "af": 4,
+   "target": "us-lax-as199610.anchors.atlas.ripe.net",
+   "target_ip": "37.10.126.72",
+   "target_asn": 199610,
+   "participants": 1085
+  },
+  {
+   "msm_id": 23170453,
+   "af": 6,
+   "target": "us-lax-as199610.anchors.atlas.ripe.net",
+   "target_ip": "2a03:4d41:210:1::2",
+   "target_asn": 199610,
+   "participants": 1012
+  },
+  {
+   "msm_id": 22587454,
+   "af": 4,
+   "target": "us-lax-as20473.anchors.atlas.ripe.net",
+   "target_ip": "149.248.18.65",
+   "target_asn": 20473,
+   "participants": 1085
+  },
+  {
+   "msm_id": 22587461,
+   "af": 6,
+   "target": "us-lax-as20473.anchors.atlas.ripe.net",
+   "target_ip": "2001:19f0:6001:499:5400:1ff:fec7:dafc",
+   "target_asn": 20473,
+   "participants": 1012
+  },
+  {
+   "msm_id": 86245837,
+   "af": 4,
+   "target": "us-lax-as21699.anchors.atlas.ripe.net",
+   "target_ip": "149.20.162.6",
+   "target_asn": 21699,
+   "participants": 1086
+  },
+  {
+   "msm_id": 96865674,
+   "af": 4,
+   "target": "us-lax-as22611.anchors.atlas.ripe.net",
+   "target_ip": "216.194.166.172",
+   "target_asn": 22611,
+   "participants": 1086
+  },
+  {
+   "msm_id": 96865681,
+   "af": 6,
+   "target": "us-lax-as22611.anchors.atlas.ripe.net",
+   "target_ip": "2605:f400:1:1::2",
+   "target_asn": 22611,
+   "participants": 1010
+  },
+  {
+   "msm_id": 73327581,
+   "af": 4,
+   "target": "us-lax-as23459.anchors.atlas.ripe.net",
+   "target_ip": "23.176.216.20",
+   "target_asn": 23459,
+   "participants": 1086
+  },
+  {
+   "msm_id": 73327584,
+   "af": 6,
+   "target": "us-lax-as23459.anchors.atlas.ripe.net",
+   "target_ip": "2602:f90f:1::",
+   "target_asn": 23459,
+   "participants": 1011
+  },
+  {
+   "msm_id": 97375279,
+   "af": 4,
+   "target": "us-lax-as2914-client.anchors.atlas.ripe.net",
+   "target_ip": "204.2.193.90",
+   "target_asn": 2914,
+   "participants": 1086
+  },
+  {
+   "msm_id": 158773661,
+   "af": 4,
+   "target": "us-lax-as30058.anchors.atlas.ripe.net",
+   "target_ip": "23.237.111.10",
+   "target_asn": 30058,
+   "participants": 1085
+  },
+  {
+   "msm_id": 158773665,
+   "af": 6,
+   "target": "us-lax-as30058.anchors.atlas.ripe.net",
+   "target_ip": "2001:49f0:d13e:300::20",
+   "target_asn": 30058,
+   "participants": 1010
+  },
+  {
+   "msm_id": 25787506,
+   "af": 4,
+   "target": "us-lax-as3491.anchors.atlas.ripe.net",
+   "target_ip": "63.218.212.242",
+   "target_asn": 3491,
+   "participants": 1085
+  },
+  {
+   "msm_id": 25787510,
+   "af": 6,
+   "target": "us-lax-as3491.anchors.atlas.ripe.net",
+   "target_ip": "2400:8800:7f02:1::2",
+   "target_asn": 3491,
+   "participants": 1012
+  },
+  {
+   "msm_id": 117848809,
+   "af": 4,
+   "target": "us-lax-as395412.anchors.atlas.ripe.net",
+   "target_ip": "204.8.234.200",
+   "target_asn": 395412,
+   "participants": 1049
+  },
+  {
+   "msm_id": 130072330,
+   "af": 4,
+   "target": "us-lax-as49544.anchors.atlas.ripe.net",
+   "target_ip": "162.245.206.237",
+   "target_asn": 49544,
+   "participants": 1085
+  },
+  {
+   "msm_id": 130072335,
+   "af": 6,
+   "target": "us-lax-as49544.anchors.atlas.ripe.net",
+   "target_ip": "2a04:c604:615:5::",
+   "target_asn": 49544,
+   "participants": 1010
+  },
+  {
+   "msm_id": 180787579,
+   "af": 4,
+   "target": "us-lax-as6939.anchors.atlas.ripe.net",
+   "target_ip": "64.71.131.76",
+   "target_asn": 6939,
+   "participants": 1085
+  },
+  {
+   "msm_id": 80082934,
+   "af": 4,
+   "target": "us-mes-as401332.anchors.atlas.ripe.net",
+   "target_ip": "23.188.56.98",
+   "target_asn": 401332,
+   "participants": 1086
+  },
+  {
+   "msm_id": 80082937,
+   "af": 6,
+   "target": "us-mes-as401332.anchors.atlas.ripe.net",
+   "target_ip": "2602:f81c:8::98",
+   "target_asn": 401332,
+   "participants": 1010
+  },
+  {
+   "msm_id": 23120154,
+   "af": 4,
+   "target": "us-mes-as5006.anchors.atlas.ripe.net",
+   "target_ip": "206.144.240.4",
+   "target_asn": 5006,
+   "participants": 1085
+  },
+  {
+   "msm_id": 29756292,
+   "af": 4,
+   "target": "us-mia-as12008.anchors.atlas.ripe.net",
+   "target_ip": "156.154.37.254",
+   "target_asn": 12008,
+   "participants": 1086
+  },
+  {
+   "msm_id": 29756295,
+   "af": 6,
+   "target": "us-mia-as12008.anchors.atlas.ripe.net",
+   "target_ip": "2610:a1:3010:252::254",
+   "target_asn": 12008,
+   "participants": 1012
+  },
+  {
+   "msm_id": 23156994,
+   "af": 4,
+   "target": "us-mia-as199524.anchors.atlas.ripe.net",
+   "target_ip": "92.38.132.60",
+   "target_asn": 199524,
+   "participants": 1085
+  },
+  {
+   "msm_id": 23156999,
+   "af": 6,
+   "target": "us-mia-as199524.anchors.atlas.ripe.net",
+   "target_ip": "2a03:90c0:c6::4d",
+   "target_asn": 199524,
+   "participants": 1012
+  },
+  {
+   "msm_id": 22523923,
+   "af": 4,
+   "target": "us-mia-as199610.anchors.atlas.ripe.net",
+   "target_ip": "109.230.214.3",
+   "target_asn": 199610,
+   "participants": 1085
+  },
+  {
+   "msm_id": 22523926,
+   "af": 6,
+   "target": "us-mia-as199610.anchors.atlas.ripe.net",
+   "target_ip": "2a03:4d41:300:1::2",
+   "target_asn": 199610,
+   "participants": 1012
+  },
+  {
+   "msm_id": 18395755,
+   "af": 4,
+   "target": "us-mia-as20473.anchors.atlas.ripe.net",
+   "target_ip": "207.246.74.246",
+   "target_asn": 20473,
+   "participants": 1085
+  },
+  {
+   "msm_id": 18395758,
+   "af": 6,
+   "target": "us-mia-as20473.anchors.atlas.ripe.net",
+   "target_ip": "2001:19f0:9002:1184:5400:1ff:fecb:ec65",
+   "target_asn": 20473,
+   "participants": 1012
+  },
+  {
+   "msm_id": 70007247,
+   "af": 4,
+   "target": "us-mia-as32270.anchors.atlas.ripe.net",
+   "target_ip": "74.117.24.255",
+   "target_asn": 32270,
+   "participants": 1086
+  },
+  {
+   "msm_id": 70007252,
+   "af": 6,
+   "target": "us-mia-as32270.anchors.atlas.ripe.net",
+   "target_ip": "2606:1d40::33",
+   "target_asn": 32270,
+   "participants": 1011
+  },
+  {
+   "msm_id": 108727962,
+   "af": 4,
+   "target": "us-mia-as397032.anchors.atlas.ripe.net",
+   "target_ip": "216.173.77.162",
+   "target_asn": 397032,
+   "participants": 1086
+  },
+  {
+   "msm_id": 108727966,
+   "af": 6,
+   "target": "us-mia-as397032.anchors.atlas.ripe.net",
+   "target_ip": "2602:fa87:1:59::a",
+   "target_asn": 397032,
+   "participants": 1010
+  },
+  {
+   "msm_id": 27864937,
+   "af": 4,
+   "target": "us-mkc-as19969.anchors.atlas.ripe.net",
+   "target_ip": "108.59.192.190",
+   "target_asn": 19969,
+   "participants": 1085
+  },
+  {
+   "msm_id": 27864940,
+   "af": 6,
+   "target": "us-mkc-as19969.anchors.atlas.ripe.net",
+   "target_ip": "2604:5800:a::3",
+   "target_asn": 19969,
+   "participants": 1012
+  },
+  {
+   "msm_id": 88535268,
+   "af": 4,
+   "target": "us-mkc-as32097.anchors.atlas.ripe.net",
+   "target_ip": "69.30.249.206",
+   "target_asn": 32097,
+   "participants": 1086
+  },
+  {
+   "msm_id": 88535272,
+   "af": 6,
+   "target": "us-mkc-as32097.anchors.atlas.ripe.net",
+   "target_ip": "2001:4858:aaaa:127::2",
+   "target_asn": 32097,
+   "participants": 1010
+  },
+  {
+   "msm_id": 74290822,
+   "af": 4,
+   "target": "us-mkc-as52210.anchors.atlas.ripe.net",
+   "target_ip": "23.130.138.34",
+   "target_asn": 52210,
+   "participants": 1084
+  },
+  {
+   "msm_id": 74290828,
+   "af": 6,
+   "target": "us-mkc-as52210.anchors.atlas.ripe.net",
+   "target_ip": "2602:fcd3:5::34",
+   "target_asn": 52210,
+   "participants": 1009
+  },
+  {
+   "msm_id": 159461201,
+   "af": 4,
+   "target": "us-mpe-as397700.anchors.atlas.ripe.net",
+   "target_ip": "23.188.24.194",
+   "target_asn": 397700,
+   "participants": 1085
+  },
+  {
+   "msm_id": 159461216,
+   "af": 6,
+   "target": "us-mpe-as397700.anchors.atlas.ripe.net",
+   "target_ip": "2602:f826:0:1192::194",
+   "target_asn": 397700,
+   "participants": 1010
+  },
+  {
+   "msm_id": 53395763,
+   "af": 4,
+   "target": "us-nky-as1003.anchors.atlas.ripe.net",
+   "target_ip": "23.143.82.14",
+   "target_asn": 1003,
+   "participants": 1086
+  },
+  {
+   "msm_id": 53395782,
+   "af": 6,
+   "target": "us-nky-as1003.anchors.atlas.ripe.net",
+   "target_ip": "2602:fc26:12:1::11",
+   "target_asn": 1003,
+   "participants": 1011
+  },
+  {
+   "msm_id": 115862853,
+   "af": 4,
+   "target": "us-nky-as401332.anchors.atlas.ripe.net",
+   "target_ip": "103.17.154.66",
+   "target_asn": 401332,
+   "participants": 1086
+  },
+  {
+   "msm_id": 115862856,
+   "af": 6,
+   "target": "us-nky-as401332.anchors.atlas.ripe.net",
+   "target_ip": "2602:f81c:83:300::66",
+   "target_asn": 401332,
+   "participants": 1011
+  },
+  {
+   "msm_id": 29006456,
+   "af": 4,
+   "target": "us-nky-as57695.anchors.atlas.ripe.net",
+   "target_ip": "170.39.225.183",
+   "target_asn": 57695,
+   "participants": 1086
+  },
+  {
+   "msm_id": 29006459,
+   "af": 6,
+   "target": "us-nky-as57695.anchors.atlas.ripe.net",
+   "target_ip": "2a0e:6901:301:3c:5054:ff:fe03:888e",
+   "target_asn": 57695,
+   "participants": 1013
+  },
+  {
+   "msm_id": 85978389,
+   "af": 4,
+   "target": "us-nvs-as21699.anchors.atlas.ripe.net",
+   "target_ip": "64.187.218.3",
+   "target_asn": 21699,
+   "participants": 1086
+  },
+  {
+   "msm_id": 143849387,
+   "af": 4,
+   "target": "us-nwh-as400848.anchors.atlas.ripe.net",
+   "target_ip": "140.235.236.25",
+   "target_asn": 400848,
+   "participants": 1085
+  },
+  {
+   "msm_id": 143849392,
+   "af": 6,
+   "target": "us-nwh-as400848.anchors.atlas.ripe.net",
+   "target_ip": "2602:f7e3:0:10:fffe:abcd:9f32:ffff",
+   "target_asn": 400848,
+   "participants": 1010
+  },
+  {
+   "msm_id": 29786040,
+   "af": 4,
+   "target": "us-nyc-as12008.anchors.atlas.ripe.net",
+   "target_ip": "156.154.35.254",
+   "target_asn": 12008,
+   "participants": 1086
+  },
+  {
+   "msm_id": 29786043,
+   "af": 6,
+   "target": "us-nyc-as12008.anchors.atlas.ripe.net",
+   "target_ip": "2610:a1:3008:252::254",
+   "target_asn": 12008,
+   "participants": 1012
+  },
+  {
+   "msm_id": 29594665,
+   "af": 4,
+   "target": "us-nyc-as14061.anchors.atlas.ripe.net",
+   "target_ip": "104.131.160.184",
+   "target_asn": 14061,
+   "participants": 1086
+  },
+  {
+   "msm_id": 29594668,
+   "af": 6,
+   "target": "us-nyc-as14061.anchors.atlas.ripe.net",
+   "target_ip": "2604:a880:800:10::a0:b001",
+   "target_asn": 14061,
+   "participants": 1012
+  },
+  {
+   "msm_id": 25175832,
+   "af": 4,
+   "target": "us-nyc-as199610.anchors.atlas.ripe.net",
+   "target_ip": "109.230.208.226",
+   "target_asn": 199610,
+   "participants": 1085
+  },
+  {
+   "msm_id": 25175835,
+   "af": 6,
+   "target": "us-nyc-as199610.anchors.atlas.ripe.net",
+   "target_ip": "2a03:4d41:400:1::2",
+   "target_asn": 199610,
+   "participants": 1012
+  },
+  {
+   "msm_id": 86490310,
+   "af": 4,
+   "target": "us-nyc-as3842.anchors.atlas.ripe.net",
+   "target_ip": "168.235.89.42",
+   "target_asn": 3842,
+   "participants": 1086
+  },
+  {
+   "msm_id": 86490314,
+   "af": 6,
+   "target": "us-nyc-as3842.anchors.atlas.ripe.net",
+   "target_ip": "2604:180:f3::30",
+   "target_asn": 3842,
+   "participants": 1010
+  },
+  {
+   "msm_id": 23870641,
+   "af": 4,
+   "target": "us-nyc-as397143.anchors.atlas.ripe.net",
+   "target_ip": "23.157.160.140",
+   "target_asn": 397143,
+   "participants": 1085
+  },
+  {
+   "msm_id": 23870645,
+   "af": 6,
+   "target": "us-nyc-as397143.anchors.atlas.ripe.net",
+   "target_ip": "2602:fe2e:1:12:ba:48ff:fe91:ec77",
+   "target_asn": 397143,
+   "participants": 1013
+  },
+  {
+   "msm_id": 92921400,
+   "af": 4,
+   "target": "us-pae-as13925.anchors.atlas.ripe.net",
+   "target_ip": "23.131.161.178",
+   "target_asn": 13925,
+   "participants": 1086
+  },
+  {
+   "msm_id": 92921403,
+   "af": 6,
+   "target": "us-pae-as13925.anchors.atlas.ripe.net",
+   "target_ip": "2620:138:5001:1003::178",
+   "target_asn": 13925,
+   "participants": 1010
+  },
+  {
+   "msm_id": 58393724,
+   "af": 4,
+   "target": "us-pao-as1280.anchors.atlas.ripe.net",
+   "target_ip": "192.158.252.10",
+   "target_asn": 1280,
+   "participants": 1086
+  },
+  {
+   "msm_id": 58393730,
+   "af": 6,
+   "target": "us-pao-as1280.anchors.atlas.ripe.net",
+   "target_ip": "2001:4f8:ffff::10",
+   "target_asn": 1280,
+   "participants": 1011
+  },
+  {
+   "msm_id": 20404901,
+   "af": 4,
+   "target": "us-pao-as32.anchors.atlas.ripe.net",
+   "target_ip": "171.67.70.16",
+   "target_asn": 32,
+   "participants": 1085
+  },
+  {
+   "msm_id": 20404904,
+   "af": 6,
+   "target": "us-pao-as32.anchors.atlas.ripe.net",
+   "target_ip": "2607:f6d0:ec50:100::16",
+   "target_asn": 32,
+   "participants": 1012
+  },
+  {
+   "msm_id": 237464294,
+   "af": 4,
+   "target": "us-phx-as47583.anchors.atlas.ripe.net",
+   "target_ip": "185.28.22.90",
+   "target_asn": 47583,
+   "participants": 1045
+  },
+  {
+   "msm_id": 237464658,
+   "af": 6,
+   "target": "us-phx-as47583.anchors.atlas.ripe.net",
+   "target_ip": "2a02:4780:10:7333::1",
+   "target_asn": 47583,
+   "participants": 974
+  },
+  {
+   "msm_id": 47254399,
+   "af": 4,
+   "target": "us-phx-as53698.anchors.atlas.ripe.net",
+   "target_ip": "192.33.139.235",
+   "target_asn": 53698,
+   "participants": 1086
+  },
+  {
+   "msm_id": 47254408,
+   "af": 6,
+   "target": "us-phx-as53698.anchors.atlas.ripe.net",
+   "target_ip": "2604:6040:20:8::235",
+   "target_asn": 53698,
+   "participants": 1011
+  },
+  {
+   "msm_id": 18023609,
+   "af": 4,
+   "target": "us-pil-as20473.anchors.atlas.ripe.net",
+   "target_ip": "207.246.88.250",
+   "target_asn": 20473,
+   "participants": 1085
+  },
+  {
+   "msm_id": 18023612,
+   "af": 6,
+   "target": "us-pil-as20473.anchors.atlas.ripe.net",
+   "target_ip": "2001:19f0:5:eb7:5400:1ff:fec6:ca71",
+   "target_asn": 20473,
+   "participants": 1012
+  },
+  {
+   "msm_id": 51306900,
+   "af": 4,
+   "target": "us-pil-as59678.anchors.atlas.ripe.net",
+   "target_ip": "23.148.232.6",
+   "target_asn": 59678,
+   "participants": 1086
+  },
+  {
+   "msm_id": 51306905,
+   "af": 6,
+   "target": "us-pil-as59678.anchors.atlas.ripe.net",
+   "target_ip": "2602:fa9b:100:1::6",
+   "target_asn": 59678,
+   "participants": 1011
+  },
+  {
+   "msm_id": 86236402,
+   "af": 4,
+   "target": "us-pit-as42198.anchors.atlas.ripe.net",
+   "target_ip": "193.30.34.57",
+   "target_asn": 42198,
+   "participants": 1086
+  },
+  {
+   "msm_id": 86236410,
+   "af": 6,
+   "target": "us-pit-as42198.anchors.atlas.ripe.net",
+   "target_ip": "2a0c:8541:200:1201::1201",
+   "target_asn": 42198,
+   "participants": 1010
+  },
+  {
+   "msm_id": 25169120,
+   "af": 4,
+   "target": "us-plz-as19750.anchors.atlas.ripe.net",
+   "target_ip": "74.119.118.17",
+   "target_asn": 19750,
+   "participants": 1086
+  },
+  {
+   "msm_id": 25169123,
+   "af": 6,
+   "target": "us-plz-as19750.anchors.atlas.ripe.net",
+   "target_ip": "2620:100:a005:100::2",
+   "target_asn": 19750,
+   "participants": 1013
+  },
+  {
+   "msm_id": 136121879,
+   "af": 4,
+   "target": "us-pzu-as397376.anchors.atlas.ripe.net",
+   "target_ip": "23.176.224.18",
+   "target_asn": 397376,
+   "participants": 1085
+  },
+  {
+   "msm_id": 136121883,
+   "af": 6,
+   "target": "us-pzu-as397376.anchors.atlas.ripe.net",
+   "target_ip": "2602:fdff::18",
+   "target_asn": 397376,
+   "participants": 1010
+  },
+  {
+   "msm_id": 96496701,
+   "af": 4,
+   "target": "us-qas-as14907.anchors.atlas.ripe.net",
+   "target_ip": "208.80.155.69",
+   "target_asn": 14907,
+   "participants": 1086
+  },
+  {
+   "msm_id": 96496704,
+   "af": 6,
+   "target": "us-qas-as14907.anchors.atlas.ripe.net",
+   "target_ip": "2620:0:861:202:208:80:155:69",
+   "target_asn": 14907,
+   "participants": 1010
+  },
+  {
+   "msm_id": 70278733,
+   "af": 4,
+   "target": "us-qas-as19750.anchors.atlas.ripe.net",
+   "target_ip": "74.119.117.157",
+   "target_asn": 19750,
+   "participants": 1086
+  },
+  {
+   "msm_id": 70278740,
+   "af": 6,
+   "target": "us-qas-as19750.anchors.atlas.ripe.net",
+   "target_ip": "2620:100:a00b:102::2",
+   "target_asn": 19750,
+   "participants": 1011
+  },
+  {
+   "msm_id": 145268580,
+   "af": 4,
+   "target": "us-qas-as23352.anchors.atlas.ripe.net",
+   "target_ip": "50.31.221.156",
+   "target_asn": 23352,
+   "participants": 1085
+  },
+  {
+   "msm_id": 145268583,
+   "af": 6,
+   "target": "us-qas-as23352.anchors.atlas.ripe.net",
+   "target_ip": "2001:1838:c000:b:8a8b::1",
+   "target_asn": 23352,
+   "participants": 1010
+  },
+  {
+   "msm_id": 17729329,
+   "af": 4,
+   "target": "us-qas-as32425.anchors.atlas.ripe.net",
+   "target_ip": "208.73.138.12",
+   "target_asn": 32425,
+   "participants": 1085
+  },
+  {
+   "msm_id": 17729332,
+   "af": 6,
+   "target": "us-qas-as32425.anchors.atlas.ripe.net",
+   "target_ip": "2620:a8:c000:19::12",
+   "target_asn": 32425,
+   "participants": 1012
+  },
+  {
+   "msm_id": 92906202,
+   "af": 4,
+   "target": "us-qas-as49544.anchors.atlas.ripe.net",
+   "target_ip": "104.153.86.175",
+   "target_asn": 49544,
+   "participants": 1086
+  },
+  {
+   "msm_id": 92906207,
+   "af": 6,
+   "target": "us-qas-as49544.anchors.atlas.ripe.net",
+   "target_ip": "2a04:c602:716:10::",
+   "target_asn": 49544,
+   "participants": 1010
+  },
+  {
+   "msm_id": 20403104,
+   "af": 4,
+   "target": "us-qas-as55002.anchors.atlas.ripe.net",
+   "target_ip": "107.162.216.5",
+   "target_asn": 55002,
+   "participants": 1085
+  },
+  {
+   "msm_id": 20403108,
+   "af": 6,
+   "target": "us-qas-as55002.anchors.atlas.ripe.net",
+   "target_ip": "2604:e180:de01::5",
+   "target_asn": 55002,
+   "participants": 1012
+  },
+  {
+   "msm_id": 47243975,
+   "af": 4,
+   "target": "us-rcd-as53698-client.anchors.atlas.ripe.net",
+   "target_ip": "23.152.192.245",
+   "target_asn": 53698,
+   "participants": 1086
+  },
+  {
+   "msm_id": 47243981,
+   "af": 6,
+   "target": "us-rcd-as53698-client.anchors.atlas.ripe.net",
+   "target_ip": "2604:6040:25:4::245",
+   "target_asn": 53698,
+   "participants": 1011
+  },
+  {
+   "msm_id": 34669454,
+   "af": 4,
+   "target": "us-rdd-as23483.anchors.atlas.ripe.net",
+   "target_ip": "66.244.16.33",
+   "target_asn": 23483,
+   "participants": 1086
+  },
+  {
+   "msm_id": 34669457,
+   "af": 6,
+   "target": "us-rdd-as23483.anchors.atlas.ripe.net",
+   "target_ip": "2602:fd01:40:80:250:56ff:fe93:90dc",
+   "target_asn": 23483,
+   "participants": 1011
+  },
+  {
+   "msm_id": 76843536,
+   "af": 4,
+   "target": "us-rno-as14627.anchors.atlas.ripe.net",
+   "target_ip": "38.142.247.156",
+   "target_asn": 14627,
+   "participants": 1086
+  },
+  {
+   "msm_id": 76843545,
+   "af": 6,
+   "target": "us-rno-as14627.anchors.atlas.ripe.net",
+   "target_ip": "2001:550:2:1f::ca:a",
+   "target_asn": 14627,
+   "participants": 1011
+  },
+  {
+   "msm_id": 78954425,
+   "af": 4,
+   "target": "us-rtt-as396279.anchors.atlas.ripe.net",
+   "target_ip": "23.173.128.6",
+   "target_asn": 396279,
+   "participants": 1086
+  },
+  {
+   "msm_id": 78954428,
+   "af": 6,
+   "target": "us-rtt-as396279.anchors.atlas.ripe.net",
+   "target_ip": "2620:12f:100f::6",
+   "target_asn": 396279,
+   "participants": 1011
+  },
+  {
+   "msm_id": 24740329,
+   "af": 4,
+   "target": "us-rtv-as3491.anchors.atlas.ripe.net",
+   "target_ip": "63.218.125.154",
+   "target_asn": 3491,
+   "participants": 1085
+  },
+  {
+   "msm_id": 24740333,
+   "af": 6,
+   "target": "us-rtv-as3491.anchors.atlas.ripe.net",
+   "target_ip": "2400:8800:5f07:3::2",
+   "target_asn": 3491,
+   "participants": 1012
+  },
+  {
+   "msm_id": 29084202,
+   "af": 4,
+   "target": "us-rtv-as57695.anchors.atlas.ripe.net",
+   "target_ip": "170.39.224.221",
+   "target_asn": 57695,
+   "participants": 1086
+  },
+  {
+   "msm_id": 29084205,
+   "af": 6,
+   "target": "us-rtv-as57695.anchors.atlas.ripe.net",
+   "target_ip": "2a0e:6902:2002:1a0:5054:ff:fe5c:12b3",
+   "target_asn": 57695,
+   "participants": 1013
+  },
+  {
+   "msm_id": 47235868,
+   "af": 4,
+   "target": "us-sac-as53698.anchors.atlas.ripe.net",
+   "target_ip": "23.174.128.243",
+   "target_asn": 53698,
+   "participants": 1086
+  },
+  {
+   "msm_id": 47235871,
+   "af": 6,
+   "target": "us-sac-as53698.anchors.atlas.ripe.net",
+   "target_ip": "2604:6040:50:8::243",
+   "target_asn": 53698,
+   "participants": 1011
+  },
+  {
+   "msm_id": 176959259,
+   "af": 4,
+   "target": "us-san-as21623.anchors.atlas.ripe.net",
+   "target_ip": "66.181.25.11",
+   "target_asn": 21623,
+   "participants": 1085
+  },
+  {
+   "msm_id": 176959303,
+   "af": 6,
+   "target": "us-san-as21623.anchors.atlas.ripe.net",
+   "target_ip": "2604:3200:0:1::b",
+   "target_asn": 21623,
+   "participants": 1010
+  },
+  {
+   "msm_id": 157622079,
+   "af": 4,
+   "target": "us-sea-as11878.anchors.atlas.ripe.net",
+   "target_ip": "198.54.131.8",
+   "target_asn": 11878,
+   "participants": 1085
+  },
+  {
+   "msm_id": 157622082,
+   "af": 6,
+   "target": "us-sea-as11878.anchors.atlas.ripe.net",
+   "target_ip": "2607:9000:500:1::8",
+   "target_asn": 11878,
+   "participants": 1010
+  },
+  {
+   "msm_id": 17926188,
+   "af": 4,
+   "target": "us-sea-as20473.anchors.atlas.ripe.net",
+   "target_ip": "45.77.211.82",
+   "target_asn": 20473,
+   "participants": 1085
+  },
+  {
+   "msm_id": 17926191,
+   "af": 6,
+   "target": "us-sea-as20473.anchors.atlas.ripe.net",
+   "target_ip": "2001:19f0:8001:946:5400:1ff:fec7:2166",
+   "target_asn": 20473,
+   "participants": 1012
+  },
+  {
+   "msm_id": 86472560,
+   "af": 4,
+   "target": "us-sea-as3842.anchors.atlas.ripe.net",
+   "target_ip": "107.161.24.205",
+   "target_asn": 3842,
+   "participants": 1086
+  },
+  {
+   "msm_id": 86472563,
+   "af": 6,
+   "target": "us-sea-as3842.anchors.atlas.ripe.net",
+   "target_ip": "2604:180:f2::97",
+   "target_asn": 3842,
+   "participants": 1010
+  },
+  {
+   "msm_id": 33009404,
+   "af": 4,
+   "target": "us-sea-as395823.anchors.atlas.ripe.net",
+   "target_ip": "205.201.63.22",
+   "target_asn": 395823,
+   "participants": 1086
+  },
+  {
+   "msm_id": 33009407,
+   "af": 6,
+   "target": "us-sea-as395823.anchors.atlas.ripe.net",
+   "target_ip": "2602:fce8:1:2693::a71a:5",
+   "target_asn": 395823,
+   "participants": 1011
+  },
+  {
+   "msm_id": 25368746,
+   "af": 4,
+   "target": "us-sea-as46997.anchors.atlas.ripe.net",
+   "target_ip": "141.193.21.100",
+   "target_asn": 46997,
+   "participants": 1085
+  },
+  {
+   "msm_id": 25368751,
+   "af": 6,
+   "target": "us-sea-as46997.anchors.atlas.ripe.net",
+   "target_ip": "2602:feda:4::100",
+   "target_asn": 46997,
+   "participants": 1012
+  },
+  {
+   "msm_id": 30737585,
+   "af": 4,
+   "target": "us-sea-as57695.anchors.atlas.ripe.net",
+   "target_ip": "170.39.227.194",
+   "target_asn": 57695,
+   "participants": 1086
+  },
+  {
+   "msm_id": 30737590,
+   "af": 6,
+   "target": "us-sea-as57695.anchors.atlas.ripe.net",
+   "target_ip": "2a0e:6901:201:c:5054:ff:fe27:1a53",
+   "target_asn": 57695,
+   "participants": 1012
+  },
+  {
+   "msm_id": 53918406,
+   "af": 4,
+   "target": "us-sea-as7752.anchors.atlas.ripe.net",
+   "target_ip": "209.189.223.8",
+   "target_asn": 7752,
+   "participants": 1086
+  },
+  {
+   "msm_id": 53918452,
+   "af": 6,
+   "target": "us-sea-as7752.anchors.atlas.ripe.net",
+   "target_ip": "2604:5000:0:1::8",
+   "target_asn": 7752,
+   "participants": 1011
+  },
+  {
+   "msm_id": 41573371,
+   "af": 4,
+   "target": "us-sfj-as267.anchors.atlas.ripe.net",
+   "target_ip": "23.138.112.22",
+   "target_asn": 267,
+   "participants": 1086
+  },
+  {
+   "msm_id": 41573374,
+   "af": 6,
+   "target": "us-sfj-as267.anchors.atlas.ripe.net",
+   "target_ip": "2602:fe55:20:0:23:138:112:22",
+   "target_asn": 267,
+   "participants": 1011
+  },
+  {
+   "msm_id": 15750884,
+   "af": 4,
+   "target": "us-sfj-as36444.anchors.atlas.ripe.net",
+   "target_ip": "208.86.250.253",
+   "target_asn": 36444,
+   "participants": 1085
+  },
+  {
+   "msm_id": 15750887,
+   "af": 6,
+   "target": "us-sfj-as36444.anchors.atlas.ripe.net",
+   "target_ip": "2607:f7c0:0:400:c0f0:bfe6:0:2",
+   "target_asn": 36444,
+   "participants": 1012
+  },
+  {
+   "msm_id": 31293266,
+   "af": 4,
+   "target": "us-sis-as19528.anchors.atlas.ripe.net",
+   "target_ip": "68.64.60.178",
+   "target_asn": 19528,
+   "participants": 1086
+  },
+  {
+   "msm_id": 31293272,
+   "af": 6,
+   "target": "us-sis-as19528.anchors.atlas.ripe.net",
+   "target_ip": "2605:15c0:500::4",
+   "target_asn": 19528,
+   "participants": 1012
+  },
+  {
+   "msm_id": 157624710,
+   "af": 4,
+   "target": "us-sjc-as11878.anchors.atlas.ripe.net",
+   "target_ip": "198.54.134.8",
+   "target_asn": 11878,
+   "participants": 1085
+  },
+  {
+   "msm_id": 157624716,
+   "af": 6,
+   "target": "us-sjc-as11878.anchors.atlas.ripe.net",
+   "target_ip": "2607:9000:800:1::8",
+   "target_asn": 11878,
+   "participants": 1010
+  },
+  {
+   "msm_id": 29762712,
+   "af": 4,
+   "target": "us-sjc-as12008.anchors.atlas.ripe.net",
+   "target_ip": "156.154.36.254",
+   "target_asn": 12008,
+   "participants": 1086
+  },
+  {
+   "msm_id": 29762715,
+   "af": 6,
+   "target": "us-sjc-as12008.anchors.atlas.ripe.net",
+   "target_ip": "2610:a1:300c:252::254",
+   "target_asn": 12008,
+   "participants": 1012
+  },
+  {
+   "msm_id": 29612679,
+   "af": 4,
+   "target": "us-sjc-as14061.anchors.atlas.ripe.net",
+   "target_ip": "128.199.5.28",
+   "target_asn": 14061,
+   "participants": 1086
+  },
+  {
+   "msm_id": 29612692,
+   "af": 6,
+   "target": "us-sjc-as14061.anchors.atlas.ripe.net",
+   "target_ip": "2604:a880:4:1d0::72:f000",
+   "target_asn": 14061,
+   "participants": 1012
+  },
+  {
+   "msm_id": 22594547,
+   "af": 4,
+   "target": "us-sjc-as20473.anchors.atlas.ripe.net",
+   "target_ip": "149.28.210.233",
+   "target_asn": 20473,
+   "participants": 1085
+  },
+  {
+   "msm_id": 22594551,
+   "af": 6,
+   "target": "us-sjc-as20473.anchors.atlas.ripe.net",
+   "target_ip": "2001:19f0:ac01:17c6:5400:1ff:fec9:b557",
+   "target_asn": 20473,
+   "participants": 1012
+  },
+  {
+   "msm_id": 188205757,
+   "af": 4,
+   "target": "us-sjc-as2497.anchors.atlas.ripe.net",
+   "target_ip": "216.98.97.85",
+   "target_asn": 2497,
+   "participants": 1085
+  },
+  {
+   "msm_id": 188205763,
+   "af": 6,
+   "target": "us-sjc-as2497.anchors.atlas.ripe.net",
+   "target_ip": "2001:48b0:bb43:800a::1:85",
+   "target_asn": 2497,
+   "participants": 1010
+  },
+  {
+   "msm_id": 17174666,
+   "af": 4,
+   "target": "us-sjc-as55002.anchors.atlas.ripe.net",
+   "target_ip": "107.162.217.5",
+   "target_asn": 55002,
+   "participants": 1085
+  },
+  {
+   "msm_id": 17174669,
+   "af": 6,
+   "target": "us-sjc-as55002.anchors.atlas.ripe.net",
+   "target_ip": "2604:e180:de02::5",
+   "target_asn": 55002,
+   "participants": 1012
+  },
+  {
+   "msm_id": 108716239,
+   "af": 4,
+   "target": "us-slc-as397032.anchors.atlas.ripe.net",
+   "target_ip": "136.0.251.253",
+   "target_asn": 397032,
+   "participants": 1086
+  },
+  {
+   "msm_id": 108716259,
+   "af": 6,
+   "target": "us-slc-as397032.anchors.atlas.ripe.net",
+   "target_ip": "2602:fa87:5:419::a",
+   "target_asn": 397032,
+   "participants": 1010
+  },
+  {
+   "msm_id": 174578250,
+   "af": 4,
+   "target": "us-tcl-as19684.anchors.atlas.ripe.net",
+   "target_ip": "162.254.225.155",
+   "target_asn": 19684,
+   "participants": 1085
+  },
+  {
+   "msm_id": 174578455,
+   "af": 6,
+   "target": "us-tcl-as19684.anchors.atlas.ripe.net",
+   "target_ip": "2607:9540:0:8::9",
+   "target_asn": 19684,
+   "participants": 1010
+  },
+  {
+   "msm_id": 51472979,
+   "af": 4,
+   "target": "us-tpa-as12110.anchors.atlas.ripe.net",
+   "target_ip": "199.47.174.227",
+   "target_asn": 12110,
+   "participants": 1086
+  },
+  {
+   "msm_id": 51472982,
+   "af": 6,
+   "target": "us-tpa-as12110.anchors.atlas.ripe.net",
+   "target_ip": "2605:900::a435:8cff:fed6:31c2",
+   "target_asn": 12110,
+   "participants": 1011
+  },
+  {
+   "msm_id": 18054035,
+   "af": 4,
+   "target": "us-txt-as20473.anchors.atlas.ripe.net",
+   "target_ip": "207.148.2.169",
+   "target_asn": 20473,
+   "participants": 1086
+  },
+  {
+   "msm_id": 18054039,
+   "af": 6,
+   "target": "us-txt-as20473.anchors.atlas.ripe.net",
+   "target_ip": "2001:19f0:6401:1e7d:5400:1ff:fec7:243f",
+   "target_asn": 20473,
+   "participants": 1013
+  },
+  {
+   "msm_id": 23161538,
+   "af": 4,
+   "target": "us-uyk-as199524.anchors.atlas.ripe.net",
+   "target_ip": "92.38.169.178",
+   "target_asn": 199524,
+   "participants": 1085
+  },
+  {
+   "msm_id": 23161541,
+   "af": 6,
+   "target": "us-uyk-as199524.anchors.atlas.ripe.net",
+   "target_ip": "2a03:90c0:176::1a",
+   "target_asn": 199524,
+   "participants": 1012
+  },
+  {
+   "msm_id": 88970230,
+   "af": 4,
+   "target": "us-uyk-as57695.anchors.atlas.ripe.net",
+   "target_ip": "170.39.226.151",
+   "target_asn": 57695,
+   "participants": 1086
+  },
+  {
+   "msm_id": 88970235,
+   "af": 6,
+   "target": "us-uyk-as57695.anchors.atlas.ripe.net",
+   "target_ip": "2a0e:6902:4002:32:5054:ff:fe22:d150",
+   "target_asn": 57695,
+   "participants": 1010
+  },
+  {
+   "msm_id": 40860664,
+   "af": 4,
+   "target": "us-uyu-as397031.anchors.atlas.ripe.net",
+   "target_ip": "144.172.124.251",
+   "target_asn": 397031,
+   "participants": 1086
+  },
+  {
+   "msm_id": 40860668,
+   "af": 6,
+   "target": "us-uyu-as397031.anchors.atlas.ripe.net",
+   "target_ip": "2602:fda1:59:1::5",
+   "target_asn": 397031,
+   "participants": 1011
+  },
+  {
+   "msm_id": 143097570,
+   "af": 4,
+   "target": "us-uyu-as399727.anchors.atlas.ripe.net",
+   "target_ip": "172.98.49.134",
+   "target_asn": 399727,
+   "participants": 983
+  },
+  {
+   "msm_id": 143097580,
+   "af": 6,
+   "target": "us-uyu-as399727.anchors.atlas.ripe.net",
+   "target_ip": "2620:98:e004:135::",
+   "target_asn": 399727,
+   "participants": 918
+  },
+  {
+   "msm_id": 155587384,
+   "af": 4,
+   "target": "us-uyu-as401612.anchors.atlas.ripe.net",
+   "target_ip": "205.189.203.27",
+   "target_asn": 401612,
+   "participants": 1085
+  },
+  {
+   "msm_id": 155587552,
+   "af": 6,
+   "target": "us-uyu-as401612.anchors.atlas.ripe.net",
+   "target_ip": "2602:fb87:0:20::2",
+   "target_asn": 401612,
+   "participants": 1010
+  },
+  {
+   "msm_id": 79789682,
+   "af": 4,
+   "target": "us-wjq-as396163.anchors.atlas.ripe.net",
+   "target_ip": "104.234.21.4",
+   "target_asn": 396163,
+   "participants": 988
+  },
+  {
+   "msm_id": 87470914,
+   "af": 4,
+   "target": "us-wqv-as20001-client.anchors.atlas.ripe.net",
+   "target_ip": "76.53.61.200",
+   "target_asn": 20001,
+   "participants": 1086
+  },
+  {
+   "msm_id": 87470917,
+   "af": 6,
+   "target": "us-wqv-as20001-client.anchors.atlas.ripe.net",
+   "target_ip": "2600:5c00:359b:404d::3",
+   "target_asn": 20001,
+   "participants": 1010
+  },
+  {
+   "msm_id": 25439351,
+   "af": 4,
+   "target": "us-wvj-as16276.anchors.atlas.ripe.net",
+   "target_ip": "147.135.78.61",
+   "target_asn": 16276,
+   "participants": 1085
+  },
+  {
+   "msm_id": 25439354,
+   "af": 6,
+   "target": "us-wvj-as16276.anchors.atlas.ripe.net",
+   "target_ip": "2604:2dc0:101:100::c1",
+   "target_asn": 16276,
+   "participants": 1012
+  },
+  {
+   "msm_id": 22492823,
+   "af": 4,
+   "target": "us-xqm-as10886.anchors.atlas.ripe.net",
+   "target_ip": "206.196.178.150",
+   "target_asn": 10886,
+   "participants": 1085
+  },
+  {
+   "msm_id": 22492831,
+   "af": 6,
+   "target": "us-xqm-as10886.anchors.atlas.ripe.net",
+   "target_ip": "2001:468:c00:10::2",
+   "target_asn": 10886,
+   "participants": 1012
+  }
+ ],
+ "missing": [
+  {
+   "fqdn": "us-abs-as62467.anchors.atlas.ripe.net",
+   "af": 4
+  },
+  {
+   "fqdn": "us-abs-as62467.anchors.atlas.ripe.net",
+   "af": 6
+  },
+  {
+   "fqdn": "us-hup-as63056.anchors.atlas.ripe.net",
+   "af": 4
+  },
+  {
+   "fqdn": "us-hup-as63056.anchors.atlas.ripe.net",
+   "af": 6
+  },
+  {
+   "fqdn": "us-nyc-as40809.anchors.atlas.ripe.net",
+   "af": 4
+  },
+  {
+   "fqdn": "us-phx-as36236.anchors.atlas.ripe.net",
+   "af": 4
+  },
+  {
+   "fqdn": "us-phx-as36236.anchors.atlas.ripe.net",
+   "af": 6
+  },
+  {
+   "fqdn": "us-sea-as55002.anchors.atlas.ripe.net",
+   "af": 4
+  },
+  {
+   "fqdn": "us-sea-as55002.anchors.atlas.ripe.net",
+   "af": 6
+  }
+ ]
+}

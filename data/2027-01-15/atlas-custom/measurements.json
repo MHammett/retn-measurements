@@ -1,0 +1,386 @@
+[
+ {
+  "set": "a",
+  "label": "us-qas-as55002.anchors.atlas.ripe.net",
+  "af": 4,
+  "msm_ids": [
+   245910189
+  ]
+ },
+ {
+  "set": "a",
+  "label": "us-nyc-as40809.anchors.atlas.ripe.net",
+  "af": 4,
+  "msm_ids": [
+   245910190
+  ]
+ },
+ {
+  "set": "a",
+  "label": "us-sea-as55002.anchors.atlas.ripe.net",
+  "af": 4,
+  "msm_ids": [
+   245910192
+  ]
+ },
+ {
+  "set": "a",
+  "label": "s3.us-east-1.amazonaws.com",
+  "af": 4,
+  "msm_ids": [
+   245910194
+  ]
+ },
+ {
+  "set": "a",
+  "label": "www.google.com",
+  "af": 4,
+  "msm_ids": [
+   245910195
+  ]
+ },
+ {
+  "set": "a",
+  "label": "www.google.com",
+  "af": 6,
+  "msm_ids": [
+   245910204
+  ]
+ },
+ {
+  "set": "a",
+  "label": "www.facebook.com",
+  "af": 4,
+  "msm_ids": [
+   245910206
+  ]
+ },
+ {
+  "set": "a",
+  "label": "www.facebook.com",
+  "af": 6,
+  "msm_ids": [
+   245910207
+  ]
+ },
+ {
+  "set": "a",
+  "label": "www.netflix.com",
+  "af": 4,
+  "msm_ids": [
+   245910209
+  ]
+ },
+ {
+  "set": "a",
+  "label": "www.netflix.com",
+  "af": 6,
+  "msm_ids": [
+   245910214
+  ]
+ },
+ {
+  "set": "a",
+  "label": "www.microsoft.com",
+  "af": 4,
+  "msm_ids": [
+   245910215
+  ]
+ },
+ {
+  "set": "a",
+  "label": "www.microsoft.com",
+  "af": 6,
+  "msm_ids": [
+   245910218
+  ]
+ },
+ {
+  "set": "b",
+  "label": "AS43139",
+  "af": 4,
+  "msm_ids": [
+   245910220
+  ]
+ },
+ {
+  "set": "b",
+  "label": "AS43139",
+  "af": 6,
+  "msm_ids": [
+   245910223
+  ]
+ },
+ {
+  "set": "b",
+  "label": "AS13053",
+  "af": 4,
+  "msm_ids": [
+   245910229
+  ]
+ },
+ {
+  "set": "b",
+  "label": "AS12700",
+  "af": 4,
+  "msm_ids": [
+   245910230
+  ]
+ },
+ {
+  "set": "b",
+  "label": "AS203447",
+  "af": 4,
+  "msm_ids": [
+   245910232
+  ]
+ },
+ {
+  "set": "b",
+  "label": "AS203447",
+  "af": 6,
+  "msm_ids": [
+   245910234
+  ]
+ },
+ {
+  "set": "b",
+  "label": "AS50494",
+  "af": 4,
+  "msm_ids": [
+   245910235
+  ]
+ },
+ {
+  "set": "b",
+  "label": "AS39361",
+  "af": 4,
+  "msm_ids": [
+   245910236
+  ]
+ },
+ {
+  "set": "b",
+  "label": "AS41317",
+  "af": 4,
+  "msm_ids": [
+   245910243
+  ]
+ },
+ {
+  "set": "b",
+  "label": "AS208941",
+  "af": 4,
+  "msm_ids": [
+   245910251
+  ]
+ },
+ {
+  "set": "b",
+  "label": "AS209221",
+  "af": 4,
+  "msm_ids": [
+   245910262
+  ]
+ },
+ {
+  "set": "b",
+  "label": "AS209221",
+  "af": 6,
+  "msm_ids": [
+   245910266
+  ]
+ },
+ {
+  "set": "b",
+  "label": "AS47743",
+  "af": 4,
+  "msm_ids": [
+   245910267
+  ]
+ },
+ {
+  "set": "b",
+  "label": "AS42510",
+  "af": 4,
+  "msm_ids": [
+   245910268
+  ]
+ },
+ {
+  "set": "b",
+  "label": "AS51528",
+  "af": 4,
+  "msm_ids": [
+   245910269
+  ]
+ },
+ {
+  "set": "b",
+  "label": "AS56834",
+  "af": 4,
+  "msm_ids": [
+   245910270
+  ]
+ },
+ {
+  "set": "b",
+  "label": "AS56834",
+  "af": 6,
+  "msm_ids": [
+   245910273
+  ]
+ },
+ {
+  "set": "b",
+  "label": "AS41009",
+  "af": 4,
+  "msm_ids": [
+   245910275
+  ]
+ },
+ {
+  "set": "b",
+  "label": "AS41009",
+  "af": 6,
+  "msm_ids": [
+   245910278
+  ]
+ },
+ {
+  "set": "b",
+  "label": "Kazakhtelecom AS9198",
+  "af": 4,
+  "msm_ids": [
+   245910280
+  ]
+ },
+ {
+  "set": "b",
+  "label": "Kazakhtelecom AS9198",
+  "af": 6,
+  "msm_ids": [
+   245910282
+  ]
+ },
+ {
+  "set": "b",
+  "label": "Uztelecom AS8193",
+  "af": 4,
+  "msm_ids": [
+   245910285
+  ]
+ },
+ {
+  "set": "b",
+  "label": "Uztelecom AS8193",
+  "af": 6,
+  "msm_ids": [
+   245910287
+  ]
+ },
+ {
+  "set": "b",
+  "label": "RETN Kazakhstan AS44877",
+  "af": 4,
+  "msm_ids": [
+   245910289
+  ]
+ },
+ {
+  "set": "c",
+  "label": "us-qas-as55002.anchors.atlas.ripe.net",
+  "af": 4,
+  "msm_ids": [
+   245910290
+  ]
+ },
+ {
+  "set": "c",
+  "label": "us-nyc-as40809.anchors.atlas.ripe.net",
+  "af": 4,
+  "msm_ids": [
+   245910291
+  ]
+ },
+ {
+  "set": "c",
+  "label": "us-sea-as55002.anchors.atlas.ripe.net",
+  "af": 4,
+  "msm_ids": [
+   245910297
+  ]
+ },
+ {
+  "set": "c",
+  "label": "s3.us-east-1.amazonaws.com",
+  "af": 4,
+  "msm_ids": [
+   245910298
+  ]
+ },
+ {
+  "set": "c",
+  "label": "www.google.com",
+  "af": 4,
+  "msm_ids": [
+   245910300
+  ]
+ },
+ {
+  "set": "c",
+  "label": "www.google.com",
+  "af": 6,
+  "msm_ids": [
+   245910301
+  ]
+ },
+ {
+  "set": "c",
+  "label": "www.facebook.com",
+  "af": 4,
+  "msm_ids": [
+   245910303
+  ]
+ },
+ {
+  "set": "c",
+  "label": "www.facebook.com",
+  "af": 6,
+  "msm_ids": [
+   245910306
+  ]
+ },
+ {
+  "set": "c",
+  "label": "www.netflix.com",
+  "af": 4,
+  "msm_ids": [
+   245910309
+  ]
+ },
+ {
+  "set": "c",
+  "label": "www.netflix.com",
+  "af": 6,
+  "msm_ids": [
+   245910311
+  ]
+ },
+ {
+  "set": "c",
+  "label": "www.microsoft.com",
+  "af": 4,
+  "msm_ids": [
+   245910315
+  ]
+ },
+ {
+  "set": "c",
+  "label": "www.microsoft.com",
+  "af": 6,
+  "msm_ids": [
+   245910320
+  ]
+ }
+]

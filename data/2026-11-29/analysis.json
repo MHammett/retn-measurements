@@ -1,0 +1,4071 @@
+{
+ "atlas-mesh/atlas-mesh/government-controlled": {
+  "all": {
+   "traces": 2270,
+   "completed": 2005,
+   "completion_pct": 88.32599118942731,
+   "cross_9002": 380,
+   "cross_9002_pct": 16.740088105726873,
+   "first_carrier": [
+    [
+     "Hurricane Electric",
+     793,
+     34.93392070484582
+    ],
+    [
+     "RETN",
+     359,
+     15.814977973568283
+    ],
+    [
+     "Cogent",
+     318,
+     14.008810572687224
+    ],
+    [
+     "Arelion",
+     188,
+     8.28193832599119
+    ],
+    [
+     "Zayo",
+     121,
+     5.330396475770925
+    ],
+    [
+     "none matched",
+     107,
+     4.713656387665198
+    ],
+    [
+     "GTT",
+     88,
+     3.8766519823788546
+    ],
+    [
+     "AS1820 WNET TELECOM USA Corp.",
+     59,
+     2.5991189427312777
+    ],
+    [
+     "NTT (AS2914)",
+     52,
+     2.290748898678414
+    ],
+    [
+     "AS6663 Euroweb Romania S.R.L.",
+     41,
+     1.8061674008810573
+    ],
+    [
+     "Cloudflare",
+     36,
+     1.5859030837004404
+    ],
+    [
+     "AS21320 GEANT Vereniging",
+     26,
+     1.145374449339207
+    ]
+   ],
+   "next_after_9002": [
+    [
+     "GTT",
+     150,
+     39.473684210526315
+    ],
+    [
+     "Hurricane Electric",
+     49,
+     12.894736842105264
+    ],
+    [
+     "Zayo",
+     36,
+     9.473684210526315
+    ],
+    [
+     "IX NYIIX New York",
+     34,
+     8.947368421052632
+    ],
+    [
+     "NTT (AS2914)",
+     24,
+     6.315789473684211
+    ],
+    [
+     "Lumen",
+     21,
+     5.526315789473684
+    ],
+    [
+     "Tata (AS6453)",
+     14,
+     3.6842105263157894
+    ],
+    [
+     "PCCW",
+     13,
+     3.4210526315789473
+    ],
+    [
+     "Cogent",
+     12,
+     3.1578947368421053
+    ],
+    [
+     "Arelion",
+     11,
+     2.8947368421052633
+    ],
+    [
+     "Liberty Global",
+     5,
+     1.3157894736842106
+    ],
+    [
+     "IX France-IX Paris",
+     2,
+     0.5263157894736842
+    ]
+   ],
+   "russian_any": 0,
+   "russian_any_pct": 0.0,
+   "russian_carriers": [],
+   "median_rtt_ms": 149.808,
+   "rtt_n": 2005
+  },
+  "probe_kind=anchor": {
+   "traces": 2270,
+   "completed": 2005,
+   "completion_pct": 88.32599118942731,
+   "cross_9002": 380,
+   "cross_9002_pct": 16.740088105726873,
+   "first_carrier": [
+    [
+     "Hurricane Electric",
+     793,
+     34.93392070484582
+    ],
+    [
+     "RETN",
+     359,
+     15.814977973568283
+    ],
+    [
+     "Cogent",
+     318,
+     14.008810572687224
+    ],
+    [
+     "Arelion",
+     188,
+     8.28193832599119
+    ],
+    [
+     "Zayo",
+     121,
+     5.330396475770925
+    ],
+    [
+     "none matched",
+     107,
+     4.713656387665198
+    ],
+    [
+     "GTT",
+     88,
+     3.8766519823788546
+    ],
+    [
+     "AS1820 WNET TELECOM USA Corp.",
+     59,
+     2.5991189427312777
+    ],
+    [
+     "NTT (AS2914)",
+     52,
+     2.290748898678414
+    ],
+    [
+     "AS6663 Euroweb Romania S.R.L.",
+     41,
+     1.8061674008810573
+    ],
+    [
+     "Cloudflare",
+     36,
+     1.5859030837004404
+    ],
+    [
+     "AS21320 GEANT Vereniging",
+     26,
+     1.145374449339207
+    ]
+   ],
+   "next_after_9002": [
+    [
+     "GTT",
+     150,
+     39.473684210526315
+    ],
+    [
+     "Hurricane Electric",
+     49,
+     12.894736842105264
+    ],
+    [
+     "Zayo",
+     36,
+     9.473684210526315
+    ],
+    [
+     "IX NYIIX New York",
+     34,
+     8.947368421052632
+    ],
+    [
+     "NTT (AS2914)",
+     24,
+     6.315789473684211
+    ],
+    [
+     "Lumen",
+     21,
+     5.526315789473684
+    ],
+    [
+     "Tata (AS6453)",
+     14,
+     3.6842105263157894
+    ],
+    [
+     "PCCW",
+     13,
+     3.4210526315789473
+    ],
+    [
+     "Cogent",
+     12,
+     3.1578947368421053
+    ],
+    [
+     "Arelion",
+     11,
+     2.8947368421052633
+    ],
+    [
+     "Liberty Global",
+     5,
+     1.3157894736842106
+    ],
+    [
+     "IX France-IX Paris",
+     2,
+     0.5263157894736842
+    ]
+   ],
+   "russian_any": 0,
+   "russian_any_pct": 0.0,
+   "russian_carriers": [],
+   "median_rtt_ms": 149.808,
+   "rtt_n": 2005
+  },
+  "af=4": {
+   "traces": 1332,
+   "completed": 1249,
+   "completion_pct": 93.76876876876877,
+   "cross_9002": 244,
+   "cross_9002_pct": 18.31831831831832,
+   "first_carrier": [
+    [
+     "Hurricane Electric",
+     343,
+     25.75075075075075
+    ],
+    [
+     "RETN",
+     223,
+     16.74174174174174
+    ],
+    [
+     "Cogent",
+     195,
+     14.63963963963964
+    ],
+    [
+     "Arelion",
+     188,
+     14.114114114114114
+    ],
+    [
+     "Zayo",
+     81,
+     6.081081081081081
+    ],
+    [
+     "GTT",
+     69,
+     5.18018018018018
+    ],
+    [
+     "none matched",
+     67,
+     5.03003003003003
+    ],
+    [
+     "Cloudflare",
+     36,
+     2.7027027027027026
+    ],
+    [
+     "AS21320 GEANT Vereniging",
+     26,
+     1.951951951951952
+    ],
+    [
+     "AS6663 Euroweb Romania S.R.L.",
+     26,
+     1.951951951951952
+    ],
+    [
+     "AS25462 RETN Limited",
+     22,
+     1.6516516516516517
+    ],
+    [
+     "Vodafone/CW",
+     18,
+     1.3513513513513513
+    ]
+   ],
+   "next_after_9002": [
+    [
+     "GTT",
+     107,
+     43.85245901639344
+    ],
+    [
+     "IX NYIIX New York",
+     27,
+     11.065573770491802
+    ],
+    [
+     "Zayo",
+     23,
+     9.426229508196721
+    ],
+    [
+     "NTT (AS2914)",
+     17,
+     6.967213114754099
+    ],
+    [
+     "Hurricane Electric",
+     13,
+     5.327868852459017
+    ],
+    [
+     "Tata (AS6453)",
+     12,
+     4.918032786885246
+    ],
+    [
+     "Lumen",
+     12,
+     4.918032786885246
+    ],
+    [
+     "Cogent",
+     12,
+     4.918032786885246
+    ],
+    [
+     "PCCW",
+     11,
+     4.508196721311475
+    ],
+    [
+     "Arelion",
+     3,
+     1.2295081967213115
+    ],
+    [
+     "Liberty Global",
+     3,
+     1.2295081967213115
+    ],
+    [
+     "AS140627 ONEQODE ASSETS PTY LTD",
+     1,
+     0.4098360655737705
+    ]
+   ],
+   "russian_any": 0,
+   "russian_any_pct": 0.0,
+   "russian_carriers": [],
+   "median_rtt_ms": 153.381,
+   "rtt_n": 1249
+  },
+  "af=6": {
+   "traces": 938,
+   "completed": 756,
+   "completion_pct": 80.59701492537313,
+   "cross_9002": 136,
+   "cross_9002_pct": 14.498933901918976,
+   "first_carrier": [
+    [
+     "Hurricane Electric",
+     450,
+     47.97441364605544
+    ],
+    [
+     "RETN",
+     136,
+     14.498933901918976
+    ],
+    [
+     "Cogent",
+     123,
+     13.113006396588487
+    ],
+    [
+     "AS1820 WNET TELECOM USA Corp.",
+     59,
+     6.28997867803838
+    ],
+    [
+     "none matched",
+     40,
+     4.264392324093817
+    ],
+    [
+     "Zayo",
+     40,
+     4.264392324093817
+    ],
+    [
+     "NTT (AS2914)",
+     37,
+     3.9445628997867805
+    ],
+    [
+     "GTT",
+     19,
+     2.025586353944563
+    ],
+    [
+     "AS6663 Euroweb Romania S.R.L.",
+     15,
+     1.5991471215351811
+    ],
+    [
+     "AS28917 Fiord Networks, UAB",
+     6,
+     0.6396588486140725
+    ],
+    [
+     "Lumen",
+     6,
+     0.6396588486140725
+    ],
+    [
+     "AS35280 F5 Networks SARL",
+     4,
+     0.42643923240938164
+    ]
+   ],
+   "next_after_9002": [
+    [
+     "GTT",
+     43,
+     31.61764705882353
+    ],
+    [
+     "Hurricane Electric",
+     36,
+     26.470588235294116
+    ],
+    [
+     "Zayo",
+     13,
+     9.558823529411764
+    ],
+    [
+     "Lumen",
+     9,
+     6.617647058823529
+    ],
+    [
+     "Arelion",
+     8,
+     5.882352941176471
+    ],
+    [
+     "NTT (AS2914)",
+     7,
+     5.147058823529412
+    ],
+    [
+     "IX NYIIX New York",
+     7,
+     5.147058823529412
+    ],
+    [
+     "Liberty Global",
+     2,
+     1.4705882352941178
+    ],
+    [
+     "PCCW",
+     2,
+     1.4705882352941178
+    ],
+    [
+     "IX France-IX Paris",
+     2,
+     1.4705882352941178
+    ],
+    [
+     "Tata (AS6453)",
+     2,
+     1.4705882352941178
+    ],
+    [
+     "AS63949 Akamai Technologies, Inc.",
+     1,
+     0.7352941176470589
+    ]
+   ],
+   "russian_any": 0,
+   "russian_any_pct": 0.0,
+   "russian_carriers": [],
+   "median_rtt_ms": 140.62099999999998,
+   "rtt_n": 756
+  }
+ },
+ "atlas-mesh/atlas-mesh/occupied territory": {
+  "all": {
+   "traces": 148,
+   "completed": 138,
+   "completion_pct": 93.24324324324324,
+   "cross_9002": 0,
+   "cross_9002_pct": 0.0,
+   "first_carrier": [
+    [
+     "AS44539 Redi LLC",
+     103,
+     69.5945945945946
+    ],
+    [
+     "Hurricane Electric",
+     33,
+     22.2972972972973
+    ],
+    [
+     "AS201776 Miranda-Media Ltd",
+     4,
+     2.7027027027027026
+    ],
+    [
+     "Cogent",
+     3,
+     2.027027027027027
+    ],
+    [
+     "none matched",
+     3,
+     2.027027027027027
+    ],
+    [
+     "AS39728 Likhno Dmitriy trading as Luganet",
+     2,
+     1.3513513513513513
+    ]
+   ],
+   "next_after_9002": [],
+   "russian_any": 109,
+   "russian_any_pct": 73.64864864864865,
+   "russian_carriers": [
+    [
+     "AS44539 Redi LLC",
+     103,
+     69.5945945945946
+    ],
+    [
+     "Rostelecom",
+     97,
+     65.54054054054055
+    ],
+    [
+     "AS51369 LLC \"TRC FIORD\"",
+     6,
+     4.054054054054054
+    ],
+    [
+     "AS201776 Miranda-Media Ltd",
+     4,
+     2.7027027027027026
+    ],
+    [
+     "RASCOM",
+     4,
+     2.7027027027027026
+    ],
+    [
+     "AS50509 Transroute Telecom LTD",
+     2,
+     1.3513513513513513
+    ],
+    [
+     "AS39728 Likhno Dmitriy trading as Luganet",
+     2,
+     1.3513513513513513
+    ],
+    [
+     "TTK",
+     1,
+     0.6756756756756757
+    ]
+   ],
+   "median_rtt_ms": 170.5255,
+   "rtt_n": 138
+  },
+  "probe_kind=anchor": {
+   "traces": 148,
+   "completed": 138,
+   "completion_pct": 93.24324324324324,
+   "cross_9002": 0,
+   "cross_9002_pct": 0.0,
+   "first_carrier": [
+    [
+     "AS44539 Redi LLC",
+     103,
+     69.5945945945946
+    ],
+    [
+     "Hurricane Electric",
+     33,
+     22.2972972972973
+    ],
+    [
+     "AS201776 Miranda-Media Ltd",
+     4,
+     2.7027027027027026
+    ],
+    [
+     "Cogent",
+     3,
+     2.027027027027027
+    ],
+    [
+     "none matched",
+     3,
+     2.027027027027027
+    ],
+    [
+     "AS39728 Likhno Dmitriy trading as Luganet",
+     2,
+     1.3513513513513513
+    ]
+   ],
+   "next_after_9002": [],
+   "russian_any": 109,
+   "russian_any_pct": 73.64864864864865,
+   "russian_carriers": [
+    [
+     "AS44539 Redi LLC",
+     103,
+     69.5945945945946
+    ],
+    [
+     "Rostelecom",
+     97,
+     65.54054054054055
+    ],
+    [
+     "AS51369 LLC \"TRC FIORD\"",
+     6,
+     4.054054054054054
+    ],
+    [
+     "AS201776 Miranda-Media Ltd",
+     4,
+     2.7027027027027026
+    ],
+    [
+     "RASCOM",
+     4,
+     2.7027027027027026
+    ],
+    [
+     "AS50509 Transroute Telecom LTD",
+     2,
+     1.3513513513513513
+    ],
+    [
+     "AS39728 Likhno Dmitriy trading as Luganet",
+     2,
+     1.3513513513513513
+    ],
+    [
+     "TTK",
+     1,
+     0.6756756756756757
+    ]
+   ],
+   "median_rtt_ms": 170.5255,
+   "rtt_n": 138
+  },
+  "af=4": {
+   "traces": 148,
+   "completed": 138,
+   "completion_pct": 93.24324324324324,
+   "cross_9002": 0,
+   "cross_9002_pct": 0.0,
+   "first_carrier": [
+    [
+     "AS44539 Redi LLC",
+     103,
+     69.5945945945946
+    ],
+    [
+     "Hurricane Electric",
+     33,
+     22.2972972972973
+    ],
+    [
+     "AS201776 Miranda-Media Ltd",
+     4,
+     2.7027027027027026
+    ],
+    [
+     "Cogent",
+     3,
+     2.027027027027027
+    ],
+    [
+     "none matched",
+     3,
+     2.027027027027027
+    ],
+    [
+     "AS39728 Likhno Dmitriy trading as Luganet",
+     2,
+     1.3513513513513513
+    ]
+   ],
+   "next_after_9002": [],
+   "russian_any": 109,
+   "russian_any_pct": 73.64864864864865,
+   "russian_carriers": [
+    [
+     "AS44539 Redi LLC",
+     103,
+     69.5945945945946
+    ],
+    [
+     "Rostelecom",
+     97,
+     65.54054054054055
+    ],
+    [
+     "AS51369 LLC \"TRC FIORD\"",
+     6,
+     4.054054054054054
+    ],
+    [
+     "AS201776 Miranda-Media Ltd",
+     4,
+     2.7027027027027026
+    ],
+    [
+     "RASCOM",
+     4,
+     2.7027027027027026
+    ],
+    [
+     "AS50509 Transroute Telecom LTD",
+     2,
+     1.3513513513513513
+    ],
+    [
+     "AS39728 Likhno Dmitriy trading as Luganet",
+     2,
+     1.3513513513513513
+    ],
+    [
+     "TTK",
+     1,
+     0.6756756756756757
+    ]
+   ],
+   "median_rtt_ms": 170.5255,
+   "rtt_n": 138
+  }
+ },
+ "globalping/ua-content": {
+  "all": {
+   "traces": 135,
+   "completed": 134,
+   "completion_pct": 99.25925925925925,
+   "cross_9002": 16,
+   "cross_9002_pct": 11.851851851851851,
+   "first_carrier": [
+    [
+     "Google",
+     19,
+     14.074074074074074
+    ],
+    [
+     "Meta",
+     19,
+     14.074074074074074
+    ],
+    [
+     "Netflix",
+     18,
+     13.333333333333334
+    ],
+    [
+     "Akamai",
+     17,
+     12.592592592592593
+    ],
+    [
+     "Cogent",
+     12,
+     8.88888888888889
+    ],
+    [
+     "RETN",
+     11,
+     8.148148148148149
+    ],
+    [
+     "AS199524 G-Core Labs S.A.",
+     10,
+     7.407407407407407
+    ],
+    [
+     "Hurricane Electric",
+     7,
+     5.185185185185185
+    ],
+    [
+     "Arelion",
+     6,
+     4.444444444444445
+    ],
+    [
+     "AS202051 NETGRID HOST LTD",
+     5,
+     3.7037037037037037
+    ],
+    [
+     "Sparkle",
+     3,
+     2.2222222222222223
+    ],
+    [
+     "AS25462 RETN Limited",
+     3,
+     2.2222222222222223
+    ]
+   ],
+   "next_after_9002": [
+    [
+     "Amazon",
+     7,
+     43.75
+    ],
+    [
+     "Netflix",
+     3,
+     18.75
+    ],
+    [
+     "Akamai",
+     2,
+     12.5
+    ],
+    [
+     "no mapped hop after AS9002",
+     1,
+     6.25
+    ],
+    [
+     "Google",
+     1,
+     6.25
+    ],
+    [
+     "GTT",
+     1,
+     6.25
+    ],
+    [
+     "Meta",
+     1,
+     6.25
+    ]
+   ],
+   "russian_any": 0,
+   "russian_any_pct": 0.0,
+   "russian_carriers": [],
+   "median_rtt_ms": 27.902,
+   "rtt_n": 134
+  },
+  "probe_kind=datacenter": {
+   "traces": 95,
+   "completed": 94,
+   "completion_pct": 98.94736842105263,
+   "cross_9002": 12,
+   "cross_9002_pct": 12.631578947368421,
+   "first_carrier": [
+    [
+     "Google",
+     12,
+     12.631578947368421
+    ],
+    [
+     "Meta",
+     12,
+     12.631578947368421
+    ],
+    [
+     "Netflix",
+     12,
+     12.631578947368421
+    ],
+    [
+     "Cogent",
+     11,
+     11.578947368421053
+    ],
+    [
+     "AS199524 G-Core Labs S.A.",
+     10,
+     10.526315789473685
+    ],
+    [
+     "Akamai",
+     10,
+     10.526315789473685
+    ],
+    [
+     "RETN",
+     7,
+     7.368421052631579
+    ],
+    [
+     "Hurricane Electric",
+     6,
+     6.315789473684211
+    ],
+    [
+     "AS202051 NETGRID HOST LTD",
+     5,
+     5.2631578947368425
+    ],
+    [
+     "Arelion",
+     4,
+     4.2105263157894735
+    ],
+    [
+     "AS25462 RETN Limited",
+     3,
+     3.1578947368421053
+    ],
+    [
+     "Sparkle",
+     1,
+     1.0526315789473684
+    ]
+   ],
+   "next_after_9002": [
+    [
+     "Amazon",
+     4,
+     33.333333333333336
+    ],
+    [
+     "Netflix",
+     2,
+     16.666666666666668
+    ],
+    [
+     "Akamai",
+     2,
+     16.666666666666668
+    ],
+    [
+     "no mapped hop after AS9002",
+     1,
+     8.333333333333334
+    ],
+    [
+     "Google",
+     1,
+     8.333333333333334
+    ],
+    [
+     "GTT",
+     1,
+     8.333333333333334
+    ],
+    [
+     "Meta",
+     1,
+     8.333333333333334
+    ]
+   ],
+   "russian_any": 0,
+   "russian_any_pct": 0.0,
+   "russian_carriers": [],
+   "median_rtt_ms": 27.396,
+   "rtt_n": 94
+  },
+  "probe_kind=eyeball": {
+   "traces": 40,
+   "completed": 40,
+   "completion_pct": 100.0,
+   "cross_9002": 4,
+   "cross_9002_pct": 10.0,
+   "first_carrier": [
+    [
+     "Google",
+     7,
+     17.5
+    ],
+    [
+     "Meta",
+     7,
+     17.5
+    ],
+    [
+     "Akamai",
+     7,
+     17.5
+    ],
+    [
+     "Netflix",
+     6,
+     15.0
+    ],
+    [
+     "RETN",
+     4,
+     10.0
+    ],
+    [
+     "AS1820 WNET TELECOM USA Corp.",
+     3,
+     7.5
+    ],
+    [
+     "Arelion",
+     2,
+     5.0
+    ],
+    [
+     "Sparkle",
+     2,
+     5.0
+    ],
+    [
+     "Cogent",
+     1,
+     2.5
+    ],
+    [
+     "Hurricane Electric",
+     1,
+     2.5
+    ]
+   ],
+   "next_after_9002": [
+    [
+     "Amazon",
+     3,
+     75.0
+    ],
+    [
+     "Netflix",
+     1,
+     25.0
+    ]
+   ],
+   "russian_any": 0,
+   "russian_any_pct": 0.0,
+   "russian_carriers": [],
+   "median_rtt_ms": 31.438499999999998,
+   "rtt_n": 40
+  },
+  "af=4": {
+   "traces": 135,
+   "completed": 134,
+   "completion_pct": 99.25925925925925,
+   "cross_9002": 16,
+   "cross_9002_pct": 11.851851851851851,
+   "first_carrier": [
+    [
+     "Google",
+     19,
+     14.074074074074074
+    ],
+    [
+     "Meta",
+     19,
+     14.074074074074074
+    ],
+    [
+     "Netflix",
+     18,
+     13.333333333333334
+    ],
+    [
+     "Akamai",
+     17,
+     12.592592592592593
+    ],
+    [
+     "Cogent",
+     12,
+     8.88888888888889
+    ],
+    [
+     "RETN",
+     11,
+     8.148148148148149
+    ],
+    [
+     "AS199524 G-Core Labs S.A.",
+     10,
+     7.407407407407407
+    ],
+    [
+     "Hurricane Electric",
+     7,
+     5.185185185185185
+    ],
+    [
+     "Arelion",
+     6,
+     4.444444444444445
+    ],
+    [
+     "AS202051 NETGRID HOST LTD",
+     5,
+     3.7037037037037037
+    ],
+    [
+     "Sparkle",
+     3,
+     2.2222222222222223
+    ],
+    [
+     "AS25462 RETN Limited",
+     3,
+     2.2222222222222223
+    ]
+   ],
+   "next_after_9002": [
+    [
+     "Amazon",
+     7,
+     43.75
+    ],
+    [
+     "Netflix",
+     3,
+     18.75
+    ],
+    [
+     "Akamai",
+     2,
+     12.5
+    ],
+    [
+     "no mapped hop after AS9002",
+     1,
+     6.25
+    ],
+    [
+     "Google",
+     1,
+     6.25
+    ],
+    [
+     "GTT",
+     1,
+     6.25
+    ],
+    [
+     "Meta",
+     1,
+     6.25
+    ]
+   ],
+   "russian_any": 0,
+   "russian_any_pct": 0.0,
+   "russian_carriers": [],
+   "median_rtt_ms": 27.902,
+   "rtt_n": 134
+  }
+ },
+ "globalping/ua-mtr": {
+  "all": {
+   "traces": 96,
+   "completed": 96,
+   "completion_pct": 100.0,
+   "cross_9002": 5,
+   "cross_9002_pct": 5.208333333333333,
+   "first_carrier": [
+    [
+     "none matched",
+     15,
+     15.625
+    ],
+    [
+     "Google",
+     11,
+     11.458333333333334
+    ],
+    [
+     "Cloudflare",
+     10,
+     10.416666666666666
+    ],
+    [
+     "Meta",
+     10,
+     10.416666666666666
+    ],
+    [
+     "Akamai",
+     10,
+     10.416666666666666
+    ],
+    [
+     "Netflix",
+     9,
+     9.375
+    ],
+    [
+     "AS199524 G-Core Labs S.A.",
+     8,
+     8.333333333333334
+    ],
+    [
+     "AS1820 WNET TELECOM USA Corp.",
+     4,
+     4.166666666666667
+    ],
+    [
+     "Arelion",
+     4,
+     4.166666666666667
+    ],
+    [
+     "RETN",
+     4,
+     4.166666666666667
+    ],
+    [
+     "Hurricane Electric",
+     3,
+     3.125
+    ],
+    [
+     "Lumen",
+     3,
+     3.125
+    ]
+   ],
+   "next_after_9002": [
+    [
+     "Amazon",
+     4,
+     80.0
+    ],
+    [
+     "Netflix",
+     1,
+     20.0
+    ]
+   ],
+   "russian_any": 0,
+   "russian_any_pct": 0.0,
+   "russian_carriers": [],
+   "median_rtt_ms": 82.03999999999999,
+   "rtt_n": 96
+  },
+  "probe_kind=datacenter": {
+   "traces": 48,
+   "completed": 48,
+   "completion_pct": 100.0,
+   "cross_9002": 1,
+   "cross_9002_pct": 2.0833333333333335,
+   "first_carrier": [
+    [
+     "AS199524 G-Core Labs S.A.",
+     8,
+     16.666666666666668
+    ],
+    [
+     "none matched",
+     6,
+     12.5
+    ],
+    [
+     "Cloudflare",
+     5,
+     10.416666666666666
+    ],
+    [
+     "Google",
+     5,
+     10.416666666666666
+    ],
+    [
+     "Netflix",
+     5,
+     10.416666666666666
+    ],
+    [
+     "Akamai",
+     5,
+     10.416666666666666
+    ],
+    [
+     "Meta",
+     4,
+     8.333333333333334
+    ],
+    [
+     "Hurricane Electric",
+     2,
+     4.166666666666667
+    ],
+    [
+     "Lumen",
+     2,
+     4.166666666666667
+    ],
+    [
+     "Arelion",
+     2,
+     4.166666666666667
+    ],
+    [
+     "Sparkle",
+     1,
+     2.0833333333333335
+    ],
+    [
+     "Cogent",
+     1,
+     2.0833333333333335
+    ]
+   ],
+   "next_after_9002": [
+    [
+     "Amazon",
+     1,
+     100.0
+    ]
+   ],
+   "russian_any": 0,
+   "russian_any_pct": 0.0,
+   "russian_carriers": [],
+   "median_rtt_ms": 81.744,
+   "rtt_n": 48
+  },
+  "probe_kind=eyeball": {
+   "traces": 48,
+   "completed": 48,
+   "completion_pct": 100.0,
+   "cross_9002": 4,
+   "cross_9002_pct": 8.333333333333334,
+   "first_carrier": [
+    [
+     "none matched",
+     9,
+     18.75
+    ],
+    [
+     "Google",
+     6,
+     12.5
+    ],
+    [
+     "Meta",
+     6,
+     12.5
+    ],
+    [
+     "Cloudflare",
+     5,
+     10.416666666666666
+    ],
+    [
+     "Akamai",
+     5,
+     10.416666666666666
+    ],
+    [
+     "AS1820 WNET TELECOM USA Corp.",
+     4,
+     8.333333333333334
+    ],
+    [
+     "RETN",
+     4,
+     8.333333333333334
+    ],
+    [
+     "Netflix",
+     4,
+     8.333333333333334
+    ],
+    [
+     "Arelion",
+     2,
+     4.166666666666667
+    ],
+    [
+     "Lumen",
+     1,
+     2.0833333333333335
+    ],
+    [
+     "Sparkle",
+     1,
+     2.0833333333333335
+    ],
+    [
+     "Hurricane Electric",
+     1,
+     2.0833333333333335
+    ]
+   ],
+   "next_after_9002": [
+    [
+     "Amazon",
+     3,
+     75.0
+    ],
+    [
+     "Netflix",
+     1,
+     25.0
+    ]
+   ],
+   "russian_any": 0,
+   "russian_any_pct": 0.0,
+   "russian_carriers": [],
+   "median_rtt_ms": 82.03999999999999,
+   "rtt_n": 48
+  },
+  "af=4": {
+   "traces": 96,
+   "completed": 96,
+   "completion_pct": 100.0,
+   "cross_9002": 5,
+   "cross_9002_pct": 5.208333333333333,
+   "first_carrier": [
+    [
+     "none matched",
+     15,
+     15.625
+    ],
+    [
+     "Google",
+     11,
+     11.458333333333334
+    ],
+    [
+     "Cloudflare",
+     10,
+     10.416666666666666
+    ],
+    [
+     "Meta",
+     10,
+     10.416666666666666
+    ],
+    [
+     "Akamai",
+     10,
+     10.416666666666666
+    ],
+    [
+     "Netflix",
+     9,
+     9.375
+    ],
+    [
+     "AS199524 G-Core Labs S.A.",
+     8,
+     8.333333333333334
+    ],
+    [
+     "AS1820 WNET TELECOM USA Corp.",
+     4,
+     4.166666666666667
+    ],
+    [
+     "Arelion",
+     4,
+     4.166666666666667
+    ],
+    [
+     "RETN",
+     4,
+     4.166666666666667
+    ],
+    [
+     "Hurricane Electric",
+     3,
+     3.125
+    ],
+    [
+     "Lumen",
+     3,
+     3.125
+    ]
+   ],
+   "next_after_9002": [
+    [
+     "Amazon",
+     4,
+     80.0
+    ],
+    [
+     "Netflix",
+     1,
+     20.0
+    ]
+   ],
+   "russian_any": 0,
+   "russian_any_pct": 0.0,
+   "russian_carriers": [],
+   "median_rtt_ms": 82.03999999999999,
+   "rtt_n": 96
+  }
+ },
+ "globalping/ua-us-anchors": {
+  "all": {
+   "traces": 36,
+   "completed": 36,
+   "completion_pct": 100.0,
+   "cross_9002": 0,
+   "cross_9002_pct": 0.0,
+   "first_carrier": [
+    [
+     "none matched",
+     15,
+     41.666666666666664
+    ],
+    [
+     "Cloudflare",
+     10,
+     27.77777777777778
+    ],
+    [
+     "Lumen",
+     3,
+     8.333333333333334
+    ],
+    [
+     "AS199524 G-Core Labs S.A.",
+     3,
+     8.333333333333334
+    ],
+    [
+     "Hurricane Electric",
+     2,
+     5.555555555555555
+    ],
+    [
+     "AS1820 WNET TELECOM USA Corp.",
+     2,
+     5.555555555555555
+    ],
+    [
+     "Arelion",
+     1,
+     2.7777777777777777
+    ]
+   ],
+   "next_after_9002": [],
+   "russian_any": 0,
+   "russian_any_pct": 0.0,
+   "russian_carriers": [],
+   "median_rtt_ms": 138.7485,
+   "rtt_n": 36
+  },
+  "probe_kind=datacenter": {
+   "traces": 18,
+   "completed": 18,
+   "completion_pct": 100.0,
+   "cross_9002": 0,
+   "cross_9002_pct": 0.0,
+   "first_carrier": [
+    [
+     "none matched",
+     6,
+     33.333333333333336
+    ],
+    [
+     "Cloudflare",
+     5,
+     27.77777777777778
+    ],
+    [
+     "AS199524 G-Core Labs S.A.",
+     3,
+     16.666666666666668
+    ],
+    [
+     "Hurricane Electric",
+     2,
+     11.11111111111111
+    ],
+    [
+     "Lumen",
+     2,
+     11.11111111111111
+    ]
+   ],
+   "next_after_9002": [],
+   "russian_any": 0,
+   "russian_any_pct": 0.0,
+   "russian_carriers": [],
+   "median_rtt_ms": 127.75,
+   "rtt_n": 18
+  },
+  "probe_kind=eyeball": {
+   "traces": 18,
+   "completed": 18,
+   "completion_pct": 100.0,
+   "cross_9002": 0,
+   "cross_9002_pct": 0.0,
+   "first_carrier": [
+    [
+     "none matched",
+     9,
+     50.0
+    ],
+    [
+     "Cloudflare",
+     5,
+     27.77777777777778
+    ],
+    [
+     "AS1820 WNET TELECOM USA Corp.",
+     2,
+     11.11111111111111
+    ],
+    [
+     "Arelion",
+     1,
+     5.555555555555555
+    ],
+    [
+     "Lumen",
+     1,
+     5.555555555555555
+    ]
+   ],
+   "next_after_9002": [],
+   "russian_any": 0,
+   "russian_any_pct": 0.0,
+   "russian_carriers": [],
+   "median_rtt_ms": 161.697,
+   "rtt_n": 18
+  },
+  "af=4": {
+   "traces": 36,
+   "completed": 36,
+   "completion_pct": 100.0,
+   "cross_9002": 0,
+   "cross_9002_pct": 0.0,
+   "first_carrier": [
+    [
+     "none matched",
+     15,
+     41.666666666666664
+    ],
+    [
+     "Cloudflare",
+     10,
+     27.77777777777778
+    ],
+    [
+     "Lumen",
+     3,
+     8.333333333333334
+    ],
+    [
+     "AS199524 G-Core Labs S.A.",
+     3,
+     8.333333333333334
+    ],
+    [
+     "Hurricane Electric",
+     2,
+     5.555555555555555
+    ],
+    [
+     "AS1820 WNET TELECOM USA Corp.",
+     2,
+     5.555555555555555
+    ],
+    [
+     "Arelion",
+     1,
+     2.7777777777777777
+    ]
+   ],
+   "next_after_9002": [],
+   "russian_any": 0,
+   "russian_any_pct": 0.0,
+   "russian_carriers": [],
+   "median_rtt_ms": 138.7485,
+   "rtt_n": 36
+  }
+ },
+ "globalping/us-central-asia": {
+  "all": {
+   "traces": 24,
+   "completed": 20,
+   "completion_pct": 83.33333333333333,
+   "cross_9002": 0,
+   "cross_9002_pct": 0.0,
+   "first_carrier": [
+    [
+     "Arelion",
+     10,
+     41.666666666666664
+    ],
+    [
+     "Cogent",
+     8,
+     33.333333333333336
+    ],
+    [
+     "NTT (AS2914)",
+     1,
+     4.166666666666667
+    ],
+    [
+     "AS60068 Datacamp Limited",
+     1,
+     4.166666666666667
+    ],
+    [
+     "AS58453 China Mobile International Limited",
+     1,
+     4.166666666666667
+    ],
+    [
+     "Lumen",
+     1,
+     4.166666666666667
+    ],
+    [
+     "GTT",
+     1,
+     4.166666666666667
+    ],
+    [
+     "PCCW",
+     1,
+     4.166666666666667
+    ]
+   ],
+   "next_after_9002": [],
+   "russian_any": 0,
+   "russian_any_pct": 0.0,
+   "russian_carriers": [],
+   "median_rtt_ms": 228.65449999999998,
+   "rtt_n": 20
+  },
+  "probe_kind=datacenter": {
+   "traces": 24,
+   "completed": 20,
+   "completion_pct": 83.33333333333333,
+   "cross_9002": 0,
+   "cross_9002_pct": 0.0,
+   "first_carrier": [
+    [
+     "Arelion",
+     10,
+     41.666666666666664
+    ],
+    [
+     "Cogent",
+     8,
+     33.333333333333336
+    ],
+    [
+     "NTT (AS2914)",
+     1,
+     4.166666666666667
+    ],
+    [
+     "AS60068 Datacamp Limited",
+     1,
+     4.166666666666667
+    ],
+    [
+     "AS58453 China Mobile International Limited",
+     1,
+     4.166666666666667
+    ],
+    [
+     "Lumen",
+     1,
+     4.166666666666667
+    ],
+    [
+     "GTT",
+     1,
+     4.166666666666667
+    ],
+    [
+     "PCCW",
+     1,
+     4.166666666666667
+    ]
+   ],
+   "next_after_9002": [],
+   "russian_any": 0,
+   "russian_any_pct": 0.0,
+   "russian_carriers": [],
+   "median_rtt_ms": 228.65449999999998,
+   "rtt_n": 20
+  },
+  "af=4": {
+   "traces": 24,
+   "completed": 20,
+   "completion_pct": 83.33333333333333,
+   "cross_9002": 0,
+   "cross_9002_pct": 0.0,
+   "first_carrier": [
+    [
+     "Arelion",
+     10,
+     41.666666666666664
+    ],
+    [
+     "Cogent",
+     8,
+     33.333333333333336
+    ],
+    [
+     "NTT (AS2914)",
+     1,
+     4.166666666666667
+    ],
+    [
+     "AS60068 Datacamp Limited",
+     1,
+     4.166666666666667
+    ],
+    [
+     "AS58453 China Mobile International Limited",
+     1,
+     4.166666666666667
+    ],
+    [
+     "Lumen",
+     1,
+     4.166666666666667
+    ],
+    [
+     "GTT",
+     1,
+     4.166666666666667
+    ],
+    [
+     "PCCW",
+     1,
+     4.166666666666667
+    ]
+   ],
+   "next_after_9002": [],
+   "russian_any": 0,
+   "russian_any_pct": 0.0,
+   "russian_carriers": [],
+   "median_rtt_ms": 228.65449999999998,
+   "rtt_n": 20
+  }
+ },
+ "globalping/us-majority-retn": {
+  "all": {
+   "traces": 112,
+   "completed": 60,
+   "completion_pct": 53.57142857142857,
+   "cross_9002": 88,
+   "cross_9002_pct": 78.57142857142857,
+   "first_carrier": [
+    [
+     "Arelion",
+     37,
+     33.035714285714285
+    ],
+    [
+     "Cogent",
+     25,
+     22.321428571428573
+    ],
+    [
+     "GTT",
+     18,
+     16.071428571428573
+    ],
+    [
+     "NTT (AS2914)",
+     16,
+     14.285714285714286
+    ],
+    [
+     "PCCW",
+     5,
+     4.464285714285714
+    ],
+    [
+     "AS46887 Zayo Bandwidth",
+     4,
+     3.5714285714285716
+    ],
+    [
+     "AS60068 Datacamp Limited",
+     4,
+     3.5714285714285716
+    ],
+    [
+     "Lumen",
+     2,
+     1.7857142857142858
+    ],
+    [
+     "Hurricane Electric",
+     1,
+     0.8928571428571429
+    ]
+   ],
+   "next_after_9002": [
+    [
+     "no mapped hop after AS9002",
+     37,
+     42.04545454545455
+    ],
+    [
+     "AS39361 Yarcom LLC",
+     8,
+     9.090909090909092
+    ],
+    [
+     "AS208941 Korsi Ltd.",
+     8,
+     9.090909090909092
+    ],
+    [
+     "AS51528 KOZOBROD ANDRIY ANATOLIYOVICH",
+     8,
+     9.090909090909092
+    ],
+    [
+     "AS47743 Usikov Institute of Radiophysics and Electronics of National Academy of Sciences of Ukraine",
+     7,
+     7.954545454545454
+    ],
+    [
+     "Arelion",
+     6,
+     6.818181818181818
+    ],
+    [
+     "AS50494 STARLINK LLC",
+     5,
+     5.681818181818182
+    ],
+    [
+     "AS56834 Koseniuk Oleksandr Volodimirovich",
+     5,
+     5.681818181818182
+    ],
+    [
+     "AS203447 Miratel Ltd",
+     3,
+     3.409090909090909
+    ],
+    [
+     "AS25462 RETN Limited",
+     1,
+     1.1363636363636365
+    ]
+   ],
+   "russian_any": 0,
+   "russian_any_pct": 0.0,
+   "russian_carriers": [],
+   "median_rtt_ms": 153.12324999999998,
+   "rtt_n": 60
+  },
+  "probe_kind=datacenter": {
+   "traces": 112,
+   "completed": 60,
+   "completion_pct": 53.57142857142857,
+   "cross_9002": 88,
+   "cross_9002_pct": 78.57142857142857,
+   "first_carrier": [
+    [
+     "Arelion",
+     37,
+     33.035714285714285
+    ],
+    [
+     "Cogent",
+     25,
+     22.321428571428573
+    ],
+    [
+     "GTT",
+     18,
+     16.071428571428573
+    ],
+    [
+     "NTT (AS2914)",
+     16,
+     14.285714285714286
+    ],
+    [
+     "PCCW",
+     5,
+     4.464285714285714
+    ],
+    [
+     "AS46887 Zayo Bandwidth",
+     4,
+     3.5714285714285716
+    ],
+    [
+     "AS60068 Datacamp Limited",
+     4,
+     3.5714285714285716
+    ],
+    [
+     "Lumen",
+     2,
+     1.7857142857142858
+    ],
+    [
+     "Hurricane Electric",
+     1,
+     0.8928571428571429
+    ]
+   ],
+   "next_after_9002": [
+    [
+     "no mapped hop after AS9002",
+     37,
+     42.04545454545455
+    ],
+    [
+     "AS39361 Yarcom LLC",
+     8,
+     9.090909090909092
+    ],
+    [
+     "AS208941 Korsi Ltd.",
+     8,
+     9.090909090909092
+    ],
+    [
+     "AS51528 KOZOBROD ANDRIY ANATOLIYOVICH",
+     8,
+     9.090909090909092
+    ],
+    [
+     "AS47743 Usikov Institute of Radiophysics and Electronics of National Academy of Sciences of Ukraine",
+     7,
+     7.954545454545454
+    ],
+    [
+     "Arelion",
+     6,
+     6.818181818181818
+    ],
+    [
+     "AS50494 STARLINK LLC",
+     5,
+     5.681818181818182
+    ],
+    [
+     "AS56834 Koseniuk Oleksandr Volodimirovich",
+     5,
+     5.681818181818182
+    ],
+    [
+     "AS203447 Miratel Ltd",
+     3,
+     3.409090909090909
+    ],
+    [
+     "AS25462 RETN Limited",
+     1,
+     1.1363636363636365
+    ]
+   ],
+   "russian_any": 0,
+   "russian_any_pct": 0.0,
+   "russian_carriers": [],
+   "median_rtt_ms": 153.12324999999998,
+   "rtt_n": 60
+  },
+  "af=4": {
+   "traces": 112,
+   "completed": 60,
+   "completion_pct": 53.57142857142857,
+   "cross_9002": 88,
+   "cross_9002_pct": 78.57142857142857,
+   "first_carrier": [
+    [
+     "Arelion",
+     37,
+     33.035714285714285
+    ],
+    [
+     "Cogent",
+     25,
+     22.321428571428573
+    ],
+    [
+     "GTT",
+     18,
+     16.071428571428573
+    ],
+    [
+     "NTT (AS2914)",
+     16,
+     14.285714285714286
+    ],
+    [
+     "PCCW",
+     5,
+     4.464285714285714
+    ],
+    [
+     "AS46887 Zayo Bandwidth",
+     4,
+     3.5714285714285716
+    ],
+    [
+     "AS60068 Datacamp Limited",
+     4,
+     3.5714285714285716
+    ],
+    [
+     "Lumen",
+     2,
+     1.7857142857142858
+    ],
+    [
+     "Hurricane Electric",
+     1,
+     0.8928571428571429
+    ]
+   ],
+   "next_after_9002": [
+    [
+     "no mapped hop after AS9002",
+     37,
+     42.04545454545455
+    ],
+    [
+     "AS39361 Yarcom LLC",
+     8,
+     9.090909090909092
+    ],
+    [
+     "AS208941 Korsi Ltd.",
+     8,
+     9.090909090909092
+    ],
+    [
+     "AS51528 KOZOBROD ANDRIY ANATOLIYOVICH",
+     8,
+     9.090909090909092
+    ],
+    [
+     "AS47743 Usikov Institute of Radiophysics and Electronics of National Academy of Sciences of Ukraine",
+     7,
+     7.954545454545454
+    ],
+    [
+     "Arelion",
+     6,
+     6.818181818181818
+    ],
+    [
+     "AS50494 STARLINK LLC",
+     5,
+     5.681818181818182
+    ],
+    [
+     "AS56834 Koseniuk Oleksandr Volodimirovich",
+     5,
+     5.681818181818182
+    ],
+    [
+     "AS203447 Miratel Ltd",
+     3,
+     3.409090909090909
+    ],
+    [
+     "AS25462 RETN Limited",
+     1,
+     1.1363636363636365
+    ]
+   ],
+   "russian_any": 0,
+   "russian_any_pct": 0.0,
+   "russian_carriers": [],
+   "median_rtt_ms": 153.12324999999998,
+   "rtt_n": 60
+  }
+ },
+ "atlas-custom/atlas-custom-a": {
+  "all": {
+   "traces": 1240,
+   "completed": 1217,
+   "completion_pct": 98.14516129032258,
+   "cross_9002": 120,
+   "cross_9002_pct": 9.67741935483871,
+   "first_carrier": [
+    [
+     "AS55002 F5, Inc.",
+     184,
+     14.838709677419354
+    ],
+    [
+     "Google",
+     146,
+     11.774193548387096
+    ],
+    [
+     "Meta",
+     128,
+     10.32258064516129
+    ],
+    [
+     "Netflix",
+     124,
+     10.0
+    ],
+    [
+     "Cloudflare",
+     116,
+     9.35483870967742
+    ],
+    [
+     "RETN",
+     109,
+     8.790322580645162
+    ],
+    [
+     "Akamai",
+     75,
+     6.048387096774194
+    ],
+    [
+     "Arelion",
+     50,
+     4.032258064516129
+    ],
+    [
+     "Cogent",
+     30,
+     2.4193548387096775
+    ],
+    [
+     "Hurricane Electric",
+     28,
+     2.2580645161290325
+    ],
+    [
+     "AS6663 Euroweb Romania S.R.L.",
+     23,
+     1.8548387096774193
+    ],
+    [
+     "GTT",
+     23,
+     1.8548387096774193
+    ]
+   ],
+   "next_after_9002": [
+    [
+     "Amazon",
+     50,
+     41.666666666666664
+    ],
+    [
+     "Akamai",
+     29,
+     24.166666666666668
+    ],
+    [
+     "Netflix",
+     15,
+     12.5
+    ],
+    [
+     "Tata (AS6453)",
+     13,
+     10.833333333333334
+    ],
+    [
+     "Meta",
+     8,
+     6.666666666666667
+    ],
+    [
+     "Cloudflare",
+     3,
+     2.5
+    ],
+    [
+     "Google",
+     1,
+     0.8333333333333334
+    ],
+    [
+     "IX Netnod Stockholm GREEN -- MTU1500",
+     1,
+     0.8333333333333334
+    ]
+   ],
+   "russian_any": 54,
+   "russian_any_pct": 4.354838709677419,
+   "russian_carriers": [
+    [
+     "TTK",
+     17,
+     1.3709677419354838
+    ],
+    [
+     "AS51369 LLC \"TRC FIORD\"",
+     9,
+     0.7258064516129032
+    ],
+    [
+     "AS41039 Timer, LLC",
+     8,
+     0.6451612903225806
+    ],
+    [
+     "AS6789 CRELCOM LLC",
+     8,
+     0.6451612903225806
+    ],
+    [
+     "Ugletelecom (occupied Donetsk)",
+     7,
+     0.5645161290322581
+    ],
+    [
+     "MegaFon",
+     7,
+     0.5645161290322581
+    ],
+    [
+     "RASCOM",
+     4,
+     0.3225806451612903
+    ],
+    [
+     "RetnNet",
+     4,
+     0.3225806451612903
+    ],
+    [
+     "Rostelecom",
+     3,
+     0.24193548387096775
+    ],
+    [
+     "AS199961 Multitelesystems LLC",
+     2,
+     0.16129032258064516
+    ]
+   ],
+   "median_rtt_ms": 42.546,
+   "rtt_n": 1217
+  },
+  "probe_kind=probe": {
+   "traces": 1240,
+   "completed": 1217,
+   "completion_pct": 98.14516129032258,
+   "cross_9002": 120,
+   "cross_9002_pct": 9.67741935483871,
+   "first_carrier": [
+    [
+     "AS55002 F5, Inc.",
+     184,
+     14.838709677419354
+    ],
+    [
+     "Google",
+     146,
+     11.774193548387096
+    ],
+    [
+     "Meta",
+     128,
+     10.32258064516129
+    ],
+    [
+     "Netflix",
+     124,
+     10.0
+    ],
+    [
+     "Cloudflare",
+     116,
+     9.35483870967742
+    ],
+    [
+     "RETN",
+     109,
+     8.790322580645162
+    ],
+    [
+     "Akamai",
+     75,
+     6.048387096774194
+    ],
+    [
+     "Arelion",
+     50,
+     4.032258064516129
+    ],
+    [
+     "Cogent",
+     30,
+     2.4193548387096775
+    ],
+    [
+     "Hurricane Electric",
+     28,
+     2.2580645161290325
+    ],
+    [
+     "AS6663 Euroweb Romania S.R.L.",
+     23,
+     1.8548387096774193
+    ],
+    [
+     "GTT",
+     23,
+     1.8548387096774193
+    ]
+   ],
+   "next_after_9002": [
+    [
+     "Amazon",
+     50,
+     41.666666666666664
+    ],
+    [
+     "Akamai",
+     29,
+     24.166666666666668
+    ],
+    [
+     "Netflix",
+     15,
+     12.5
+    ],
+    [
+     "Tata (AS6453)",
+     13,
+     10.833333333333334
+    ],
+    [
+     "Meta",
+     8,
+     6.666666666666667
+    ],
+    [
+     "Cloudflare",
+     3,
+     2.5
+    ],
+    [
+     "Google",
+     1,
+     0.8333333333333334
+    ],
+    [
+     "IX Netnod Stockholm GREEN -- MTU1500",
+     1,
+     0.8333333333333334
+    ]
+   ],
+   "russian_any": 54,
+   "russian_any_pct": 4.354838709677419,
+   "russian_carriers": [
+    [
+     "TTK",
+     17,
+     1.3709677419354838
+    ],
+    [
+     "AS51369 LLC \"TRC FIORD\"",
+     9,
+     0.7258064516129032
+    ],
+    [
+     "AS41039 Timer, LLC",
+     8,
+     0.6451612903225806
+    ],
+    [
+     "AS6789 CRELCOM LLC",
+     8,
+     0.6451612903225806
+    ],
+    [
+     "Ugletelecom (occupied Donetsk)",
+     7,
+     0.5645161290322581
+    ],
+    [
+     "MegaFon",
+     7,
+     0.5645161290322581
+    ],
+    [
+     "RASCOM",
+     4,
+     0.3225806451612903
+    ],
+    [
+     "RetnNet",
+     4,
+     0.3225806451612903
+    ],
+    [
+     "Rostelecom",
+     3,
+     0.24193548387096775
+    ],
+    [
+     "AS199961 Multitelesystems LLC",
+     2,
+     0.16129032258064516
+    ]
+   ],
+   "median_rtt_ms": 42.546,
+   "rtt_n": 1217
+  },
+  "af=4": {
+   "traces": 1096,
+   "completed": 1084,
+   "completion_pct": 98.9051094890511,
+   "cross_9002": 107,
+   "cross_9002_pct": 9.762773722627736,
+   "first_carrier": [
+    [
+     "AS55002 F5, Inc.",
+     184,
+     16.78832116788321
+    ],
+    [
+     "Google",
+     122,
+     11.13138686131387
+    ],
+    [
+     "Cloudflare",
+     116,
+     10.583941605839415
+    ],
+    [
+     "Meta",
+     104,
+     9.489051094890511
+    ],
+    [
+     "RETN",
+     103,
+     9.397810218978103
+    ],
+    [
+     "Netflix",
+     103,
+     9.397810218978103
+    ],
+    [
+     "Akamai",
+     65,
+     5.930656934306569
+    ],
+    [
+     "Arelion",
+     48,
+     4.37956204379562
+    ],
+    [
+     "Cogent",
+     30,
+     2.7372262773722627
+    ],
+    [
+     "GTT",
+     23,
+     2.0985401459854014
+    ],
+    [
+     "Hurricane Electric",
+     22,
+     2.0072992700729926
+    ],
+    [
+     "AS6663 Euroweb Romania S.R.L.",
+     22,
+     2.0072992700729926
+    ]
+   ],
+   "next_after_9002": [
+    [
+     "Amazon",
+     50,
+     46.728971962616825
+    ],
+    [
+     "Akamai",
+     21,
+     19.626168224299064
+    ],
+    [
+     "Netflix",
+     14,
+     13.08411214953271
+    ],
+    [
+     "Tata (AS6453)",
+     13,
+     12.149532710280374
+    ],
+    [
+     "Meta",
+     6,
+     5.607476635514018
+    ],
+    [
+     "Cloudflare",
+     3,
+     2.803738317757009
+    ]
+   ],
+   "russian_any": 50,
+   "russian_any_pct": 4.562043795620438,
+   "russian_carriers": [
+    [
+     "TTK",
+     17,
+     1.551094890510949
+    ],
+    [
+     "AS51369 LLC \"TRC FIORD\"",
+     9,
+     0.8211678832116789
+    ],
+    [
+     "AS41039 Timer, LLC",
+     8,
+     0.7299270072992701
+    ],
+    [
+     "AS6789 CRELCOM LLC",
+     8,
+     0.7299270072992701
+    ],
+    [
+     "Ugletelecom (occupied Donetsk)",
+     7,
+     0.6386861313868614
+    ],
+    [
+     "MegaFon",
+     7,
+     0.6386861313868614
+    ],
+    [
+     "RASCOM",
+     4,
+     0.36496350364963503
+    ],
+    [
+     "Rostelecom",
+     3,
+     0.2737226277372263
+    ],
+    [
+     "AS199961 Multitelesystems LLC",
+     2,
+     0.18248175182481752
+    ]
+   ],
+   "median_rtt_ms": 108.9385,
+   "rtt_n": 1084
+  },
+  "af=6": {
+   "traces": 144,
+   "completed": 133,
+   "completion_pct": 92.36111111111111,
+   "cross_9002": 13,
+   "cross_9002_pct": 9.027777777777779,
+   "first_carrier": [
+    [
+     "Google",
+     24,
+     16.666666666666668
+    ],
+    [
+     "Meta",
+     24,
+     16.666666666666668
+    ],
+    [
+     "Netflix",
+     21,
+     14.583333333333334
+    ],
+    [
+     "AS42372 Netassist International EOOD",
+     14,
+     9.722222222222221
+    ],
+    [
+     "none matched",
+     11,
+     7.638888888888889
+    ],
+    [
+     "Akamai",
+     10,
+     6.944444444444445
+    ],
+    [
+     "AS8772 Netassist International EOOD",
+     9,
+     6.25
+    ],
+    [
+     "Hurricane Electric",
+     6,
+     4.166666666666667
+    ],
+    [
+     "RETN",
+     6,
+     4.166666666666667
+    ],
+    [
+     "AS1820 WNET TELECOM USA Corp.",
+     5,
+     3.4722222222222223
+    ],
+    [
+     "RetnNet",
+     4,
+     2.7777777777777777
+    ],
+    [
+     "AS28917 Fiord Networks, UAB",
+     2,
+     1.3888888888888888
+    ]
+   ],
+   "next_after_9002": [
+    [
+     "Akamai",
+     8,
+     61.53846153846154
+    ],
+    [
+     "Meta",
+     2,
+     15.384615384615385
+    ],
+    [
+     "Google",
+     1,
+     7.6923076923076925
+    ],
+    [
+     "Netflix",
+     1,
+     7.6923076923076925
+    ],
+    [
+     "IX Netnod Stockholm GREEN -- MTU1500",
+     1,
+     7.6923076923076925
+    ]
+   ],
+   "russian_any": 4,
+   "russian_any_pct": 2.7777777777777777,
+   "russian_carriers": [
+    [
+     "RetnNet",
+     4,
+     2.7777777777777777
+    ]
+   ],
+   "median_rtt_ms": 22.712,
+   "rtt_n": 133
+  }
+ },
+ "atlas-custom/atlas-custom-b": {
+  "all": {
+   "traces": 1219,
+   "completed": 748,
+   "completion_pct": 61.36177194421657,
+   "cross_9002": 680,
+   "cross_9002_pct": 55.783429040196886,
+   "first_carrier": [
+    [
+     "Lumen",
+     351,
+     28.794093519278096
+    ],
+    [
+     "Arelion",
+     115,
+     9.433962264150944
+    ],
+    [
+     "Hurricane Electric",
+     111,
+     9.105824446267432
+    ],
+    [
+     "none matched",
+     95,
+     7.793273174733388
+    ],
+    [
+     "Cogent",
+     81,
+     6.6447908121411
+    ],
+    [
+     "Zayo",
+     73,
+     5.988515176374077
+    ],
+    [
+     "GTT",
+     59,
+     4.8400328137817885
+    ],
+    [
+     "NTT (AS2914)",
+     32,
+     2.6251025430680888
+    ],
+    [
+     "AS20473 The Constant Company, LLC",
+     24,
+     1.9688269073010665
+    ],
+    [
+     "AS13415 FirstDigital Communications, LLC",
+     24,
+     1.9688269073010665
+    ],
+    [
+     "AS400587 Ryamer, LLC",
+     24,
+     1.9688269073010665
+    ],
+    [
+     "AS21859 Zenlayer Inc",
+     20,
+     1.6406890894175554
+    ]
+   ],
+   "next_after_9002": [
+    [
+     "no mapped hop after AS9002",
+     247,
+     36.3235294117647
+    ],
+    [
+     "AS56834 Koseniuk Oleksandr Volodimirovich",
+     60,
+     8.823529411764707
+    ],
+    [
+     "AS47743 Usikov Institute of Radiophysics and Electronics of National Academy of Sciences of Ukraine",
+     52,
+     7.647058823529412
+    ],
+    [
+     "AS208941 Korsi Ltd.",
+     49,
+     7.205882352941177
+    ],
+    [
+     "AS50494 STARLINK LLC",
+     47,
+     6.911764705882353
+    ],
+    [
+     "AS39361 Yarcom LLC",
+     46,
+     6.764705882352941
+    ],
+    [
+     "AS203447 Miratel Ltd",
+     45,
+     6.617647058823529
+    ],
+    [
+     "AS51528 KOZOBROD ANDRIY ANATOLIYOVICH",
+     45,
+     6.617647058823529
+    ],
+    [
+     "Arelion",
+     42,
+     6.176470588235294
+    ],
+    [
+     "AS209221 Performance-Net LLC",
+     20,
+     2.9411764705882355
+    ],
+    [
+     "AS25462 RETN Limited",
+     15,
+     2.2058823529411766
+    ],
+    [
+     "AS41009 Oleksandr Melnyk",
+     8,
+     1.1764705882352942
+    ]
+   ],
+   "russian_any": 33,
+   "russian_any_pct": 2.7071369975389663,
+   "russian_carriers": [
+    [
+     "AS43727 JSC KVANT-TELEKOM",
+     14,
+     1.1484823625922889
+    ],
+    [
+     "Rostelecom",
+     11,
+     0.9023789991796555
+    ],
+    [
+     "VimpelCom",
+     8,
+     0.6562756357670222
+    ]
+   ],
+   "median_rtt_ms": 166.6295,
+   "rtt_n": 748
+  },
+  "probe_kind=anchor": {
+   "traces": 226,
+   "completed": 138,
+   "completion_pct": 61.06194690265487,
+   "cross_9002": 119,
+   "cross_9002_pct": 52.65486725663717,
+   "first_carrier": [
+    [
+     "Arelion",
+     40,
+     17.699115044247787
+    ],
+    [
+     "Hurricane Electric",
+     40,
+     17.699115044247787
+    ],
+    [
+     "NTT (AS2914)",
+     29,
+     12.831858407079647
+    ],
+    [
+     "AS400587 Ryamer, LLC",
+     24,
+     10.619469026548673
+    ],
+    [
+     "Zayo",
+     21,
+     9.29203539823009
+    ],
+    [
+     "Lumen",
+     16,
+     7.079646017699115
+    ],
+    [
+     "AS52025 ParadoxNetworks Limited",
+     15,
+     6.6371681415929205
+    ],
+    [
+     "PCCW",
+     11,
+     4.867256637168142
+    ],
+    [
+     "GTT",
+     9,
+     3.982300884955752
+    ],
+    [
+     "AS35280 F5 Networks SARL",
+     6,
+     2.6548672566371683
+    ],
+    [
+     "Tata (AS6453)",
+     4,
+     1.7699115044247788
+    ],
+    [
+     "AS11404 Wave Broadband",
+     3,
+     1.3274336283185841
+    ]
+   ],
+   "next_after_9002": [
+    [
+     "no mapped hop after AS9002",
+     43,
+     36.134453781512605
+    ],
+    [
+     "AS56834 Koseniuk Oleksandr Volodimirovich",
+     11,
+     9.243697478991596
+    ],
+    [
+     "AS47743 Usikov Institute of Radiophysics and Electronics of National Academy of Sciences of Ukraine",
+     10,
+     8.403361344537815
+    ],
+    [
+     "AS50494 STARLINK LLC",
+     9,
+     7.563025210084033
+    ],
+    [
+     "AS208941 Korsi Ltd.",
+     9,
+     7.563025210084033
+    ],
+    [
+     "AS39361 Yarcom LLC",
+     8,
+     6.722689075630252
+    ],
+    [
+     "AS51528 KOZOBROD ANDRIY ANATOLIYOVICH",
+     8,
+     6.722689075630252
+    ],
+    [
+     "AS203447 Miratel Ltd",
+     7,
+     5.882352941176471
+    ],
+    [
+     "Arelion",
+     7,
+     5.882352941176471
+    ],
+    [
+     "AS209221 Performance-Net LLC",
+     5,
+     4.201680672268908
+    ],
+    [
+     "AS25462 RETN Limited",
+     2,
+     1.680672268907563
+    ]
+   ],
+   "russian_any": 8,
+   "russian_any_pct": 3.5398230088495577,
+   "russian_carriers": [
+    [
+     "AS43727 JSC KVANT-TELEKOM",
+     5,
+     2.2123893805309733
+    ],
+    [
+     "Rostelecom",
+     3,
+     1.3274336283185841
+    ]
+   ],
+   "median_rtt_ms": 157.6895,
+   "rtt_n": 138
+  },
+  "probe_kind=probe": {
+   "traces": 993,
+   "completed": 610,
+   "completion_pct": 61.43001007049345,
+   "cross_9002": 561,
+   "cross_9002_pct": 56.49546827794562,
+   "first_carrier": [
+    [
+     "Lumen",
+     335,
+     33.7361530715005
+    ],
+    [
+     "none matched",
+     92,
+     9.264853977844915
+    ],
+    [
+     "Cogent",
+     78,
+     7.854984894259819
+    ],
+    [
+     "Arelion",
+     75,
+     7.552870090634441
+    ],
+    [
+     "Hurricane Electric",
+     71,
+     7.150050352467271
+    ],
+    [
+     "Zayo",
+     52,
+     5.236656596173212
+    ],
+    [
+     "GTT",
+     50,
+     5.0352467270896275
+    ],
+    [
+     "AS20473 The Constant Company, LLC",
+     24,
+     2.416918429003021
+    ],
+    [
+     "AS13415 FirstDigital Communications, LLC",
+     24,
+     2.416918429003021
+    ],
+    [
+     "AS21859 Zenlayer Inc",
+     20,
+     2.014098690835851
+    ],
+    [
+     "AT&T",
+     20,
+     2.014098690835851
+    ],
+    [
+     "AS63331 Lawrence Berkeley National Laboratory",
+     17,
+     1.7119838872104733
+    ]
+   ],
+   "next_after_9002": [
+    [
+     "no mapped hop after AS9002",
+     204,
+     36.36363636363637
+    ],
+    [
+     "AS56834 Koseniuk Oleksandr Volodimirovich",
+     49,
+     8.73440285204991
+    ],
+    [
+     "AS47743 Usikov Institute of Radiophysics and Electronics of National Academy of Sciences of Ukraine",
+     42,
+     7.4866310160427805
+    ],
+    [
+     "AS208941 Korsi Ltd.",
+     40,
+     7.1301247771836005
+    ],
+    [
+     "AS203447 Miratel Ltd",
+     38,
+     6.7736185383244205
+    ],
+    [
+     "AS50494 STARLINK LLC",
+     38,
+     6.7736185383244205
+    ],
+    [
+     "AS39361 Yarcom LLC",
+     38,
+     6.7736185383244205
+    ],
+    [
+     "AS51528 KOZOBROD ANDRIY ANATOLIYOVICH",
+     37,
+     6.595365418894831
+    ],
+    [
+     "Arelion",
+     35,
+     6.238859180035651
+    ],
+    [
+     "AS209221 Performance-Net LLC",
+     15,
+     2.6737967914438503
+    ],
+    [
+     "AS25462 RETN Limited",
+     13,
+     2.3172905525846703
+    ],
+    [
+     "AS41009 Oleksandr Melnyk",
+     8,
+     1.4260249554367201
+    ]
+   ],
+   "russian_any": 25,
+   "russian_any_pct": 2.5176233635448138,
+   "russian_carriers": [
+    [
+     "AS43727 JSC KVANT-TELEKOM",
+     9,
+     0.9063444108761329
+    ],
+    [
+     "Rostelecom",
+     8,
+     0.8056394763343404
+    ],
+    [
+     "VimpelCom",
+     8,
+     0.8056394763343404
+    ]
+   ],
+   "median_rtt_ms": 168.7595,
+   "rtt_n": 610
+  },
+  "af=4": {
+   "traces": 987,
+   "completed": 628,
+   "completion_pct": 63.627152988855116,
+   "cross_9002": 614,
+   "cross_9002_pct": 62.20871327254306,
+   "first_carrier": [
+    [
+     "Lumen",
+     297,
+     30.091185410334347
+    ],
+    [
+     "Arelion",
+     90,
+     9.118541033434651
+    ],
+    [
+     "Cogent",
+     75,
+     7.598784194528875
+    ],
+    [
+     "Hurricane Electric",
+     68,
+     6.889564336372847
+    ],
+    [
+     "Zayo",
+     66,
+     6.686930091185411
+    ],
+    [
+     "none matched",
+     62,
+     6.281661600810537
+    ],
+    [
+     "GTT",
+     52,
+     5.268490374873354
+    ],
+    [
+     "NTT (AS2914)",
+     31,
+     3.1408308004052685
+    ],
+    [
+     "AT&T",
+     20,
+     2.026342451874367
+    ],
+    [
+     "AS63331 Lawrence Berkeley National Laboratory",
+     17,
+     1.7223910840932117
+    ],
+    [
+     "AS20473 The Constant Company, LLC",
+     17,
+     1.7223910840932117
+    ],
+    [
+     "AS21859 Zenlayer Inc",
+     17,
+     1.7223910840932117
+    ]
+   ],
+   "next_after_9002": [
+    [
+     "no mapped hop after AS9002",
+     242,
+     39.413680781758956
+    ],
+    [
+     "AS47743 Usikov Institute of Radiophysics and Electronics of National Academy of Sciences of Ukraine",
+     52,
+     8.469055374592834
+    ],
+    [
+     "AS208941 Korsi Ltd.",
+     49,
+     7.980456026058632
+    ],
+    [
+     "AS50494 STARLINK LLC",
+     47,
+     7.6547231270358305
+    ],
+    [
+     "AS39361 Yarcom LLC",
+     46,
+     7.49185667752443
+    ],
+    [
+     "AS51528 KOZOBROD ANDRIY ANATOLIYOVICH",
+     45,
+     7.328990228013029
+    ],
+    [
+     "AS56834 Koseniuk Oleksandr Volodimirovich",
+     44,
+     7.166123778501628
+    ],
+    [
+     "Arelion",
+     42,
+     6.840390879478828
+    ],
+    [
+     "AS203447 Miratel Ltd",
+     29,
+     4.723127035830619
+    ],
+    [
+     "AS25462 RETN Limited",
+     15,
+     2.44299674267101
+    ],
+    [
+     "RETN Kazakhstan",
+     2,
+     0.3257328990228013
+    ],
+    [
+     "AS28910 \"Uzbektelekom\" Joint Stock Company",
+     1,
+     0.16286644951140064
+    ]
+   ],
+   "russian_any": 15,
+   "russian_any_pct": 1.5197568389057752,
+   "russian_carriers": [
+    [
+     "AS43727 JSC KVANT-TELEKOM",
+     14,
+     1.4184397163120568
+    ],
+    [
+     "VimpelCom",
+     1,
+     0.10131712259371833
+    ]
+   ],
+   "median_rtt_ms": 168.263,
+   "rtt_n": 628
+  },
+  "af=6": {
+   "traces": 232,
+   "completed": 120,
+   "completion_pct": 51.724137931034484,
+   "cross_9002": 66,
+   "cross_9002_pct": 28.448275862068964,
+   "first_carrier": [
+    [
+     "Lumen",
+     54,
+     23.275862068965516
+    ],
+    [
+     "Hurricane Electric",
+     43,
+     18.53448275862069
+    ],
+    [
+     "none matched",
+     33,
+     14.224137931034482
+    ],
+    [
+     "Arelion",
+     25,
+     10.775862068965518
+    ],
+    [
+     "AS2152 CENIC",
+     7,
+     3.0172413793103448
+    ],
+    [
+     "AS20473 The Constant Company, LLC",
+     7,
+     3.0172413793103448
+    ],
+    [
+     "GTT",
+     7,
+     3.0172413793103448
+    ],
+    [
+     "AS13415 FirstDigital Communications, LLC",
+     7,
+     3.0172413793103448
+    ],
+    [
+     "Zayo",
+     7,
+     3.0172413793103448
+    ],
+    [
+     "AS400587 Ryamer, LLC",
+     7,
+     3.0172413793103448
+    ],
+    [
+     "Cogent",
+     6,
+     2.586206896551724
+    ],
+    [
+     "AS35280 F5 Networks SARL",
+     6,
+     2.586206896551724
+    ]
+   ],
+   "next_after_9002": [
+    [
+     "AS209221 Performance-Net LLC",
+     20,
+     30.303030303030305
+    ],
+    [
+     "AS203447 Miratel Ltd",
+     16,
+     24.242424242424242
+    ],
+    [
+     "AS56834 Koseniuk Oleksandr Volodimirovich",
+     16,
+     24.242424242424242
+    ],
+    [
+     "AS41009 Oleksandr Melnyk",
+     8,
+     12.121212121212121
+    ],
+    [
+     "no mapped hop after AS9002",
+     5,
+     7.575757575757576
+    ],
+    [
+     "AS28910 \"Uzbektelekom\" Joint Stock Company",
+     1,
+     1.5151515151515151
+    ]
+   ],
+   "russian_any": 18,
+   "russian_any_pct": 7.758620689655173,
+   "russian_carriers": [
+    [
+     "Rostelecom",
+     11,
+     4.741379310344827
+    ],
+    [
+     "VimpelCom",
+     7,
+     3.0172413793103448
+    ]
+   ],
+   "median_rtt_ms": 158.10199999999998,
+   "rtt_n": 120
+  }
+ },
+ "atlas-custom/atlas-custom-c": {
+  "all": {
+   "traces": 68,
+   "completed": 65,
+   "completion_pct": 95.58823529411765,
+   "cross_9002": 3,
+   "cross_9002_pct": 4.411764705882353,
+   "first_carrier": [
+    [
+     "TTK",
+     16,
+     23.529411764705884
+    ],
+    [
+     "AS41039 Timer, LLC",
+     8,
+     11.764705882352942
+    ],
+    [
+     "AS6789 CRELCOM LLC",
+     8,
+     11.764705882352942
+    ],
+    [
+     "Ugletelecom (occupied Donetsk)",
+     7,
+     10.294117647058824
+    ],
+    [
+     "GTT",
+     4,
+     5.882352941176471
+    ],
+    [
+     "AS201776 Miranda-Media Ltd",
+     4,
+     5.882352941176471
+    ],
+    [
+     "RetnNet",
+     4,
+     5.882352941176471
+    ],
+    [
+     "none matched",
+     3,
+     4.411764705882353
+    ],
+    [
+     "AS44539 Redi LLC",
+     3,
+     4.411764705882353
+    ],
+    [
+     "AS51369 LLC \"TRC FIORD\"",
+     2,
+     2.9411764705882355
+    ],
+    [
+     "Rostelecom",
+     2,
+     2.9411764705882355
+    ],
+    [
+     "AS199961 Multitelesystems LLC",
+     2,
+     2.9411764705882355
+    ]
+   ],
+   "next_after_9002": [
+    [
+     "Google",
+     1,
+     33.333333333333336
+    ],
+    [
+     "Meta",
+     1,
+     33.333333333333336
+    ],
+    [
+     "IX Netnod Stockholm BLUE -- MTU1500",
+     1,
+     33.333333333333336
+    ]
+   ],
+   "russian_any": 57,
+   "russian_any_pct": 83.82352941176471,
+   "russian_carriers": [
+    [
+     "TTK",
+     16,
+     23.529411764705884
+    ],
+    [
+     "RASCOM",
+     8,
+     11.764705882352942
+    ],
+    [
+     "AS41039 Timer, LLC",
+     8,
+     11.764705882352942
+    ],
+    [
+     "AS6789 CRELCOM LLC",
+     8,
+     11.764705882352942
+    ],
+    [
+     "Ugletelecom (occupied Donetsk)",
+     7,
+     10.294117647058824
+    ],
+    [
+     "MegaFon",
+     7,
+     10.294117647058824
+    ],
+    [
+     "Rostelecom",
+     7,
+     10.294117647058824
+    ],
+    [
+     "AS51369 LLC \"TRC FIORD\"",
+     5,
+     7.352941176470588
+    ],
+    [
+     "AS201776 Miranda-Media Ltd",
+     4,
+     5.882352941176471
+    ],
+    [
+     "RetnNet",
+     4,
+     5.882352941176471
+    ],
+    [
+     "AS44539 Redi LLC",
+     3,
+     4.411764705882353
+    ],
+    [
+     "AS199961 Multitelesystems LLC",
+     2,
+     2.9411764705882355
+    ]
+   ],
+   "median_rtt_ms": 93.673,
+   "rtt_n": 65
+  },
+  "probe_kind=anchor": {
+   "traces": 8,
+   "completed": 8,
+   "completion_pct": 100.0,
+   "cross_9002": 0,
+   "cross_9002_pct": 0.0,
+   "first_carrier": [
+    [
+     "AS201776 Miranda-Media Ltd",
+     4,
+     50.0
+    ],
+    [
+     "AS44539 Redi LLC",
+     3,
+     37.5
+    ],
+    [
+     "AS50952 Global Network Management Inc",
+     1,
+     12.5
+    ]
+   ],
+   "next_after_9002": [],
+   "russian_any": 7,
+   "russian_any_pct": 87.5,
+   "russian_carriers": [
+    [
+     "AS201776 Miranda-Media Ltd",
+     4,
+     50.0
+    ],
+    [
+     "Rostelecom",
+     4,
+     50.0
+    ],
+    [
+     "RASCOM",
+     3,
+     37.5
+    ],
+    [
+     "AS44539 Redi LLC",
+     3,
+     37.5
+    ]
+   ],
+   "median_rtt_ms": 91.799,
+   "rtt_n": 8
+  },
+  "probe_kind=probe": {
+   "traces": 60,
+   "completed": 57,
+   "completion_pct": 95.0,
+   "cross_9002": 3,
+   "cross_9002_pct": 5.0,
+   "first_carrier": [
+    [
+     "TTK",
+     16,
+     26.666666666666668
+    ],
+    [
+     "AS41039 Timer, LLC",
+     8,
+     13.333333333333334
+    ],
+    [
+     "AS6789 CRELCOM LLC",
+     8,
+     13.333333333333334
+    ],
+    [
+     "Ugletelecom (occupied Donetsk)",
+     7,
+     11.666666666666666
+    ],
+    [
+     "GTT",
+     4,
+     6.666666666666667
+    ],
+    [
+     "RetnNet",
+     4,
+     6.666666666666667
+    ],
+    [
+     "none matched",
+     3,
+     5.0
+    ],
+    [
+     "AS51369 LLC \"TRC FIORD\"",
+     2,
+     3.3333333333333335
+    ],
+    [
+     "Rostelecom",
+     2,
+     3.3333333333333335
+    ],
+    [
+     "AS199961 Multitelesystems LLC",
+     2,
+     3.3333333333333335
+    ],
+    [
+     "MegaFon",
+     1,
+     1.6666666666666667
+    ],
+    [
+     "AS28917 Fiord Networks, UAB",
+     1,
+     1.6666666666666667
+    ]
+   ],
+   "next_after_9002": [
+    [
+     "Google",
+     1,
+     33.333333333333336
+    ],
+    [
+     "Meta",
+     1,
+     33.333333333333336
+    ],
+    [
+     "IX Netnod Stockholm BLUE -- MTU1500",
+     1,
+     33.333333333333336
+    ]
+   ],
+   "russian_any": 50,
+   "russian_any_pct": 83.33333333333333,
+   "russian_carriers": [
+    [
+     "TTK",
+     16,
+     26.666666666666668
+    ],
+    [
+     "AS41039 Timer, LLC",
+     8,
+     13.333333333333334
+    ],
+    [
+     "AS6789 CRELCOM LLC",
+     8,
+     13.333333333333334
+    ],
+    [
+     "Ugletelecom (occupied Donetsk)",
+     7,
+     11.666666666666666
+    ],
+    [
+     "MegaFon",
+     7,
+     11.666666666666666
+    ],
+    [
+     "RASCOM",
+     5,
+     8.333333333333334
+    ],
+    [
+     "AS51369 LLC \"TRC FIORD\"",
+     5,
+     8.333333333333334
+    ],
+    [
+     "RetnNet",
+     4,
+     6.666666666666667
+    ],
+    [
+     "Rostelecom",
+     3,
+     5.0
+    ],
+    [
+     "AS199961 Multitelesystems LLC",
+     2,
+     3.3333333333333335
+    ]
+   ],
+   "median_rtt_ms": 93.673,
+   "rtt_n": 57
+  },
+  "af=4": {
+   "traces": 64,
+   "completed": 61,
+   "completion_pct": 95.3125,
+   "cross_9002": 0,
+   "cross_9002_pct": 0.0,
+   "first_carrier": [
+    [
+     "TTK",
+     16,
+     25.0
+    ],
+    [
+     "AS41039 Timer, LLC",
+     8,
+     12.5
+    ],
+    [
+     "AS6789 CRELCOM LLC",
+     8,
+     12.5
+    ],
+    [
+     "Ugletelecom (occupied Donetsk)",
+     7,
+     10.9375
+    ],
+    [
+     "GTT",
+     4,
+     6.25
+    ],
+    [
+     "AS201776 Miranda-Media Ltd",
+     4,
+     6.25
+    ],
+    [
+     "none matched",
+     3,
+     4.6875
+    ],
+    [
+     "AS44539 Redi LLC",
+     3,
+     4.6875
+    ],
+    [
+     "AS51369 LLC \"TRC FIORD\"",
+     2,
+     3.125
+    ],
+    [
+     "Rostelecom",
+     2,
+     3.125
+    ],
+    [
+     "AS199961 Multitelesystems LLC",
+     2,
+     3.125
+    ],
+    [
+     "AS50952 Global Network Management Inc",
+     2,
+     3.125
+    ]
+   ],
+   "next_after_9002": [],
+   "russian_any": 53,
+   "russian_any_pct": 82.8125,
+   "russian_carriers": [
+    [
+     "TTK",
+     16,
+     25.0
+    ],
+    [
+     "RASCOM",
+     8,
+     12.5
+    ],
+    [
+     "AS41039 Timer, LLC",
+     8,
+     12.5
+    ],
+    [
+     "AS6789 CRELCOM LLC",
+     8,
+     12.5
+    ],
+    [
+     "Ugletelecom (occupied Donetsk)",
+     7,
+     10.9375
+    ],
+    [
+     "MegaFon",
+     7,
+     10.9375
+    ],
+    [
+     "Rostelecom",
+     7,
+     10.9375
+    ],
+    [
+     "AS51369 LLC \"TRC FIORD\"",
+     5,
+     7.8125
+    ],
+    [
+     "AS201776 Miranda-Media Ltd",
+     4,
+     6.25
+    ],
+    [
+     "AS44539 Redi LLC",
+     3,
+     4.6875
+    ],
+    [
+     "AS199961 Multitelesystems LLC",
+     2,
+     3.125
+    ]
+   ],
+   "median_rtt_ms": 129.5,
+   "rtt_n": 61
+  },
+  "af=6": {
+   "traces": 4,
+   "completed": 4,
+   "completion_pct": 100.0,
+   "cross_9002": 3,
+   "cross_9002_pct": 75.0,
+   "first_carrier": [
+    [
+     "RetnNet",
+     4,
+     100.0
+    ]
+   ],
+   "next_after_9002": [
+    [
+     "Google",
+     1,
+     33.333333333333336
+    ],
+    [
+     "Meta",
+     1,
+     33.333333333333336
+    ],
+    [
+     "IX Netnod Stockholm BLUE -- MTU1500",
+     1,
+     33.333333333333336
+    ]
+   ],
+   "russian_any": 4,
+   "russian_any_pct": 100.0,
+   "russian_carriers": [
+    [
+     "RetnNet",
+     4,
+     100.0
+    ]
+   ],
+   "median_rtt_ms": 49.016999999999996,
+   "rtt_n": 4
+  }
+ }
+}

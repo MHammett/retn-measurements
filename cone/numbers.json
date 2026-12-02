@@ -1,0 +1,38 @@
+{
+ "counts": {
+  "direct": 1166,
+  "tc_cone": 60661,
+  "ppdc_cone": 12144,
+  "single": 46,
+  "ppdc_in_tc": 12144,
+  "ppdc_not_tc": 0,
+  "direct_not_in_ppdc": 0
+ },
+ "retnnet_ru_in_cone": [
+  29470,
+  57304,
+  198947,
+  199966
+ ],
+ "ru_in_ppdc_cone": 2468,
+ "as9002_v4_by_delegated_country": {
+  "RU": 1280,
+  "FI": 256,
+  "GB": 23808,
+  "none": 1536
+ },
+ "ripestat_window": [
+  "2026-11-14T08:00:00",
+  "2026-11-28T08:00:00"
+ ],
+ "us_direct": 37,
+ "us_single": 2,
+ "single_total_ipv4": 145920,
+ "direct_total_ipv4": 92412001,
+ "rows": {
+  "rel_p2c_edges": 171391,
+  "asns_in_as2org": 123113,
+  "asns_in_pfx2as": 80696,
+  "ppdc_asns": 81620
+ }
+}

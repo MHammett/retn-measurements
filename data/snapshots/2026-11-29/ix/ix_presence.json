@@ -1,0 +1,273 @@
+{
+ "checked_utc": "2026-11-29T23:36:30Z",
+ "peeringdb_netixlan": [
+  {
+   "name": "LINX LON1: Main",
+   "speed": 400000,
+   "is_rs_peer": false,
+   "operational": true,
+   "ipaddr4": "195.66.224.193",
+   "ipaddr6": "2001:7f8:4::232a:1"
+  },
+  {
+   "name": "DE-CIX Frankfurt: DE-CIX Frankfurt Peering LAN",
+   "speed": 200000,
+   "is_rs_peer": false,
+   "operational": true,
+   "ipaddr4": "80.81.192.73",
+   "ipaddr6": "2001:7f8::232a:0:1"
+  },
+  {
+   "name": "NYIIX New York",
+   "speed": 200000,
+   "is_rs_peer": false,
+   "operational": true,
+   "ipaddr4": "198.32.160.182",
+   "ipaddr6": "2001:504:1::a500:9002:1"
+  },
+  {
+   "name": "VIX",
+   "speed": 100000,
+   "is_rs_peer": false,
+   "operational": true,
+   "ipaddr4": "193.203.0.150",
+   "ipaddr6": "2001:7f8:30:0:2:1:0:9002"
+  },
+  {
+   "name": "BIX",
+   "speed": 10000,
+   "is_rs_peer": false,
+   "operational": true,
+   "ipaddr4": "193.188.137.153",
+   "ipaddr6": "2001:7f8:35::9002:1"
+  },
+  {
+   "name": "SwissIX: Peering",
+   "speed": 100000,
+   "is_rs_peer": false,
+   "operational": true,
+   "ipaddr4": "91.206.52.143",
+   "ipaddr6": "2001:7f8:24::8f"
+  },
+  {
+   "name": "Netnod Stockholm GREEN -- MTU1500: STH-A -- MTU1500",
+   "speed": 50000,
+   "is_rs_peer": false,
+   "operational": true,
+   "ipaddr4": "194.68.123.157",
+   "ipaddr6": "2001:7f8:d:ff::157"
+  },
+  {
+   "name": "BCIX: BCIX Peering LAN",
+   "speed": 100000,
+   "is_rs_peer": false,
+   "operational": true,
+   "ipaddr4": "193.178.185.64",
+   "ipaddr6": "2001:7f8:19:1::232a:1"
+  },
+  {
+   "name": "SIX Seattle: MTU 1500",
+   "speed": 100000,
+   "is_rs_peer": false,
+   "operational": true,
+   "ipaddr4": "206.81.80.150",
+   "ipaddr6": "2001:504:16::232a"
+  },
+  {
+   "name": "MIX-IT",
+   "speed": 200000,
+   "is_rs_peer": false,
+   "operational": true,
+   "ipaddr4": "217.29.66.116",
+   "ipaddr6": "2001:7f8:b:100:1d1:a5d0:9002:116"
+  },
+  {
+   "name": "BNIX",
+   "speed": 100000,
+   "is_rs_peer": false,
+   "operational": true,
+   "ipaddr4": "194.53.172.71",
+   "ipaddr6": "2001:7f8:26::a500:9002:1"
+  },
+  {
+   "name": "France-IX Paris",
+   "speed": 100000,
+   "is_rs_peer": false,
+   "operational": true,
+   "ipaddr4": "37.49.236.17",
+   "ipaddr6": "2001:7f8:54::17"
+  },
+  {
+   "name": "ESpanix Madrid Lower LAN",
+   "speed": 100000,
+   "is_rs_peer": false,
+   "operational": true,
+   "ipaddr4": "193.149.1.17",
+   "ipaddr6": "2001:7f8:f::68"
+  },
+  {
+   "name": "AMS-IX",
+   "speed": 400000,
+   "is_rs_peer": false,
+   "operational": true,
+   "ipaddr4": "80.249.209.216",
+   "ipaddr6": "2001:7f8:1::a500:9002:1"
+  },
+  {
+   "name": "ESpanix Madrid Upper LAN",
+   "speed": 100000,
+   "is_rs_peer": false,
+   "operational": true,
+   "ipaddr4": "185.79.175.176",
+   "ipaddr6": "2001:7f8:f:1::68"
+  },
+  {
+   "name": "Netnod Stockholm BLUE -- MTU1500: STH-B -- MTU1500",
+   "speed": 50000,
+   "is_rs_peer": false,
+   "operational": true,
+   "ipaddr4": "194.68.128.157",
+   "ipaddr6": "2001:7f8:d:fe::157"
+  },
+  {
+   "name": "BBIX Tokyo",
+   "speed": 100000,
+   "is_rs_peer": true,
+   "operational": true,
+   "ipaddr4": "101.203.88.32",
+   "ipaddr6": "2001:de8:c::9002:1"
+  },
+  {
+   "name": "Equinix Singapore",
+   "speed": 100000,
+   "is_rs_peer": true,
+   "operational": true,
+   "ipaddr4": "27.111.229.103",
+   "ipaddr6": "2001:de8:4::9002:1"
+  },
+  {
+   "name": "INEX LAN1: INEX LAN1",
+   "speed": 100000,
+   "is_rs_peer": false,
+   "operational": true,
+   "ipaddr4": "185.6.36.117",
+   "ipaddr6": "2001:7f8:18::117"
+  },
+  {
+   "name": "BBIX Singapore",
+   "speed": 100000,
+   "is_rs_peer": true,
+   "operational": true,
+   "ipaddr4": "103.231.152.156",
+   "ipaddr6": "2001:df5:b800:bb00::9002:2"
+  },
+  {
+   "name": "JPNAP Tokyo: Peering",
+   "speed": 100000,
+   "is_rs_peer": true,
+   "operational": true,
+   "ipaddr4": "210.173.176.139",
+   "ipaddr6": "2001:7fa:7:1::9002:1"
+  },
+  {
+   "name": "INEX LAN2",
+   "speed": 10000,
+   "is_rs_peer": false,
+   "operational": true,
+   "ipaddr4": "194.88.240.81",
+   "ipaddr6": "2001:7f8:18:12::81"
+  },
+  {
+   "name": "Namex Rome: VLAN Peering",
+   "speed": 10000,
+   "is_rs_peer": false,
+   "operational": true,
+   "ipaddr4": "193.201.28.88",
+   "ipaddr6": "2001:7f8:10::9002"
+  },
+  {
+   "name": "Equinix Hong Kong",
+   "speed": 100000,
+   "is_rs_peer": true,
+   "operational": true,
+   "ipaddr4": "36.255.57.207",
+   "ipaddr6": "2001:de8:7::9002:1"
+  },
+  {
+   "name": "Equinix Miami",
+   "speed": 100000,
+   "is_rs_peer": true,
+   "operational": true,
+   "ipaddr4": "198.32.243.145",
+   "ipaddr6": "2001:504:0:6::9002:1"
+  }
+ ],
+ "peeringdb_us": [
+  {
+   "name": "NYIIX New York",
+   "speed": 200000,
+   "is_rs_peer": false,
+   "operational": true,
+   "ipaddr4": "198.32.160.182",
+   "ipaddr6": "2001:504:1::a500:9002:1"
+  },
+  {
+   "name": "SIX Seattle: MTU 1500",
+   "speed": 100000,
+   "is_rs_peer": false,
+   "operational": true,
+   "ipaddr4": "206.81.80.150",
+   "ipaddr6": "2001:504:16::232a"
+  },
+  {
+   "name": "Equinix Miami",
+   "speed": 100000,
+   "is_rs_peer": true,
+   "operational": true,
+   "ipaddr4": "198.32.243.145",
+   "ipaddr6": "2001:504:0:6::9002:1"
+  }
+ ],
+ "six_csv": {
+  "Organization": "RETN",
+  "ASN": "9002",
+  "IPv4": "206.81.80.150/22",
+  "IPv6": "2001:504:16::232a/64",
+  "Policy": "Selective",
+  "rs2:v4": "7894",
+  "err2:v4": "69",
+  "xerr2:v4": "313",
+  "rs3:v4": "7894",
+  "err3:v4": "69",
+  "xerr3:v4": "312",
+  "rs2:v6": "5052",
+  "err2:v6": "1452",
+  "xerr2:v6": "214",
+  "rs3:v6": "5052",
+  "err3:v6": "1452",
+  "xerr3:v6": "214",
+  "rs2:v4j": "0",
+  "err2:v4j": "0",
+  "xerr2:v4j": "0",
+  "rs3:v4j": "0",
+  "err3:v4j": "0",
+  "xerr3:v4j": "0",
+  "rs2:v6j": "0",
+  "err2:v6j": "0",
+  "xerr2:v6j": "0",
+  "rs3:v6j": "0",
+  "err3:v6j": "0",
+  "xerr3:v6j": "0"
+ },
+ "nyiix": {
+  "New York": {
+   "name": "RETN Ltd",
+   "policy": "Selective",
+   "ipv4": "198.32.160.182",
+   "ipv6": "2001:504:1::A500:9002:1",
+   "route_server_column": "No"
+  },
+  "Los Angeles": null,
+  "Philadelphia": null
+ }
+}

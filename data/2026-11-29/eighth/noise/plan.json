@@ -1,0 +1,250 @@
+{
+ "a": {
+  "probes": [
+   2862,
+   2946,
+   2968,
+   4183,
+   4686,
+   4861,
+   10973,
+   11282,
+   126,
+   11594,
+   12639,
+   22642,
+   52812,
+   60871,
+   1010173
+  ],
+  "targets": [
+   {
+    "label": "us-qas-as55002.anchors.atlas.ripe.net",
+    "target": "107.162.216.5",
+    "resolve": false,
+    "af": [
+     4
+    ]
+   },
+   {
+    "label": "us-nyc-as40809.anchors.atlas.ripe.net",
+    "target": "162.255.145.7",
+    "resolve": false,
+    "af": [
+     4
+    ]
+   },
+   {
+    "label": "us-sea-as55002.anchors.atlas.ripe.net",
+    "target": "107.162.223.5",
+    "resolve": false,
+    "af": [
+     4
+    ]
+   },
+   {
+    "label": "s3.us-east-1.amazonaws.com",
+    "target": "s3.us-east-1.amazonaws.com",
+    "resolve": true,
+    "af": [
+     4,
+     6
+    ]
+   },
+   {
+    "label": "www.google.com",
+    "target": "www.google.com",
+    "resolve": true,
+    "af": [
+     4,
+     6
+    ]
+   },
+   {
+    "label": "www.facebook.com",
+    "target": "www.facebook.com",
+    "resolve": true,
+    "af": [
+     4,
+     6
+    ]
+   },
+   {
+    "label": "www.netflix.com",
+    "target": "www.netflix.com",
+    "resolve": true,
+    "af": [
+     4,
+     6
+    ]
+   },
+   {
+    "label": "www.microsoft.com",
+    "target": "www.microsoft.com",
+    "resolve": true,
+    "af": [
+     4,
+     6
+    ]
+   }
+  ],
+  "prone": [
+   2862,
+   2946,
+   2968,
+   4183,
+   4686,
+   4861,
+   10973,
+   11282
+  ]
+ },
+ "b": {
+  "probes": [
+   6407,
+   6782,
+   7788,
+   1010871,
+   65475,
+   10517
+  ],
+  "targets": [
+   {
+    "label": "AS43139",
+    "asn": 43139,
+    "target": "91.196.148.1",
+    "resolve": false,
+    "af": [
+     4,
+     6
+    ],
+    "target6": "2001:67c:738::1"
+   },
+   {
+    "label": "AS13053",
+    "asn": 13053,
+    "target": "213.156.65.1",
+    "resolve": false,
+    "af": [
+     4
+    ],
+    "target6": null
+   },
+   {
+    "label": "AS12700",
+    "asn": 12700,
+    "target": "91.202.240.1",
+    "resolve": false,
+    "af": [
+     4
+    ],
+    "target6": null
+   },
+   {
+    "label": "AS203447",
+    "asn": 203447,
+    "target": "185.132.0.1",
+    "resolve": false,
+    "af": [
+     4,
+     6
+    ],
+    "target6": "2a10:4d80::1"
+   },
+   {
+    "label": "AS50494",
+    "asn": 50494,
+    "target": "83.150.204.1",
+    "resolve": false,
+    "af": [
+     4
+    ],
+    "target6": null
+   },
+   {
+    "label": "AS39361",
+    "asn": 39361,
+    "target": "46.231.227.1",
+    "resolve": false,
+    "af": [
+     4
+    ],
+    "target6": null
+   },
+   {
+    "label": "AS41317",
+    "asn": 41317,
+    "target": "194.24.186.1",
+    "resolve": false,
+    "af": [
+     4
+    ],
+    "target6": null
+   },
+   {
+    "label": "AS208941",
+    "asn": 208941,
+    "target": "95.46.73.1",
+    "resolve": false,
+    "af": [
+     4
+    ],
+    "target6": null
+   },
+   {
+    "label": "AS209221",
+    "asn": 209221,
+    "target": "91.247.39.1",
+    "resolve": false,
+    "af": [
+     4,
+     6
+    ],
+    "target6": "2001:678:a28::1"
+   },
+   {
+    "label": "AS47743",
+    "asn": 47743,
+    "target": "91.208.94.1",
+    "resolve": false,
+    "af": [
+     4
+    ],
+    "target6": null
+   },
+   {
+    "label": "Kazakhtelecom AS9198",
+    "asn": 9198,
+    "target": "2.132.64.1",
+    "resolve": false,
+    "af": [
+     4,
+     6
+    ],
+    "target6": "2a00:12f8:3910::1"
+   },
+   {
+    "label": "Uztelecom AS8193",
+    "asn": 8193,
+    "target": "5.133.120.1",
+    "resolve": false,
+    "af": [
+     4,
+     6
+    ],
+    "target6": "2a05:45c0::1"
+   },
+   {
+    "label": "RETN Kazakhstan AS44877",
+    "asn": 44877,
+    "target": "139.45.211.1",
+    "resolve": false,
+    "af": [
+     4
+    ],
+    "target6": null
+   }
+  ]
+ },
+ "credits": 11880
+}

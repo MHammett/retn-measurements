@@ -1,0 +1,128 @@
+{
+ "9198": {
+  "name": "Kazakhtelecom KZ",
+  "left": 37,
+  "RETN": 1.0,
+  "RU": 94.8,
+  "CN": 1.9,
+  "allied": 2.1,
+  "other": 0.2
+ },
+ "35168": {
+  "name": "TNS-Plus KZ",
+  "left": 57,
+  "RETN": 12.0,
+  "RU": 48.9,
+  "CN": 0.2,
+  "allied": 13.5,
+  "other": 25.4
+ },
+ "41798": {
+  "name": "Transtelecom KZ",
+  "left": 9,
+  "RETN": 35.9,
+  "RU": 52.2,
+  "CN": 0.0,
+  "allied": 11.8,
+  "other": 0.2
+ },
+ "28910": {
+  "name": "Uzbektelekom UZ",
+  "left": 42,
+  "RETN": 13.2,
+  "RU": 23.8,
+  "CN": 9.1,
+  "allied": 48.4,
+  "other": 5.5
+ },
+ "8449": {
+  "name": "ElCat KG",
+  "left": 9,
+  "RETN": 6.9,
+  "RU": 0.0,
+  "CN": 0.0,
+  "allied": 3.1,
+  "other": 89.9
+ },
+ "51346": {
+  "name": "Tojiktelecom TJ",
+  "left": 41,
+  "RETN": 0.0,
+  "RU": 42.1,
+  "CN": 0.0,
+  "allied": 21.0,
+  "other": 36.9
+ },
+ "12297": {
+  "name": "Telecom Armenia AM",
+  "left": 80,
+  "RETN": 0.0,
+  "RU": 0.9,
+  "CN": 0.0,
+  "allied": 91.5,
+  "other": 7.5
+ },
+ "8932": {
+  "name": "Ucom AM",
+  "left": 58,
+  "RETN": 26.1,
+  "RU": 1.0,
+  "CN": 0.0,
+  "allied": 69.9,
+  "other": 3.0
+ },
+ "25454": {
+  "name": "Orange Moldova MD",
+  "left": 70,
+  "RETN": 27.5,
+  "RU": 0.7,
+  "CN": 0.0,
+  "allied": 68.1,
+  "other": 3.7
+ },
+ "8926": {
+  "name": "Moldtelecom MD",
+  "left": 94,
+  "RETN": 12.5,
+  "RU": 0.1,
+  "CN": 0.0,
+  "allied": 82.6,
+  "other": 4.8
+ },
+ "31252": {
+  "name": "StarNet MD",
+  "left": 17,
+  "RETN": 27.8,
+  "RU": 0.0,
+  "CN": 0.0,
+  "allied": 70.9,
+  "other": 1.3
+ },
+ "15895": {
+  "name": "Kyivstar UA",
+  "left": 70,
+  "RETN": 25.8,
+  "RU": 0.6,
+  "CN": 0.0,
+  "allied": 65.9,
+  "other": 7.7
+ },
+ "3326": {
+  "name": "DATAGROUP UA",
+  "left": 82,
+  "RETN": 21.0,
+  "RU": 1.3,
+  "CN": 0.0,
+  "allied": 72.1,
+  "other": 5.7
+ },
+ "6849": {
+  "name": "Ukrtelecom UA",
+  "left": 43,
+  "RETN": 23.0,
+  "RU": 0.0,
+  "CN": 0.0,
+  "allied": 59.0,
+  "other": 18.0
+ }
+}

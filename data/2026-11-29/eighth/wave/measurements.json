@@ -1,0 +1,373 @@
+[
+ {
+  "job": "r",
+  "target": "178.88.0.1",
+  "msm_ids": [
+   245947127
+  ]
+ },
+ {
+  "job": "r",
+  "target": "91.185.0.1",
+  "msm_ids": [
+   245947157
+  ]
+ },
+ {
+  "job": "r",
+  "target": "195.69.188.1",
+  "msm_ids": [
+   245947185
+  ]
+ },
+ {
+  "job": "r",
+  "target": "212.42.96.1",
+  "msm_ids": [
+   245947212
+  ]
+ },
+ {
+  "job": "r",
+  "target": "185.177.0.1",
+  "msm_ids": [
+   245947240
+  ]
+ },
+ {
+  "job": "r",
+  "target": "79.192.0.1",
+  "msm_ids": [
+   245947261
+  ]
+ },
+ {
+  "job": "r",
+  "target": "78.160.0.1",
+  "msm_ids": [
+   245947291
+  ]
+ },
+ {
+  "job": "r",
+  "target": "178.64.0.1",
+  "msm_ids": [
+   245947324
+  ]
+ },
+ {
+  "job": "r",
+  "target": "188.43.0.1",
+  "msm_ids": [
+   245947357
+  ]
+ },
+ {
+  "job": "r",
+  "target": "183.0.0.1",
+  "msm_ids": [
+   245947386
+  ]
+ },
+ {
+  "job": "r",
+  "target": "125.16.0.1",
+  "msm_ids": [
+   245947420
+  ]
+ },
+ {
+  "job": "r",
+  "target": "203.208.128.1",
+  "msm_ids": [
+   245947449
+  ]
+ },
+ {
+  "job": "d",
+  "target": "1.1.1.1",
+  "msm_ids": [
+   245947476
+  ]
+ },
+ {
+  "job": "d",
+  "target": "s3.us-east-1.amazonaws.com",
+  "msm_ids": [
+   245947500
+  ]
+ },
+ {
+  "job": "d",
+  "target": "www.state.gov",
+  "msm_ids": [
+   245947527
+  ]
+ },
+ {
+  "job": "d",
+  "target": "198.41.0.4",
+  "msm_ids": [
+   245947550
+  ]
+ },
+ {
+  "job": "d",
+  "target": "79.192.0.1",
+  "msm_ids": [
+   245947575
+  ]
+ },
+ {
+  "job": "d",
+  "target": "203.208.128.1",
+  "msm_ids": [
+   245947601
+  ]
+ },
+ {
+  "job": "d",
+  "target": "183.0.0.1",
+  "msm_ids": [
+   245947630
+  ]
+ },
+ {
+  "job": "d",
+  "target": "178.64.0.1",
+  "msm_ids": [
+   245947665
+  ]
+ },
+ {
+  "job": "d",
+  "target": "78.160.0.1",
+  "msm_ids": [
+   245947695
+  ]
+ },
+ {
+  "job": "d",
+  "target": "178.88.0.1",
+  "msm_ids": [
+   245947719
+  ]
+ },
+ {
+  "job": "d",
+  "target": "195.69.188.1",
+  "msm_ids": [
+   245947745
+  ]
+ },
+ {
+  "job": "d",
+  "target": "212.42.96.1",
+  "msm_ids": [
+   245947776
+  ]
+ },
+ {
+  "job": "k",
+  "target": "1.1.1.1",
+  "msm_ids": [
+   245947800
+  ]
+ },
+ {
+  "job": "k",
+  "target": "8.8.8.8",
+  "msm_ids": [
+   245947832
+  ]
+ },
+ {
+  "job": "k",
+  "target": "198.41.0.4",
+  "msm_ids": [
+   245947852
+  ]
+ },
+ {
+  "job": "k",
+  "target": "s3.us-east-1.amazonaws.com",
+  "msm_ids": [
+   245947882
+  ]
+ },
+ {
+  "job": "k",
+  "target": "www.google.com",
+  "msm_ids": [
+   245947905
+  ]
+ },
+ {
+  "job": "k",
+  "target": "www.facebook.com",
+  "msm_ids": [
+   245947932
+  ]
+ },
+ {
+  "job": "k",
+  "target": "www.netflix.com",
+  "msm_ids": [
+   245947959
+  ]
+ },
+ {
+  "job": "k",
+  "target": "www.microsoft.com",
+  "msm_ids": [
+   245947982
+  ]
+ },
+ {
+  "job": "k",
+  "target": "www.amazon.com",
+  "msm_ids": [
+   245948007
+  ]
+ },
+ {
+  "job": "k",
+  "target": "www.apple.com",
+  "msm_ids": [
+   245948031
+  ]
+ },
+ {
+  "job": "k",
+  "target": "github.com",
+  "msm_ids": [
+   245948056
+  ]
+ },
+ {
+  "job": "k",
+  "target": "www.cloudflare.com",
+  "msm_ids": [
+   245948085
+  ]
+ },
+ {
+  "job": "k",
+  "target": "x.com",
+  "msm_ids": [
+   245948113
+  ]
+ },
+ {
+  "job": "k",
+  "target": "www.state.gov",
+  "msm_ids": [
+   245948142
+  ]
+ },
+ {
+  "job": "k",
+  "target": "www.voanews.com",
+  "msm_ids": [
+   245948170
+  ]
+ },
+ {
+  "job": "k",
+  "target": "www.rferl.org",
+  "msm_ids": [
+   245948194
+  ]
+ },
+ {
+  "job": "k",
+  "target": "www.lumen.com",
+  "msm_ids": [
+   245948225
+  ]
+ },
+ {
+  "job": "k",
+  "target": "www.cogentco.com",
+  "msm_ids": [
+   245948249
+  ]
+ },
+ {
+  "job": "k",
+  "target": "he.net",
+  "msm_ids": [
+   245948270
+  ]
+ },
+ {
+  "job": "k",
+  "target": "www.att.com",
+  "msm_ids": [
+   245948292
+  ]
+ },
+ {
+  "job": "k",
+  "target": "151.101.0.1",
+  "msm_ids": [
+   245948320
+  ]
+ },
+ {
+  "job": "k",
+  "target": "34.112.0.1",
+  "msm_ids": [
+   245948341
+  ]
+ },
+ {
+  "job": "k",
+  "target": "23.10.128.1",
+  "msm_ids": [
+   245948367
+  ]
+ },
+ {
+  "job": "v",
+  "target": "212.42.96.1",
+  "msm_ids": [
+   245948392
+  ]
+ },
+ {
+  "job": "v",
+  "target": "158.181.128.1",
+  "msm_ids": [
+   245948413
+  ]
+ },
+ {
+  "job": "v",
+  "target": "195.69.188.1",
+  "msm_ids": [
+   245948435
+  ]
+ },
+ {
+  "job": "v",
+  "target": "185.177.0.1",
+  "msm_ids": [
+   245948459
+  ]
+ },
+ {
+  "job": "v",
+  "target": "178.168.0.1",
+  "msm_ids": [
+   245948476
+  ]
+ },
+ {
+  "job": "v",
+  "target": "178.88.0.1",
+  "msm_ids": [
+   245948508
+  ]
+ }
+]

@@ -1,0 +1,700 @@
+{
+ "probes": {
+  "UZ": [
+   {
+    "id": 7355,
+    "asn": 8193,
+    "anchor": true
+   },
+   {
+    "id": 7845,
+    "asn": 202660,
+    "anchor": true
+   },
+   {
+    "id": 53609,
+    "asn": 28910,
+    "anchor": false
+   },
+   {
+    "id": 53636,
+    "asn": 43533,
+    "anchor": false
+   },
+   {
+    "id": 54747,
+    "asn": 39568,
+    "anchor": false
+   },
+   {
+    "id": 61237,
+    "asn": 207154,
+    "anchor": false
+   },
+   {
+    "id": 64610,
+    "asn": 59706,
+    "anchor": false
+   },
+   {
+    "id": 64742,
+    "asn": 8193,
+    "anchor": false
+   },
+   {
+    "id": 1004357,
+    "asn": 212860,
+    "anchor": false
+   },
+   {
+    "id": 1006425,
+    "asn": 202660,
+    "anchor": false
+   },
+   {
+    "id": 1017514,
+    "asn": 202660,
+    "anchor": false
+   },
+   {
+    "id": 1018530,
+    "asn": 8193,
+    "anchor": false
+   },
+   {
+    "id": 1018849,
+    "asn": 8193,
+    "anchor": false
+   },
+   {
+    "id": 1019065,
+    "asn": 43060,
+    "anchor": false
+   }
+  ],
+  "KG": [
+   {
+    "id": 7342,
+    "asn": 61399,
+    "anchor": true
+   },
+   {
+    "id": 7785,
+    "asn": 207369,
+    "anchor": true
+   },
+   {
+    "id": 26075,
+    "asn": 41750,
+    "anchor": false
+   },
+   {
+    "id": 51648,
+    "asn": 8449,
+    "anchor": false
+   },
+   {
+    "id": 51811,
+    "asn": 206718,
+    "anchor": false
+   },
+   {
+    "id": 52877,
+    "asn": 12764,
+    "anchor": false
+   },
+   {
+    "id": 64049,
+    "asn": 41750,
+    "anchor": false
+   },
+   {
+    "id": 64315,
+    "asn": 41750,
+    "anchor": false
+   },
+   {
+    "id": 64356,
+    "asn": 50223,
+    "anchor": false
+   },
+   {
+    "id": 64862,
+    "asn": 41750,
+    "anchor": false
+   },
+   {
+    "id": 65204,
+    "asn": 50251,
+    "anchor": false
+   },
+   {
+    "id": 65240,
+    "asn": 12997,
+    "anchor": false
+   },
+   {
+    "id": 65295,
+    "asn": 41750,
+    "anchor": false
+   },
+   {
+    "id": 65509,
+    "asn": 41750,
+    "anchor": false
+   },
+   {
+    "id": 65513,
+    "asn": 12997,
+    "anchor": false
+   },
+   {
+    "id": 65633,
+    "asn": 41750,
+    "anchor": false
+   },
+   {
+    "id": 65714,
+    "asn": 29061,
+    "anchor": false
+   },
+   {
+    "id": 65816,
+    "asn": 50251,
+    "anchor": false
+   },
+   {
+    "id": 1007917,
+    "asn": 207192,
+    "anchor": false
+   },
+   {
+    "id": 1010438,
+    "asn": 50053,
+    "anchor": false
+   },
+   {
+    "id": 1016961,
+    "asn": 207369,
+    "anchor": false
+   }
+  ],
+  "TJ": [
+   {
+    "id": 7425,
+    "asn": 204106,
+    "anchor": true
+   },
+   {
+    "id": 7638,
+    "asn": 51346,
+    "anchor": true
+   },
+   {
+    "id": 7832,
+    "asn": 47139,
+    "anchor": true
+   },
+   {
+    "id": 7835,
+    "asn": 34557,
+    "anchor": true
+   },
+   {
+    "id": 50413,
+    "asn": 49472,
+    "anchor": false
+   },
+   {
+    "id": 62699,
+    "asn": 24722,
+    "anchor": false
+   },
+   {
+    "id": 62831,
+    "asn": 49472,
+    "anchor": false
+   },
+   {
+    "id": 62902,
+    "asn": 24722,
+    "anchor": false
+   },
+   {
+    "id": 62936,
+    "asn": 204106,
+    "anchor": false
+   },
+   {
+    "id": 64038,
+    "asn": 51346,
+    "anchor": false
+   },
+   {
+    "id": 64507,
+    "asn": 24722,
+    "anchor": false
+   },
+   {
+    "id": 64697,
+    "asn": 24722,
+    "anchor": false
+   },
+   {
+    "id": 64917,
+    "asn": 43197,
+    "anchor": false
+   },
+   {
+    "id": 65090,
+    "asn": 34557,
+    "anchor": false
+   },
+   {
+    "id": 65244,
+    "asn": 47139,
+    "anchor": false
+   },
+   {
+    "id": 65452,
+    "asn": 8847,
+    "anchor": false
+   },
+   {
+    "id": 65879,
+    "asn": 51346,
+    "anchor": false
+   },
+   {
+    "id": 65909,
+    "asn": 208592,
+    "anchor": false
+   },
+   {
+    "id": 65984,
+    "asn": 47139,
+    "anchor": false
+   },
+   {
+    "id": 1003686,
+    "asn": 43030,
+    "anchor": false
+   },
+   {
+    "id": 1003687,
+    "asn": 43030,
+    "anchor": false
+   },
+   {
+    "id": 1018541,
+    "asn": 51346,
+    "anchor": false
+   }
+  ],
+  "AM": [
+   {
+    "id": 593,
+    "asn": 49800,
+    "anchor": false
+   },
+   {
+    "id": 7453,
+    "asn": 51225,
+    "anchor": true
+   },
+   {
+    "id": 10609,
+    "asn": 44395,
+    "anchor": false
+   },
+   {
+    "id": 10718,
+    "asn": 49800,
+    "anchor": false
+   },
+   {
+    "id": 10729,
+    "asn": 12297,
+    "anchor": false
+   },
+   {
+    "id": 11256,
+    "asn": 51090,
+    "anchor": false
+   },
+   {
+    "id": 13672,
+    "asn": 49800,
+    "anchor": false
+   },
+   {
+    "id": 64528,
+    "asn": 51225,
+    "anchor": false
+   },
+   {
+    "id": 65050,
+    "asn": 49800,
+    "anchor": false
+   },
+   {
+    "id": 65459,
+    "asn": 198265,
+    "anchor": false
+   },
+   {
+    "id": 1007855,
+    "asn": 49800,
+    "anchor": false
+   },
+   {
+    "id": 1008400,
+    "asn": 207810,
+    "anchor": false
+   },
+   {
+    "id": 1008401,
+    "asn": 49800,
+    "anchor": false
+   },
+   {
+    "id": 1008469,
+    "asn": 44395,
+    "anchor": false
+   },
+   {
+    "id": 1009530,
+    "asn": 49800,
+    "anchor": false
+   },
+   {
+    "id": 1015240,
+    "asn": 212183,
+    "anchor": false
+   },
+   {
+    "id": 1015879,
+    "asn": 49800,
+    "anchor": false
+   },
+   {
+    "id": 1016051,
+    "asn": 33852,
+    "anchor": false
+   },
+   {
+    "id": 1016053,
+    "asn": 12297,
+    "anchor": false
+   },
+   {
+    "id": 1017179,
+    "asn": 44395,
+    "anchor": false
+   },
+   {
+    "id": 1017765,
+    "asn": 205368,
+    "anchor": false
+   },
+   {
+    "id": 1017766,
+    "asn": 12297,
+    "anchor": false
+   }
+  ],
+  "GE": [
+   {
+    "id": 6505,
+    "asn": 16010,
+    "anchor": true
+   },
+   {
+    "id": 7778,
+    "asn": 49628,
+    "anchor": true
+   },
+   {
+    "id": 18984,
+    "asn": 20545,
+    "anchor": false
+   },
+   {
+    "id": 19967,
+    "asn": 49254,
+    "anchor": false
+   },
+   {
+    "id": 23488,
+    "asn": 35805,
+    "anchor": false
+   },
+   {
+    "id": 26671,
+    "asn": 16010,
+    "anchor": false
+   },
+   {
+    "id": 33775,
+    "asn": 208320,
+    "anchor": false
+   },
+   {
+    "id": 52019,
+    "asn": 35805,
+    "anchor": false
+   },
+   {
+    "id": 52842,
+    "asn": 35805,
+    "anchor": false
+   },
+   {
+    "id": 62815,
+    "asn": 210923,
+    "anchor": false
+   },
+   {
+    "id": 1008015,
+    "asn": 35805,
+    "anchor": false
+   },
+   {
+    "id": 1008726,
+    "asn": 16010,
+    "anchor": false
+   },
+   {
+    "id": 1011547,
+    "asn": 16010,
+    "anchor": false
+   },
+   {
+    "id": 1013816,
+    "asn": 35805,
+    "anchor": false
+   },
+   {
+    "id": 1014597,
+    "asn": 34666,
+    "anchor": false
+   },
+   {
+    "id": 1014664,
+    "asn": 35805,
+    "anchor": false
+   },
+   {
+    "id": 1015877,
+    "asn": 57743,
+    "anchor": false
+   }
+  ],
+  "AZ": [
+   {
+    "id": 7628,
+    "asn": 34170,
+    "anchor": true
+   },
+   {
+    "id": 53569,
+    "asn": 60258,
+    "anchor": false
+   },
+   {
+    "id": 1002934,
+    "asn": 209700,
+    "anchor": false
+   },
+   {
+    "id": 1002935,
+    "asn": 209700,
+    "anchor": false
+   },
+   {
+    "id": 1005946,
+    "asn": 57675,
+    "anchor": false
+   },
+   {
+    "id": 1005948,
+    "asn": 50371,
+    "anchor": false
+   },
+   {
+    "id": 1011734,
+    "asn": 15723,
+    "anchor": false
+   },
+   {
+    "id": 1012765,
+    "asn": 39397,
+    "anchor": false
+   },
+   {
+    "id": 1012787,
+    "asn": 209360,
+    "anchor": false
+   },
+   {
+    "id": 1012982,
+    "asn": 202422,
+    "anchor": false
+   },
+   {
+    "id": 1019073,
+    "asn": 218452,
+    "anchor": false
+   }
+  ],
+  "MD": [
+   {
+    "id": 7569,
+    "asn": 60602,
+    "anchor": true
+   },
+   {
+    "id": 29995,
+    "asn": 60602,
+    "anchor": false
+   },
+   {
+    "id": 35796,
+    "asn": 8926,
+    "anchor": false
+   },
+   {
+    "id": 35802,
+    "asn": 1547,
+    "anchor": false
+   },
+   {
+    "id": 64063,
+    "asn": 31252,
+    "anchor": false
+   },
+   {
+    "id": 64417,
+    "asn": 31252,
+    "anchor": false
+   },
+   {
+    "id": 64745,
+    "asn": 31252,
+    "anchor": false
+   },
+   {
+    "id": 65409,
+    "asn": 8926,
+    "anchor": false
+   },
+   {
+    "id": 65471,
+    "asn": 8926,
+    "anchor": false
+   },
+   {
+    "id": 65546,
+    "asn": 25454,
+    "anchor": false
+   },
+   {
+    "id": 1008172,
+    "asn": 202422,
+    "anchor": false
+   },
+   {
+    "id": 1010753,
+    "asn": 201670,
+    "anchor": false
+   },
+   {
+    "id": 1011023,
+    "asn": 201670,
+    "anchor": false
+   },
+   {
+    "id": 1011056,
+    "asn": 48753,
+    "anchor": false
+   },
+   {
+    "id": 1013081,
+    "asn": 200019,
+    "anchor": false
+   },
+   {
+    "id": 1013082,
+    "asn": 48753,
+    "anchor": false
+   },
+   {
+    "id": 1013083,
+    "asn": 200019,
+    "anchor": false
+   },
+   {
+    "id": 1014183,
+    "asn": 48753,
+    "anchor": false
+   },
+   {
+    "id": 1015430,
+    "asn": 43289,
+    "anchor": false
+   },
+   {
+    "id": 1015563,
+    "asn": 15836,
+    "anchor": false
+   },
+   {
+    "id": 1015893,
+    "asn": 15836,
+    "anchor": false
+   },
+   {
+    "id": 1017366,
+    "asn": 200019,
+    "anchor": false
+   },
+   {
+    "id": 1018492,
+    "asn": 15836,
+    "anchor": false
+   },
+   {
+    "id": 1019109,
+    "asn": 48753,
+    "anchor": false
+   }
+  ]
+ },
+ "targets": {
+  "1.1.1.1": "dns",
+  "8.8.8.8": "dns",
+  "198.41.0.4": "dns",
+  "s3.us-east-1.amazonaws.com": "content",
+  "www.google.com": "content",
+  "www.facebook.com": "content",
+  "www.netflix.com": "content",
+  "www.microsoft.com": "content",
+  "www.amazon.com": "content",
+  "www.apple.com": "content",
+  "github.com": "content",
+  "www.cloudflare.com": "content",
+  "x.com": "content",
+  "www.state.gov": "government and media",
+  "www.voanews.com": "government and media",
+  "www.rferl.org": "government and media",
+  "www.lumen.com": "carriers",
+  "www.cogentco.com": "carriers",
+  "he.net": "carriers",
+  "www.att.com": "carriers",
+  "151.101.0.1": "AS9002 customer (Fastly)",
+  "34.112.0.1": "AS9002 customer (Google)",
+  "23.10.128.1": "AS9002 customer (Akamai)"
+ },
+ "n_probes": 131,
+ "credits": 180780
+}

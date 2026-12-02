@@ -1,0 +1,359 @@
+{
+ "done": {
+  "ua-us-anchors|traceroute|us-qas-as55002.anchors.atlas.ripe.net": {
+   "id": "2G2OGrEP6ZQh5LbF800021axi",
+   "probes": 12,
+   "status": "finished",
+   "set": "ua-us-anchors",
+   "type": "traceroute",
+   "label": "us-qas-as55002.anchors.atlas.ripe.net",
+   "target_asn": 55002,
+   "target": "107.162.216.5"
+  },
+  "ua-us-anchors|traceroute|us-nyc-as40809.anchors.atlas.ripe.net": {
+   "id": "2lVdipevZdlbRPJMI00021axj",
+   "probes": 12,
+   "status": "finished",
+   "set": "ua-us-anchors",
+   "type": "traceroute",
+   "label": "us-nyc-as40809.anchors.atlas.ripe.net",
+   "target_asn": 40809,
+   "target": "162.255.145.7"
+  },
+  "ua-us-anchors|traceroute|us-sea-as55002.anchors.atlas.ripe.net": {
+   "id": "2y2MpoDNw85kDvVNU00021axj",
+   "probes": 12,
+   "status": "finished",
+   "set": "ua-us-anchors",
+   "type": "traceroute",
+   "label": "us-sea-as55002.anchors.atlas.ripe.net",
+   "target_asn": 55002,
+   "target": "107.162.223.5"
+  },
+  "ua-content|traceroute|s3.us-east-1.amazonaws.com": {
+   "id": "2ozvTNDKMgUsqx6W100021axj",
+   "probes": 27,
+   "status": "finished",
+   "set": "ua-content",
+   "type": "traceroute",
+   "label": "s3.us-east-1.amazonaws.com",
+   "target_asn": null,
+   "target": "s3.us-east-1.amazonaws.com"
+  },
+  "ua-content|traceroute|www.google.com": {
+   "id": "2GybTNgI1W3L75WLi00021axj",
+   "probes": 27,
+   "status": "finished",
+   "set": "ua-content",
+   "type": "traceroute",
+   "label": "www.google.com",
+   "target_asn": null,
+   "target": "www.google.com"
+  },
+  "ua-content|traceroute|www.facebook.com": {
+   "id": "2bn0NxlShZdiP67wR00021axj",
+   "probes": 27,
+   "status": "finished",
+   "set": "ua-content",
+   "type": "traceroute",
+   "label": "www.facebook.com",
+   "target_asn": null,
+   "target": "www.facebook.com"
+  },
+  "ua-content|traceroute|www.netflix.com": {
+   "id": "2PjPZHXIym7ZYBsVp00021axj",
+   "probes": 27,
+   "status": "finished",
+   "set": "ua-content",
+   "type": "traceroute",
+   "label": "www.netflix.com",
+   "target_asn": null,
+   "target": "www.netflix.com"
+  },
+  "ua-content|traceroute|www.microsoft.com": {
+   "id": "2ndGocz2BuCj1gitC00021axk",
+   "probes": 27,
+   "status": "finished",
+   "set": "ua-content",
+   "type": "traceroute",
+   "label": "www.microsoft.com",
+   "target_asn": null,
+   "target": "www.microsoft.com"
+  },
+  "us-majority-retn|traceroute|AS43139": {
+   "id": "2Vd5L3UXiH6sxCkdk00021axk",
+   "probes": 8,
+   "status": "finished",
+   "set": "us-majority-retn",
+   "type": "traceroute",
+   "label": "AS43139",
+   "target_asn": 43139,
+   "target": "91.196.148.1"
+  },
+  "us-majority-retn|traceroute|AS13053": {
+   "id": "29xTWOLzR8LAVCWWa00021axk",
+   "probes": 8,
+   "status": "finished",
+   "set": "us-majority-retn",
+   "type": "traceroute",
+   "label": "AS13053",
+   "target_asn": 13053,
+   "target": "213.156.65.1"
+  },
+  "us-majority-retn|traceroute|AS12700": {
+   "id": "2qqia2L6cJRIGgqBU00021axk",
+   "probes": 8,
+   "status": "finished",
+   "set": "us-majority-retn",
+   "type": "traceroute",
+   "label": "AS12700",
+   "target_asn": 12700,
+   "target": "91.202.240.1"
+  },
+  "us-majority-retn|traceroute|AS203447": {
+   "id": "2EaHZsXDlaMdW03MS00021axk",
+   "probes": 8,
+   "status": "finished",
+   "set": "us-majority-retn",
+   "type": "traceroute",
+   "label": "AS203447",
+   "target_asn": 203447,
+   "target": "185.132.0.1"
+  },
+  "us-majority-retn|traceroute|AS50494": {
+   "id": "2r9qEPyS362nWbSR900021axk",
+   "probes": 8,
+   "status": "finished",
+   "set": "us-majority-retn",
+   "type": "traceroute",
+   "label": "AS50494",
+   "target_asn": 50494,
+   "target": "83.150.204.1"
+  },
+  "us-majority-retn|traceroute|AS39361": {
+   "id": "2O71raBATRAhTtiQr00021axk",
+   "probes": 8,
+   "status": "finished",
+   "set": "us-majority-retn",
+   "type": "traceroute",
+   "label": "AS39361",
+   "target_asn": 39361,
+   "target": "46.231.227.1"
+  },
+  "us-majority-retn|traceroute|AS41317": {
+   "id": "2SG7RxcaUkYqPB4JI00021axl",
+   "probes": 8,
+   "status": "finished",
+   "set": "us-majority-retn",
+   "type": "traceroute",
+   "label": "AS41317",
+   "target_asn": 41317,
+   "target": "194.24.186.1"
+  },
+  "us-majority-retn|traceroute|AS208941": {
+   "id": "2M9gNmzKdQdqwQQXo00021axl",
+   "probes": 8,
+   "status": "finished",
+   "set": "us-majority-retn",
+   "type": "traceroute",
+   "label": "AS208941",
+   "target_asn": 208941,
+   "target": "95.46.73.1"
+  },
+  "us-majority-retn|traceroute|AS209221": {
+   "id": "2aOxGCgEHj3F3N1LC00021axl",
+   "probes": 8,
+   "status": "finished",
+   "set": "us-majority-retn",
+   "type": "traceroute",
+   "label": "AS209221",
+   "target_asn": 209221,
+   "target": "91.247.39.1"
+  },
+  "us-majority-retn|traceroute|AS47743": {
+   "id": "27VfuVDbqzdAXvYB000021axl",
+   "probes": 8,
+   "status": "finished",
+   "set": "us-majority-retn",
+   "type": "traceroute",
+   "label": "AS47743",
+   "target_asn": 47743,
+   "target": "91.208.94.1"
+  },
+  "us-majority-retn|traceroute|AS42510": {
+   "id": "2QsnCnxFyS8pA8Guq00021axl",
+   "probes": 8,
+   "status": "finished",
+   "set": "us-majority-retn",
+   "type": "traceroute",
+   "label": "AS42510",
+   "target_asn": 42510,
+   "target": "176.103.64.1"
+  },
+  "us-majority-retn|traceroute|AS51528": {
+   "id": "2pj99yXzFSnaYTcTD00021axl",
+   "probes": 8,
+   "status": "finished",
+   "set": "us-majority-retn",
+   "type": "traceroute",
+   "label": "AS51528",
+   "target_asn": 51528,
+   "target": "91.219.52.1"
+  },
+  "us-majority-retn|traceroute|AS56834": {
+   "id": "2wXI4ZAVRDLpcSfl300021axl",
+   "probes": 8,
+   "status": "finished",
+   "set": "us-majority-retn",
+   "type": "traceroute",
+   "label": "AS56834",
+   "target_asn": 56834,
+   "target": "95.214.12.1"
+  },
+  "us-majority-retn|traceroute|AS41009": {
+   "id": "2N119JPqNZyW3DPCO00021axm",
+   "probes": 8,
+   "status": "finished",
+   "set": "us-majority-retn",
+   "type": "traceroute",
+   "label": "AS41009",
+   "target_asn": 41009,
+   "target": "195.189.60.1"
+  },
+  "us-central-asia|traceroute|Kazakhtelecom AS9198": {
+   "id": "2k2aEuuxtZJ5Nptl600021axm",
+   "probes": 8,
+   "status": "finished",
+   "set": "us-central-asia",
+   "type": "traceroute",
+   "label": "Kazakhtelecom AS9198",
+   "target_asn": 9198,
+   "target": "2.132.64.1"
+  },
+  "us-central-asia|traceroute|Uztelecom AS8193": {
+   "id": "2D73gHgBywMFodN5L00021axm",
+   "probes": 8,
+   "status": "finished",
+   "set": "us-central-asia",
+   "type": "traceroute",
+   "label": "Uztelecom AS8193",
+   "target_asn": 8193,
+   "target": "5.133.120.1"
+  },
+  "us-central-asia|traceroute|RETN Kazakhstan AS44877": {
+   "id": "2xTUQRWzFHeSEzDtV00021axm",
+   "probes": 8,
+   "status": "finished",
+   "set": "us-central-asia",
+   "type": "traceroute",
+   "label": "RETN Kazakhstan AS44877",
+   "target_asn": 44877,
+   "target": "139.45.211.1"
+  },
+  "ua-mtr|mtr|us-qas-as55002.anchors.atlas.ripe.net": {
+   "id": "28PG0NdlRSMaX8Ur800021axm",
+   "probes": 12,
+   "status": "finished",
+   "set": "ua-mtr",
+   "type": "mtr",
+   "label": "us-qas-as55002.anchors.atlas.ripe.net",
+   "target_asn": 55002,
+   "target": "107.162.216.5"
+  },
+  "ua-mtr|mtr|us-nyc-as40809.anchors.atlas.ripe.net": {
+   "id": "2fAQWCN2EWpGwgtNA00021axm",
+   "probes": 12,
+   "status": "finished",
+   "set": "ua-mtr",
+   "type": "mtr",
+   "label": "us-nyc-as40809.anchors.atlas.ripe.net",
+   "target_asn": 40809,
+   "target": "162.255.145.7"
+  },
+  "ua-mtr|mtr|us-sea-as55002.anchors.atlas.ripe.net": {
+   "id": "2npYrS5VjPZJqYQ9k00021axn",
+   "probes": 12,
+   "status": "finished",
+   "set": "ua-mtr",
+   "type": "mtr",
+   "label": "us-sea-as55002.anchors.atlas.ripe.net",
+   "target_asn": 55002,
+   "target": "107.162.223.5"
+  },
+  "ua-mtr|mtr|s3.us-east-1.amazonaws.com": {
+   "id": "2O2bEGi81sJX8Mr8C00021axn",
+   "probes": 12,
+   "status": "finished",
+   "set": "ua-mtr",
+   "type": "mtr",
+   "label": "s3.us-east-1.amazonaws.com",
+   "target_asn": null,
+   "target": "s3.us-east-1.amazonaws.com"
+  },
+  "ua-mtr|mtr|www.google.com": {
+   "id": "2TOL8iOg6KZtuuwwW00021axn",
+   "probes": 12,
+   "status": "finished",
+   "set": "ua-mtr",
+   "type": "mtr",
+   "label": "www.google.com",
+   "target_asn": null,
+   "target": "www.google.com"
+  },
+  "ua-mtr|mtr|www.facebook.com": {
+   "id": "2fOt0VhS9URH7rxuU00021axn",
+   "probes": 12,
+   "status": "finished",
+   "set": "ua-mtr",
+   "type": "mtr",
+   "label": "www.facebook.com",
+   "target_asn": null,
+   "target": "www.facebook.com"
+  },
+  "ua-mtr|mtr|www.netflix.com": {
+   "id": "2jaN3tvK4YHx6bWWN00021axn",
+   "probes": 12,
+   "status": "finished",
+   "set": "ua-mtr",
+   "type": "mtr",
+   "label": "www.netflix.com",
+   "target_asn": null,
+   "target": "www.netflix.com"
+  },
+  "ua-mtr|mtr|www.microsoft.com": {
+   "id": "2w2hAIlVBsl8Kqbqs00021axn",
+   "probes": 12,
+   "status": "finished",
+   "set": "ua-mtr",
+   "type": "mtr",
+   "label": "www.microsoft.com",
+   "target_asn": null,
+   "target": "www.microsoft.com"
+  }
+ },
+ "anchors": [
+  {
+   "name": "us-qas-as55002.anchors.atlas.ripe.net",
+   "target": "107.162.216.5",
+   "asn": 55002,
+   "city": "Ashburn"
+  },
+  {
+   "name": "us-nyc-as40809.anchors.atlas.ripe.net",
+   "target": "162.255.145.7",
+   "asn": 40809,
+   "city": "New York"
+  },
+  {
+   "name": "us-sea-as55002.anchors.atlas.ripe.net",
+   "target": "107.162.223.5",
+   "asn": 55002,
+   "city": "Seattle"
+  }
+ ],
+ "probe_sets": {
+  "ua12": "2G2OGrEP6ZQh5LbF800021axi",
+  "ua_all": "2ozvTNDKMgUsqx6W100021axj",
+  "us8": "2Vd5L3UXiH6sxCkdk00021axk"
+ }
+}

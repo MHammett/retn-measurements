@@ -1,0 +1,212 @@
+{
+ "asn:9198": {
+  "name": "Kazakhtelecom",
+  "bgp": [
+   5835,
+   5835,
+   5835,
+   1
+  ],
+  "ping": null
+ },
+ "asn:35168": {
+  "name": "TNS-Plus",
+  "bgp": [
+   14,
+   14,
+   14,
+   1
+  ],
+  "ping": null
+ },
+ "asn:41798": {
+  "name": "Transtelecom KZ",
+  "bgp": [
+   184,
+   184,
+   184,
+   1
+  ],
+  "ping": null
+ },
+ "asn:28910": {
+  "name": "Uzbektelekom",
+  "bgp": [
+   5,
+   5,
+   5,
+   1
+  ],
+  "ping": null
+ },
+ "asn:8449": {
+  "name": "ElCat",
+  "bgp": [
+   62,
+   62,
+   62,
+   1
+  ],
+  "ping": null
+ },
+ "asn:51346": {
+  "name": "Tojiktelecom",
+  "bgp": [
+   10,
+   10,
+   10,
+   1
+  ],
+  "ping": null
+ },
+ "asn:12297": {
+  "name": "Telecom Armenia",
+  "bgp": [
+   417,
+   417,
+   417,
+   1
+  ],
+  "ping": null
+ },
+ "asn:8932": {
+  "name": "Ucom",
+  "bgp": [
+   13,
+   13,
+   13,
+   1
+  ],
+  "ping": null
+ },
+ "asn:25454": {
+  "name": "Orange Moldova",
+  "bgp": [
+   578,
+   578,
+   578,
+   1
+  ],
+  "ping": null
+ },
+ "asn:31252": {
+  "name": "StarNet",
+  "bgp": [
+   658,
+   658,
+   658,
+   1
+  ],
+  "ping": null
+ },
+ "asn:15895": {
+  "name": "Kyivstar",
+  "bgp": [
+   3678,
+   3678,
+   3678,
+   1
+  ],
+  "ping": null
+ },
+ "asn:3326": {
+  "name": "DATAGROUP",
+  "bgp": [
+   259,
+   259,
+   259,
+   1
+  ],
+  "ping": null
+ },
+ "asn:9002": {
+  "name": "RETN",
+  "bgp": [
+   95,
+   95,
+   95,
+   1
+  ],
+  "ping": null
+ },
+ "country:KZ": {
+  "name": "Kazakhstan",
+  "bgp": [
+   12513,
+   12513,
+   12513,
+   1
+  ],
+  "ping": null
+ },
+ "country:UZ": {
+  "name": "Uzbekistan",
+  "bgp": [
+   1396,
+   1396,
+   1396,
+   1
+  ],
+  "ping": null
+ },
+ "country:KG": {
+  "name": "Kyrgyzstan",
+  "bgp": [
+   1132,
+   1132,
+   1132,
+   1
+  ],
+  "ping": null
+ },
+ "country:TJ": {
+  "name": "Tajikistan",
+  "bgp": [
+   364,
+   364,
+   364,
+   1
+  ],
+  "ping": null
+ },
+ "country:AM": {
+  "name": "Armenia",
+  "bgp": [
+   2327,
+   2327,
+   2327,
+   1
+  ],
+  "ping": null
+ },
+ "country:MD": {
+  "name": "Moldova",
+  "bgp": [
+   4639,
+   4639,
+   4639,
+   1
+  ],
+  "ping": null
+ },
+ "country:UA": {
+  "name": "Ukraine",
+  "bgp": [
+   35153,
+   35153,
+   35153,
+   1
+  ],
+  "ping": null
+ },
+ "country:GE": {
+  "name": "Georgia",
+  "bgp": [
+   4992,
+   4992,
+   4992,
+   1
+  ],
+  "ping": null
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "carrier_prefixes": {
+  "source": "RIPEstat announced-prefixes, min_peers_seeing=10",
+  "asns": 56,
+  "prefixes": 72541
+ },
+ "ix_prefixes": {
+  "source": "PeeringDB ixpfx + ixlan + ix",
+  "prefixes": 2671
+ },
+ "as2org": {
+  "source": "CAIDA as-org2info",
+  "file": "20261101.as-org2info.jsonl.gz",
+  "asns": 123113
+ }
+}

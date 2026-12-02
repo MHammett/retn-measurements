@@ -1,0 +1,182 @@
+{
+ "KVANT-TELEKOM": {
+  "asn": 43727,
+  "entries": 629,
+  "watch": {
+   "HE": {
+    "left": 20829,
+    "right": 37
+   },
+   "RETN": {
+    "left": 41
+   }
+  }
+ },
+ "Rostelecom": {
+  "asn": 12389,
+  "entries": 1441,
+  "watch": {
+   "HE": {
+    "left": 337925,
+    "right": 9912
+   },
+   "Lumen": {
+    "left": 11231,
+    "right": 13553
+   },
+   "Arelion": {
+    "left": 37554,
+    "right": 5571
+   },
+   "GTT": {
+    "left": 26335,
+    "right": 5358
+   }
+  }
+ },
+ "VimpelCom": {
+  "asn": 3216,
+  "entries": 2563,
+  "watch": {
+   "HE": {
+    "left": 8372,
+    "right": 1
+   },
+   "Lumen": {
+    "left": 38800,
+    "right": 293
+   },
+   "Arelion": {
+    "left": 28833,
+    "right": 4
+   },
+   "GTT": {
+    "left": 19895,
+    "right": 296
+   },
+   "Zayo": {
+    "left": 2834,
+    "right": 2
+   },
+   "RETN": {
+    "left": 6675,
+    "right": 938
+   }
+  }
+ },
+ "TTK": {
+  "asn": 20485,
+  "entries": 2680,
+  "watch": {
+   "HE": {
+    "left": 5494,
+    "right": 260
+   },
+   "Lumen": {
+    "left": 4
+   },
+   "Arelion": {
+    "left": 35709,
+    "right": 32513
+   },
+   "Zayo": {
+    "left": 3022,
+    "right": 9873
+   },
+   "RETN": {
+    "right": 465
+   }
+  }
+ },
+ "MegaFon": {
+  "asn": 31133,
+  "entries": 1514,
+  "watch": {
+   "HE": {
+    "left": 28901,
+    "right": 1060
+   },
+   "Arelion": {
+    "left": 26860,
+    "right": 49
+   },
+   "Zayo": {
+    "left": 3241,
+    "right": 3
+   },
+   "RETN": {
+    "right": 72
+   }
+  }
+ },
+ "Kazakhtelecom": {
+  "asn": 9198,
+  "entries": 1079,
+  "watch": {
+   "HE": {
+    "left": 35,
+    "right": 15629
+   },
+   "Lumen": {
+    "left": 452,
+    "right": 21428
+   },
+   "Arelion": {
+    "left": 218,
+    "right": 56994
+   },
+   "Cogent": {
+    "left": 153,
+    "right": 26443
+   },
+   "RETN": {
+    "left": 483,
+    "right": 12044
+   }
+  }
+ },
+ "Uzbektelekom": {
+  "asn": 28910,
+  "entries": 845,
+  "watch": {
+   "HE": {
+    "left": 5653
+   },
+   "Lumen": {
+    "left": 30133
+   },
+   "Arelion": {
+    "left": 1699
+   },
+   "NTT": {
+    "left": 17824
+   },
+   "Zayo": {
+    "left": 7927
+   },
+   "Cogent": {
+    "left": 19410
+   },
+   "RETN": {
+    "left": 30444
+   }
+  }
+ },
+ "ElCat": {
+  "asn": 8449,
+  "entries": 60,
+  "watch": {
+   "HE": {
+    "left": 403
+   },
+   "RETN": {
+    "left": 1588
+   }
+  }
+ },
+ "Tojiktelecom": {
+  "asn": 51346,
+  "entries": 117,
+  "watch": {}
+ }
+}

@@ -1,0 +1,72 @@
+[
+ {
+  "label": "AS43727 JSC KVANT-TELEKOM",
+  "addr": "178.210.33.195",
+  "traces": 6,
+  "ptr": null,
+  "geoloc": ", RU (100.0%)"
+ },
+ {
+  "label": "AS43727 JSC KVANT-TELEKOM",
+  "addr": "178.210.33.239",
+  "traces": 8,
+  "ptr": null,
+  "geoloc": ", RU (100.0%)"
+ },
+ {
+  "label": "Rostelecom",
+  "addr": "2a01:620:1:20db::2",
+  "traces": 2,
+  "ptr": null,
+  "geoloc": "Blagoveshchensk, RU (100.0%)"
+ },
+ {
+  "label": "Rostelecom",
+  "addr": "2a01:620:1:20e4::2",
+  "traces": 2,
+  "ptr": null,
+  "geoloc": "Blagoveshchensk, RU (100.0%)"
+ },
+ {
+  "label": "Rostelecom",
+  "addr": "2a01:620:1:2291::2",
+  "traces": 3,
+  "ptr": null,
+  "geoloc": "Blagoveshchensk, RU (100.0%)"
+ },
+ {
+  "label": "Rostelecom",
+  "addr": "2a01:620:1:9035::2",
+  "traces": 4,
+  "ptr": null,
+  "geoloc": "Blagoveshchensk, RU (100.0%)"
+ },
+ {
+  "label": "VimpelCom",
+  "addr": "195.16.47.147",
+  "traces": 1,
+  "ptr": null,
+  "geoloc": ", RU (100.0%)"
+ },
+ {
+  "label": "VimpelCom",
+  "addr": "2a00:1248:5021:2::31",
+  "traces": 4,
+  "ptr": null,
+  "geoloc": ", RU (100.0%)"
+ },
+ {
+  "label": "VimpelCom",
+  "addr": "2a00:1248:5022:1::11",
+  "traces": 1,
+  "ptr": null,
+  "geoloc": ", RU (100.0%)"
+ },
+ {
+  "label": "VimpelCom",
+  "addr": "2a00:1248:5022:3::1",
+  "traces": 2,
+  "ptr": null,
+  "geoloc": ", RU (100.0%)"
+ }
+]

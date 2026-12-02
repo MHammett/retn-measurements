@@ -1,0 +1,170 @@
+[
+ {
+  "set": "a",
+  "label": "us-qas-as55002.anchors.atlas.ripe.net",
+  "target": "107.162.216.5",
+  "msm_ids": [
+   245924462
+  ]
+ },
+ {
+  "set": "a",
+  "label": "us-nyc-as40809.anchors.atlas.ripe.net",
+  "target": "162.255.145.7",
+  "msm_ids": [
+   245924470
+  ]
+ },
+ {
+  "set": "a",
+  "label": "us-sea-as55002.anchors.atlas.ripe.net",
+  "target": "107.162.223.5",
+  "msm_ids": [
+   245924475
+  ]
+ },
+ {
+  "set": "a",
+  "label": "s3.us-east-1.amazonaws.com",
+  "target": "s3.us-east-1.amazonaws.com",
+  "msm_ids": [
+   245924478
+  ]
+ },
+ {
+  "set": "a",
+  "label": "www.google.com",
+  "target": "www.google.com",
+  "msm_ids": [
+   245924490
+  ]
+ },
+ {
+  "set": "a",
+  "label": "www.facebook.com",
+  "target": "www.facebook.com",
+  "msm_ids": [
+   245924495
+  ]
+ },
+ {
+  "set": "a",
+  "label": "www.netflix.com",
+  "target": "www.netflix.com",
+  "msm_ids": [
+   245924501
+  ]
+ },
+ {
+  "set": "a",
+  "label": "www.microsoft.com",
+  "target": "www.microsoft.com",
+  "msm_ids": [
+   245924503
+  ]
+ },
+ {
+  "set": "b",
+  "label": "AS43139",
+  "target": "91.196.148.1",
+  "msm_ids": [
+   245924507
+  ]
+ },
+ {
+  "set": "b",
+  "label": "AS13053",
+  "target": "213.156.65.1",
+  "msm_ids": [
+   245924511
+  ]
+ },
+ {
+  "set": "b",
+  "label": "AS12700",
+  "target": "91.202.240.1",
+  "msm_ids": [
+   245924515
+  ]
+ },
+ {
+  "set": "b",
+  "label": "AS203447",
+  "target": "185.132.0.1",
+  "msm_ids": [
+   245924519
+  ]
+ },
+ {
+  "set": "b",
+  "label": "AS50494",
+  "target": "83.150.204.1",
+  "msm_ids": [
+   245924524
+  ]
+ },
+ {
+  "set": "b",
+  "label": "AS39361",
+  "target": "46.231.227.1",
+  "msm_ids": [
+   245924530
+  ]
+ },
+ {
+  "set": "b",
+  "label": "AS41317",
+  "target": "194.24.186.1",
+  "msm_ids": [
+   245924534
+  ]
+ },
+ {
+  "set": "b",
+  "label": "AS208941",
+  "target": "95.46.73.1",
+  "msm_ids": [
+   245924538
+  ]
+ },
+ {
+  "set": "b",
+  "label": "AS209221",
+  "target": "91.247.39.1",
+  "msm_ids": [
+   245924545
+  ]
+ },
+ {
+  "set": "b",
+  "label": "AS47743",
+  "target": "91.208.94.1",
+  "msm_ids": [
+   245924549
+  ]
+ },
+ {
+  "set": "b",
+  "label": "Kazakhtelecom AS9198",
+  "target": "2.132.64.1",
+  "msm_ids": [
+   245924556
+  ]
+ },
+ {
+  "set": "b",
+  "label": "Uztelecom AS8193",
+  "target": "5.133.120.1",
+  "msm_ids": [
+   245924571
+  ]
+ },
+ {
+  "set": "b",
+  "label": "RETN Kazakhstan AS44877",
+  "target": "139.45.211.1",
+  "msm_ids": [
+   245924576
+  ]
+ }
+]
