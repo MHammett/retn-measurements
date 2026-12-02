@@ -1,6 +1,6 @@
 # RETN (AS9002) route measurements, November 2026
 
-Scripts to reproduce the route measurements in two mikehammett.net articles by Mike Hammett, with the plans, measurement IDs, mapping tables and summaries from the November 2026 runs:
+Scripts to reproduce the route measurements in two mikehammett.net articles by Mike Hammett, with the plans, measurement IDs, raw results, mapping tables and summaries from the November 2026 runs:
 
 - "Commerce Cut Off an Allied Carrier and Hasn't Said Why" (November 30, 2026): https://www.mikehammett.net/retn-commerce-ban/
 - "How I Measured What Cutting Off RETN Does to Traffic," the methods companion (forthcoming)
@@ -31,11 +31,11 @@ All of them are public.
 |---|---|
 | `scripts/` | Python 3, standard library only, run with `python3 -I`. `scripts/README.md` gives the definitions ("crosses AS9002", "first carrier", "Russian carriers"); each script has its usage in its header. |
 | `cone/` | The CAIDA customer-cone analysis of AS9002 and its outputs, including the count of networks whose only inferred provider is AS9002. `cone/summary.md` explains it. |
-| `data/2026-11-29/` | For each run of November 29 and 30, 2026: `plan.json` (probes and targets), `measurements.json` (the IDs), and the summary. `reference/` holds the prefix and lookup tables the hop mapping used, so a change in mapping can be told apart from a change in paths. `globalping/` keeps the raw results too, because Globalping deletes them after about six months. |
+| `data/2026-11-29/` | For each run of November 29 and 30, 2026: `plan.json` (probes and targets), `measurements.json` (the IDs), the raw results as downloaded (`raw/`), and the summary. `reference/` holds the prefix and lookup tables the hop mapping used, so a change in mapping can be told apart from a change in paths. Globalping deletes its results after about six months, so `globalping/raw/` is the lasting copy. |
 | `data/2027-01-02/`, `data/2027-01-15/` | Plans and IDs of the runs scheduled for January 2 and 15, 2027. |
 | `data/snapshots/` | Daily AS9002 neighbour snapshots, depeering and displacement logs, through November 30, 2026. |
 
-Raw RIPE Atlas results are not stored here. Every measurement is public, and its results come from `https://atlas.ripe.net/api/v2/measurements/<ID>/results/`, using the IDs in each `measurements.json` (the anchoring mesh's are in `atlas-mesh/mesh_measurements.json`). The scripts download them (`atlas_mesh.py` directly, the others with their `collect` step) and rebuild the traces and summaries.
+The raw RIPE Atlas results here are the ones the figures were computed from. The same results are public at `https://atlas.ripe.net/api/v2/measurements/<ID>/results/`, using the IDs in each `measurements.json` (the anchoring mesh's are in `atlas-mesh/mesh_measurements.json`). The trace files built from them (`traces.jsonl`) are not stored: the scripts rebuild them, and the summaries, from the raw results.
 
 ## Rerunning
 
