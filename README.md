@@ -55,3 +55,9 @@ CAIDA's files, Routeviews' prefix-to-AS file, RIPE NCC's delegated file and OFAC
 ## Limits
 
 Atlas and Globalping probes are volunteers' devices, most of these runs are IPv4 from one day, and a traceroute shows one direction toward one address. The companion article sets out the limits and the audit of this work.
+
+## License
+
+The scripts (`scripts/`, `cone/*.py`) are under the MIT License (`LICENSE`). Everything else written or compiled for this work (the plans, measurement ID lists, summaries, mapping tables, snapshots and these READMEs) is under Creative Commons Attribution 4.0 International (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): reuse it freely, with credit to Mike Hammett.
+
+Data from other sources stays under its own terms, which these licenses do not change: RIPE Atlas, RIPEstat, Globalping, PeeringDB, CAIDA (whose datasets carry their own acceptable use agreement), APNIC Labs, IODA and OFAC.
